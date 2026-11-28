@@ -23,6 +23,6 @@ It recognizes text in selected screen regions, translates it into your chosen la
 
 DragonLens is currently in public beta. Translation accuracy and compatibility may vary depending on the game, subtitle appearance, capture method and translation provider.
 
-Developed by **Dragon989 Labs**.
+Developed by **Dragon989**.
 
 Official website: https://dragon989.hu/
