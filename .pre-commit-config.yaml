@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: detect-secrets
+        name: detect-secrets (pinned project environment)
+        entry: .venv/Scripts/python.exe scripts/scan_source.py
+        language: system
+        args: []
+        pass_filenames: false

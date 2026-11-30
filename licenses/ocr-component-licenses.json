@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "build_key": "zlib",
+      "component": "zlib",
+      "version": "1.3.1",
+      "license": "Zlib",
+      "origin": [
+        "https://zlib.net/fossils/zlib-1.3.1.tar.gz"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "png",
+      "component": "libpng + APNG",
+      "version": "1.6.43 + pinned Mozilla APNG patch",
+      "license": "libpng-2.0 and original historical notices",
+      "origin": [
+        "https://downloads.sourceforge.net/sourceforge/libpng/libpng-1.6.43.tar.xz"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "jpeg",
+      "component": "libjpeg-turbo",
+      "version": "3.0.3",
+      "license": "BSD-3-Clause AND IJG AND Zlib",
+      "origin": [
+        "https://codeload.github.com/libjpeg-turbo/libjpeg-turbo/tar.gz/refs/tags/3.0.3"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "deflate",
+      "component": "libdeflate",
+      "version": "1.20",
+      "license": "MIT",
+      "origin": [
+        "https://codeload.github.com/ebiggers/libdeflate/tar.gz/refs/tags/v1.20"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "lerc",
+      "component": "LERC",
+      "version": "4.0.0",
+      "license": "Apache-2.0",
+      "origin": [
+        "https://codeload.github.com/Esri/lerc/tar.gz/refs/tags/v4.0.0"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "xz",
+      "component": "XZ liblzma",
+      "version": "5.6.2",
+      "license": "0BSD / public domain / original file-specific library terms",
+      "origin": [
+        "https://github.com/tukaani-project/xz/releases/download/v5.6.2/xz-5.6.2.tar.xz"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "zstd",
+      "component": "Zstandard",
+      "version": "1.5.6",
+      "license": "BSD-3-Clause selected (upstream GPL alternative retained)",
+      "origin": [
+        "https://codeload.github.com/facebook/zstd/tar.gz/refs/tags/v1.5.6"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "lz4",
+      "component": "LZ4 library",
+      "version": "1.9.4",
+      "license": "BSD-2-Clause",
+      "origin": [
+        "https://codeload.github.com/lz4/lz4/tar.gz/refs/tags/v1.9.4"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "webp",
+      "component": "libwebp / SharpYUV",
+      "version": "1.4.0",
+      "license": "BSD-3-Clause and original notices",
+      "origin": [
+        "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.4.0.tar.gz"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "openjpeg",
+      "component": "OpenJPEG",
+      "version": "2.5.2",
+      "license": "BSD-2-Clause",
+      "origin": [
+        "https://codeload.github.com/uclouvain/openjpeg/tar.gz/refs/tags/v2.5.2"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "jbig",
+      "component": "JBIG-KIT",
+      "version": "2.1",
+      "license": "GPL-2.0-or-later; GPLv3-compatible route selected for combined OCR",
+      "origin": [
+        "https://www.cl.cam.ac.uk/~mgk25/jbigkit/download/jbigkit-2.1.tar.gz"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "bz2",
+      "component": "bzip2 library",
+      "version": "1.0.8",
+      "license": "bzip2-1.0.6",
+      "origin": [
+        "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "gif",
+      "component": "giflib",
+      "version": "5.2.2",
+      "license": "MIT and ISC for original OpenBSD reallocarray file",
+      "origin": [
+        "Extracted unchanged from mingw-w64-giflib-5.2.2-1.src.tar.zst; see outer archive manifest"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "b2",
+      "component": "libb2",
+      "version": "0.98.1",
+      "license": "CC0-1.0 and file-specific notices",
+      "origin": [
+        "https://github.com/BLAKE2/libb2/releases/download/v0.98.1/libb2-0.98.1.tar.gz"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "tiff",
+      "component": "libtiff",
+      "version": "4.6.0",
+      "license": "libtiff permissive terms; linked JBIG combination subject to GPLv3",
+      "origin": [
+        "https://download.osgeo.org/libtiff/tiff-4.6.0.tar.gz"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "archive",
+      "component": "libarchive",
+      "version": "3.7.4",
+      "license": "BSD-2-Clause and file-specific permissive terms",
+      "origin": [
+        "https://codeload.github.com/libarchive/libarchive/tar.gz/refs/tags/v3.7.4"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "leptonica",
+      "component": "Leptonica",
+      "version": "1.84.1",
+      "license": "BSD-2-Clause",
+      "origin": [
+        "https://codeload.github.com/DanBloomberg/leptonica/tar.gz/refs/tags/1.84.1"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "tesseract",
+      "component": "Tesseract (UB source tag)",
+      "version": "5.4.0 source tag 5.4.0.20240606",
+      "license": "Apache-2.0 original engine; linked OCR combination GPLv3",
+      "origin": [
+        "https://codeload.github.com/UB-Mannheim/tesseract/tar.gz/refs/tags/v5.4.0.20240606"
+      ],
+      "notice_policy": "Original upstream license/copyright/NOTICE files and full source retained; own CMake wrappers do not relicense external C/C++ code"
+    },
+    {
+      "build_key": "expat",
+      "component": "Expat (OCR archive metadata)",
+      "version": "2.6.2",
+      "license": "MIT",
+      "origin": [
+        "https://github.com/libexpat/libexpat/tree/R_2_6_2"
+      ],
+      "notice_policy": "Full original source and version-specific COPYING retained"
+    }
+  ],
+  "combined_ocr_route": "GPLv3-compatible distribution including complete corresponding source, original modifications, build/install scripts and all component notices. First-party DragonLens source remains MIT; OCR is a separate CLI process.",
+  "microsoft_libraries": "System prerequisites; no runtime DLL copies bundled"
+}

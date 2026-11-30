@@ -1,0 +1,4 @@
+# UTF-8 szótár. Formátum: pre|eredeti|csere vagy post|eredeti|csere
+# A csere nem kisbetű/nagybetű érzékeny, teljes szavakra illeszkedik.
+# pre|Master Chief|Master Chief
+# post|főnök mester|Master Chief

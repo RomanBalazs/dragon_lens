@@ -1,0 +1,10 @@
+[
+  {
+    "path": "upstream/openjpeg-2.5.2/src/bin/wx/OPJViewer/source/license.txt",
+    "original_encoding": "cp1252",
+    "original_sha256": "8081c33f6953950dcf424aa844714658b73ada0fcaea16e4487f5fa07ef0960d",
+    "utf8_mirror": "upstream/openjpeg-2.5.2/src/bin/wx/OPJViewer/source/license.utf8.txt",
+    "utf8_sha256": "28d38d7c0a3eab43578adfadebca5508864f81868dface67fb8dee41a55c1a9d",
+    "note": "Original upstream notice bytes retained; UTF-8 mirror is an encoding conversion only."
+  }
+]

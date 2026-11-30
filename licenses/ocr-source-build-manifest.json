@@ -1,0 +1,687 @@
+{
+  "schema": 1,
+  "zip_sha256": "bacce6891b432239d2432c28a43370ab445aa92f89a546efa53ed74299223e6e",
+  "files": [
+    {
+      "path": "Lerc.dll",
+      "sha256": "5d06ab0845af4a7cfe68d60f52a33f87ed84afa1af1179587e0c115723f9fbcf"
+    },
+    {
+      "path": "archive.dll",
+      "sha256": "e8bb7d00160a0eef188ad641bbe87dc93694afc469e4ee580d29adce3dbfbd52"
+    },
+    {
+      "path": "b2.dll",
+      "sha256": "737ec01453922e5005c46815f9ff49ba1eec273a52fe9bc918618c0336008584"
+    },
+    {
+      "path": "bz2.dll",
+      "sha256": "55501dae737d50217d5628a76bf95d19cd84f46f895d1242987d27d87b1485ec"
+    },
+    {
+      "path": "deflate.dll",
+      "sha256": "7c93c0517d760a9c3c2286dfcba0243631ccd8c61ca3d16af8197e800b3183bf"
+    },
+    {
+      "path": "gif.dll",
+      "sha256": "33c8247fdafc109d206e6a370472ba8c48b3b9067cc2b171d70e85522e94a253"
+    },
+    {
+      "path": "jbig.dll",
+      "sha256": "9e7466555660f594473ba069c2ed267be4f85fc9ae7bda5f074f2dd2c4017376"
+    },
+    {
+      "path": "jpeg62.dll",
+      "sha256": "c3c4b62cb5a19b2ca146d3e0a1387e6dccba3bcfffb66809c24aec9420e8fb4b"
+    },
+    {
+      "path": "leptonica-1.84.1.dll",
+      "sha256": "023f131afc2999be7e0941be7b593ef4c974937dc2509cbc3808026fe64244ae"
+    },
+    {
+      "path": "libexpat.dll",
+      "sha256": "ffac915bd587ba88b8a8db0b770e51da981d4554235d4586695902ea6e55e487"
+    },
+    {
+      "path": "liblzma.dll",
+      "sha256": "4d13fb165b3b6937cf4c8892b9c0b546a0a871e2c84159c851fed351d0b863a9"
+    },
+    {
+      "path": "libpng16.dll",
+      "sha256": "1b288f3d38db4472fa3715e0d2afd517b27d45a16f9d4458e7f248ca1b9ddf5c"
+    },
+    {
+      "path": "libsharpyuv.dll",
+      "sha256": "9130eba5baae8ed5a2ff846df1b909ec2eb6be64bfe98496158f18cbbd244b70"
+    },
+    {
+      "path": "libwebp.dll",
+      "sha256": "b99c84563fedd760b20c988d5dcc2c856872a40b98a9a1355f640017b0025a23"
+    },
+    {
+      "path": "libwebpmux.dll",
+      "sha256": "43cf06708ca5bd6ad103017285369dc2f527305ba19defabf30b484d92aff93b"
+    },
+    {
+      "path": "lz4.dll",
+      "sha256": "98516aa94b4d4bdda974ba6c6a3d200cd2a60e8e1d82d20bc3e153d8e5aeea67"
+    },
+    {
+      "path": "openjp2.dll",
+      "sha256": "5d5a2375b28251d87e3a8e41845b3f08c207e8fdc9582718563f5cdadb546236"
+    },
+    {
+      "path": "tessdata/eng.traineddata",
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+    },
+    {
+      "path": "tessdata/osd.traineddata",
+      "sha256": "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff"
+    },
+    {
+      "path": "tesseract.exe",
+      "sha256": "51856908bb16167e0e41def6358fb0144a819d77f29abf49f38db7b8d8bfb72b"
+    },
+    {
+      "path": "tesseract54.dll",
+      "sha256": "61da297d18ed173ff923dd60e7d3a7d9c4fb5f4ce734ebbde9ced1f3b2a06a5e"
+    },
+    {
+      "path": "tiff.dll",
+      "sha256": "0436ded3f270b439cefa8563240021dccdbcd9c2fa83d4f3b68b9368ab95f9b8"
+    },
+    {
+      "path": "zlib1.dll",
+      "sha256": "d84db740255917c76bb432e948c5b6086dbb71b29125adebf6d7eae856908c90"
+    },
+    {
+      "path": "zstd.dll",
+      "sha256": "04151ec4a2dc0d8e80fb3de735520d05ba5e848025fc87376dc8f30508693b9d"
+    }
+  ],
+  "build_record": {
+    "schema": 1,
+    "status": "SOURCE_BUILD_VERIFIED",
+    "scope": "Source/build identity and the listed native-image checks verified. This status is NOT full capability parity or release clearance.",
+    "release_ready": false,
+    "open_gates": [
+      "Malformed upstream XAR negative fixture times out in baseline and new reader; not cleared as a passing negative test",
+      "Final app/helper packaging, static inventory and privacy gates",
+      "Clean Windows external Microsoft prerequisite install not verified"
+    ],
+    "files": {
+      "tesseract.exe": "51856908bb16167e0e41def6358fb0144a819d77f29abf49f38db7b8d8bfb72b",
+      "tesseract54.dll": "61da297d18ed173ff923dd60e7d3a7d9c4fb5f4ce734ebbde9ced1f3b2a06a5e",
+      "archive.dll": "e8bb7d00160a0eef188ad641bbe87dc93694afc469e4ee580d29adce3dbfbd52",
+      "leptonica-1.84.1.dll": "023f131afc2999be7e0941be7b593ef4c974937dc2509cbc3808026fe64244ae",
+      "gif.dll": "33c8247fdafc109d206e6a370472ba8c48b3b9067cc2b171d70e85522e94a253",
+      "jpeg62.dll": "c3c4b62cb5a19b2ca146d3e0a1387e6dccba3bcfffb66809c24aec9420e8fb4b",
+      "openjp2.dll": "5d5a2375b28251d87e3a8e41845b3f08c207e8fdc9582718563f5cdadb546236",
+      "libpng16.dll": "1b288f3d38db4472fa3715e0d2afd517b27d45a16f9d4458e7f248ca1b9ddf5c",
+      "zlib1.dll": "d84db740255917c76bb432e948c5b6086dbb71b29125adebf6d7eae856908c90",
+      "tiff.dll": "0436ded3f270b439cefa8563240021dccdbcd9c2fa83d4f3b68b9368ab95f9b8",
+      "libwebpmux.dll": "43cf06708ca5bd6ad103017285369dc2f527305ba19defabf30b484d92aff93b",
+      "libwebp.dll": "b99c84563fedd760b20c988d5dcc2c856872a40b98a9a1355f640017b0025a23",
+      "libsharpyuv.dll": "9130eba5baae8ed5a2ff846df1b909ec2eb6be64bfe98496158f18cbbd244b70",
+      "deflate.dll": "7c93c0517d760a9c3c2286dfcba0243631ccd8c61ca3d16af8197e800b3183bf",
+      "jbig.dll": "9e7466555660f594473ba069c2ed267be4f85fc9ae7bda5f074f2dd2c4017376",
+      "Lerc.dll": "5d06ab0845af4a7cfe68d60f52a33f87ed84afa1af1179587e0c115723f9fbcf",
+      "liblzma.dll": "4d13fb165b3b6937cf4c8892b9c0b546a0a871e2c84159c851fed351d0b863a9",
+      "zstd.dll": "04151ec4a2dc0d8e80fb3de735520d05ba5e848025fc87376dc8f30508693b9d",
+      "bz2.dll": "55501dae737d50217d5628a76bf95d19cd84f46f895d1242987d27d87b1485ec",
+      "b2.dll": "737ec01453922e5005c46815f9ff49ba1eec273a52fe9bc918618c0336008584",
+      "lz4.dll": "98516aa94b4d4bdda974ba6c6a3d200cd2a60e8e1d82d20bc3e153d8e5aeea67",
+      "libexpat.dll": "ffac915bd587ba88b8a8db0b770e51da981d4554235d4586695902ea6e55e487",
+      "tessdata/eng.traineddata": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+      "tessdata/osd.traineddata": "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff"
+    },
+    "file_components": {
+      "tesseract.exe": {
+        "component": "Tesseract (UB source tag)",
+        "version": "5.4.0 source tag 5.4.0.20240606",
+        "license": "Apache-2.0 original engine; linked OCR combination GPLv3",
+        "origin": [
+          "https://codeload.github.com/UB-Mannheim/tesseract/tar.gz/refs/tags/v5.4.0.20240606"
+        ]
+      },
+      "tesseract54.dll": {
+        "component": "Tesseract (UB source tag)",
+        "version": "5.4.0 source tag 5.4.0.20240606",
+        "license": "Apache-2.0 original engine; linked OCR combination GPLv3",
+        "origin": [
+          "https://codeload.github.com/UB-Mannheim/tesseract/tar.gz/refs/tags/v5.4.0.20240606"
+        ]
+      },
+      "archive.dll": {
+        "component": "libarchive",
+        "version": "3.7.4",
+        "license": "BSD-2-Clause and file-specific permissive terms",
+        "origin": [
+          "https://codeload.github.com/libarchive/libarchive/tar.gz/refs/tags/v3.7.4"
+        ]
+      },
+      "leptonica-1.84.1.dll": {
+        "component": "Leptonica",
+        "version": "1.84.1",
+        "license": "BSD-2-Clause",
+        "origin": [
+          "https://codeload.github.com/DanBloomberg/leptonica/tar.gz/refs/tags/1.84.1"
+        ]
+      },
+      "gif.dll": {
+        "component": "giflib",
+        "version": "5.2.2",
+        "license": "MIT and ISC for original OpenBSD reallocarray file",
+        "origin": [
+          "Extracted unchanged from mingw-w64-giflib-5.2.2-1.src.tar.zst; see outer archive manifest"
+        ]
+      },
+      "jpeg62.dll": {
+        "component": "libjpeg-turbo",
+        "version": "3.0.3",
+        "license": "BSD-3-Clause AND IJG AND Zlib",
+        "origin": [
+          "https://codeload.github.com/libjpeg-turbo/libjpeg-turbo/tar.gz/refs/tags/3.0.3"
+        ]
+      },
+      "openjp2.dll": {
+        "component": "OpenJPEG",
+        "version": "2.5.2",
+        "license": "BSD-2-Clause",
+        "origin": [
+          "https://codeload.github.com/uclouvain/openjpeg/tar.gz/refs/tags/v2.5.2"
+        ]
+      },
+      "libpng16.dll": {
+        "component": "libpng + APNG",
+        "version": "1.6.43 + pinned Mozilla APNG patch",
+        "license": "libpng-2.0 and original historical notices",
+        "origin": [
+          "https://downloads.sourceforge.net/sourceforge/libpng/libpng-1.6.43.tar.xz"
+        ]
+      },
+      "zlib1.dll": {
+        "component": "zlib",
+        "version": "1.3.1",
+        "license": "Zlib",
+        "origin": [
+          "https://zlib.net/fossils/zlib-1.3.1.tar.gz"
+        ]
+      },
+      "tiff.dll": {
+        "component": "libtiff",
+        "version": "4.6.0",
+        "license": "libtiff permissive terms; linked JBIG combination subject to GPLv3",
+        "origin": [
+          "https://download.osgeo.org/libtiff/tiff-4.6.0.tar.gz"
+        ]
+      },
+      "libwebpmux.dll": {
+        "component": "libwebp / SharpYUV",
+        "version": "1.4.0",
+        "license": "BSD-3-Clause and original notices",
+        "origin": [
+          "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.4.0.tar.gz"
+        ]
+      },
+      "libwebp.dll": {
+        "component": "libwebp / SharpYUV",
+        "version": "1.4.0",
+        "license": "BSD-3-Clause and original notices",
+        "origin": [
+          "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.4.0.tar.gz"
+        ]
+      },
+      "libsharpyuv.dll": {
+        "component": "libwebp / SharpYUV",
+        "version": "1.4.0",
+        "license": "BSD-3-Clause and original notices",
+        "origin": [
+          "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.4.0.tar.gz"
+        ]
+      },
+      "deflate.dll": {
+        "component": "libdeflate",
+        "version": "1.20",
+        "license": "MIT",
+        "origin": [
+          "https://codeload.github.com/ebiggers/libdeflate/tar.gz/refs/tags/v1.20"
+        ]
+      },
+      "jbig.dll": {
+        "component": "JBIG-KIT",
+        "version": "2.1",
+        "license": "GPL-2.0-or-later; GPLv3-compatible route selected for combined OCR",
+        "origin": [
+          "https://www.cl.cam.ac.uk/~mgk25/jbigkit/download/jbigkit-2.1.tar.gz"
+        ]
+      },
+      "Lerc.dll": {
+        "component": "LERC",
+        "version": "4.0.0",
+        "license": "Apache-2.0",
+        "origin": [
+          "https://codeload.github.com/Esri/lerc/tar.gz/refs/tags/v4.0.0"
+        ]
+      },
+      "liblzma.dll": {
+        "component": "XZ liblzma",
+        "version": "5.6.2",
+        "license": "0BSD / public domain / original file-specific library terms",
+        "origin": [
+          "https://github.com/tukaani-project/xz/releases/download/v5.6.2/xz-5.6.2.tar.xz"
+        ]
+      },
+      "zstd.dll": {
+        "component": "Zstandard",
+        "version": "1.5.6",
+        "license": "BSD-3-Clause selected (upstream GPL alternative retained)",
+        "origin": [
+          "https://codeload.github.com/facebook/zstd/tar.gz/refs/tags/v1.5.6"
+        ]
+      },
+      "bz2.dll": {
+        "component": "bzip2 library",
+        "version": "1.0.8",
+        "license": "bzip2-1.0.6",
+        "origin": [
+          "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz"
+        ]
+      },
+      "b2.dll": {
+        "component": "libb2",
+        "version": "0.98.1",
+        "license": "CC0-1.0 and file-specific notices",
+        "origin": [
+          "https://github.com/BLAKE2/libb2/releases/download/v0.98.1/libb2-0.98.1.tar.gz"
+        ]
+      },
+      "lz4.dll": {
+        "component": "LZ4 library",
+        "version": "1.9.4",
+        "license": "BSD-2-Clause",
+        "origin": [
+          "https://codeload.github.com/lz4/lz4/tar.gz/refs/tags/v1.9.4"
+        ]
+      },
+      "libexpat.dll": {
+        "component": "Expat (OCR archive metadata)",
+        "version": "2.6.2",
+        "license": "MIT",
+        "origin": [
+          "https://github.com/libexpat/libexpat/tree/R_2_6_2"
+        ]
+      },
+      "tessdata/eng.traineddata": {
+        "component": "Tesseract model eng.traineddata",
+        "version": "tessdata_fast4.0.0",
+        "license": "Apache-2.0, exact tessdata_fast 4.0.0 COPYING",
+        "origin": [
+          "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.0.0/eng.traineddata"
+        ]
+      },
+      "tessdata/osd.traineddata": {
+        "component": "Tesseract model osd.traineddata",
+        "version": "tessdata_fast4.0.0",
+        "license": "Apache-2.0, exact tessdata_fast 4.0.0 COPYING",
+        "origin": [
+          "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.0.0/osd.traineddata"
+        ]
+      }
+    },
+    "compiler": "MSVC19.44.35229.0 / Build Tools17.14.41 / WindowsSDK10.0.22621.0",
+    "cmake": "3.31.10",
+    "recipe": "scripts/build_ocr_sources.py",
+    "recipe_sha256": "5e3860a9d3c2c848e2affab93ba18f7b8737772f8ae02ad68a1b5a98b025c1f9",
+    "source_inputs": "licenses/ocr-source-inputs.json",
+    "source_correspondence": "licenses/ocr-source-correspondence.json",
+    "configure_receipts": [
+      {
+        "component": "archive",
+        "options": [
+          "-DENABLE_TEST=OFF",
+          "-DENABLE_TAR=OFF",
+          "-DENABLE_CPIO=OFF",
+          "-DENABLE_CAT=OFF",
+          "-DENABLE_OPENSSL=OFF",
+          "-DENABLE_NETTLE=OFF",
+          "-DENABLE_MBEDTLS=OFF",
+          "-DENABLE_CNG=ON",
+          "-DENABLE_ICONV=OFF",
+          "-DENABLE_LIBXML2=OFF",
+          "-DLIBB2_INCLUDE_DIR=${PREFIX}\\include",
+          "-DLIBB2_LIBRARY=${PREFIX}\\lib\\b2.lib",
+          "-DCMAKE_REQUIRED_INCLUDES=${PREFIX}\\include",
+          "-U",
+          "HAVE_EXPAT_H"
+        ]
+      },
+      {
+        "component": "b2",
+        "options": []
+      },
+      {
+        "component": "bz2",
+        "options": []
+      },
+      {
+        "component": "deflate",
+        "options": [
+          "-DLIBDEFLATE_BUILD_SHARED_LIB=ON",
+          "-DLIBDEFLATE_BUILD_STATIC_LIB=OFF",
+          "-DLIBDEFLATE_BUILD_GZIP=OFF",
+          "-DLIBDEFLATE_BUILD_TESTS=OFF"
+        ]
+      },
+      {
+        "component": "expat",
+        "options": [
+          "-DEXPAT_SHARED_LIBS=ON",
+          "-DEXPAT_BUILD_TESTS=OFF",
+          "-DEXPAT_BUILD_EXAMPLES=OFF",
+          "-DEXPAT_BUILD_TOOLS=OFF",
+          "-DEXPAT_BUILD_DOCS=OFF"
+        ]
+      },
+      {
+        "component": "gif",
+        "options": []
+      },
+      {
+        "component": "jbig",
+        "options": []
+      },
+      {
+        "component": "jpeg",
+        "options": [
+          "-DENABLE_SHARED=ON",
+          "-DENABLE_STATIC=OFF",
+          "-DWITH_SIMD=OFF",
+          "-DWITH_JAVA=OFF"
+        ]
+      },
+      {
+        "component": "leptonica",
+        "options": [
+          "-DSW_BUILD=OFF",
+          "-DBUILD_PROG=OFF",
+          "-DSTRICT_CONF=ON",
+          "-DENABLE_ZLIB=ON",
+          "-DENABLE_PNG=ON",
+          "-DENABLE_GIF=ON",
+          "-DENABLE_JPEG=ON",
+          "-DENABLE_TIFF=ON",
+          "-DENABLE_WEBP=ON",
+          "-DENABLE_OPENJPEG=ON"
+        ]
+      },
+      {
+        "component": "lerc",
+        "options": [
+          "-DBUILD_TESTING=OFF"
+        ]
+      },
+      {
+        "component": "lz4",
+        "options": [
+          "-DBUILD_SHARED_LIBS=ON",
+          "-DBUILD_STATIC_LIBS=OFF",
+          "-DLZ4_BUILD_CLI=OFF",
+          "-DLZ4_BUILD_LEGACY_LZ4C=OFF"
+        ]
+      },
+      {
+        "component": "openjpeg",
+        "options": [
+          "-DBUILD_CODEC=OFF",
+          "-DBUILD_TESTING=OFF",
+          "-DBUILD_DOC=OFF",
+          "-DBUILD_JPIP=OFF"
+        ]
+      },
+      {
+        "component": "png",
+        "options": [
+          "-DPNG_SHARED=ON",
+          "-DPNG_STATIC=OFF",
+          "-DPNG_TESTS=OFF",
+          "-DPNG_TOOLS=OFF"
+        ]
+      },
+      {
+        "component": "tesseract",
+        "options": [
+          "-DSW_BUILD=OFF",
+          "-DBUILD_TRAINING_TOOLS=OFF",
+          "-DBUILD_TESTS=OFF",
+          "-DOPENMP_BUILD=OFF",
+          "-DENABLE_NATIVE=OFF",
+          "-DDISABLE_CURL=ON",
+          "-DDISABLE_ARCHIVE=OFF",
+          "-DDISABLE_TIFF=OFF",
+          "-DGRAPHICS_DISABLED=ON",
+          "-DLeptonica_DIR=${PREFIX}\\cmake"
+        ]
+      },
+      {
+        "component": "tiff",
+        "options": [
+          "-Dtiff-tools=OFF",
+          "-Dtiff-tests=OFF",
+          "-Dtiff-contrib=OFF",
+          "-Dtiff-docs=OFF"
+        ]
+      },
+      {
+        "component": "webp",
+        "options": [
+          "-DWEBP_BUILD_ANIM_UTILS=OFF",
+          "-DWEBP_BUILD_CWEBP=OFF",
+          "-DWEBP_BUILD_DWEBP=OFF",
+          "-DWEBP_BUILD_GIF2WEBP=OFF",
+          "-DWEBP_BUILD_IMG2WEBP=OFF",
+          "-DWEBP_BUILD_VWEBP=OFF",
+          "-DWEBP_BUILD_WEBPMUX=OFF",
+          "-DWEBP_BUILD_WEBPINFO=OFF",
+          "-DWEBP_BUILD_EXTRAS=OFF"
+        ]
+      },
+      {
+        "component": "xz",
+        "options": [
+          "-DXZ_TOOL_XZ=OFF",
+          "-DXZ_TOOL_XZDEC=OFF",
+          "-DXZ_TOOL_LZMADEC=OFF",
+          "-DXZ_TOOL_LZMAINFO=OFF",
+          "-DENABLE_NLS=OFF"
+        ]
+      },
+      {
+        "component": "zlib",
+        "options": [
+          "-DZLIB_BUILD_EXAMPLES=OFF"
+        ]
+      },
+      {
+        "component": "zstd",
+        "options": [
+          "-DZSTD_BUILD_SHARED=ON",
+          "-DZSTD_BUILD_STATIC=OFF",
+          "-DZSTD_BUILD_PROGRAMS=OFF",
+          "-DZSTD_BUILD_TESTS=OFF",
+          "-DCMAKE_RC_FLAGS=/I${SOURCE}\\zstd\\zstd-1.5.6\\lib"
+        ]
+      }
+    ],
+    "archive_xml_positive": true,
+    "image_format_proof_reuse": "All image codec DLLs, Tesseract executable/core and model hashes are unchanged from nine successful format tests; archive.dll changed and libexpat.dll added. Final three PNG CLI smokes and valid XML archive test passed.",
+    "image_formats": [
+      {
+        "format": "png",
+        "returncode": 0,
+        "milliseconds": 737.3,
+        "recognized": "We need to find a way out of here.",
+        "passed": true,
+        "sha256": "4f47fd548f285c05703fa8acb46ecb3bb6956678d5b0193580458e475a4cf205"
+      },
+      {
+        "format": "apng",
+        "returncode": 0,
+        "milliseconds": 791.84,
+        "recognized": "We need to find a way out of here.",
+        "passed": true,
+        "sha256": "611e026d648a1d6397a3d3c575f8eac92ef1db578aef669361cb6de6cbba87d4"
+      },
+      {
+        "format": "bmp",
+        "returncode": 0,
+        "milliseconds": 673.85,
+        "recognized": "We need to find a way out of here.",
+        "passed": true,
+        "sha256": "17e6487be85124524f350528b4549d266142e27420366611179b6a0d00fc1811"
+      },
+      {
+        "format": "pnm",
+        "returncode": 0,
+        "milliseconds": 770.68,
+        "recognized": "We need to find a way out of here.",
+        "passed": true,
+        "sha256": "755cd526eaaa440f34d3e1a98a7d65d39312fcb09382f20111fa702171ed86fd"
+      },
+      {
+        "format": "jpg",
+        "returncode": 0,
+        "milliseconds": 746.47,
+        "recognized": "We need to find a way out of here.",
+        "passed": true,
+        "sha256": "e3db00dd0f3a5a4092b7cd15a734ed34d0661856aa843e7c554ed4cd1fed1e6b"
+      },
+      {
+        "format": "gif",
+        "returncode": 0,
+        "milliseconds": 764.32,
+        "recognized": "We need to find a way out of here.",
+        "passed": true,
+        "sha256": "b254c9b0382fc8a766b59c917154f9c66efe8c6172b7f5086da30f147dc38de6"
+      },
+      {
+        "format": "tif",
+        "returncode": 0,
+        "milliseconds": 756.39,
+        "recognized": "We need to find a way out of here.",
+        "passed": true,
+        "sha256": "3d049fe8470ca84eb9090dd7da872de14459ceac6543b7abab03e68c54b77471"
+      },
+      {
+        "format": "webp",
+        "returncode": 0,
+        "milliseconds": 951.04,
+        "recognized": "We need to find a way out of here.",
+        "passed": true,
+        "sha256": "1708d5d55927f1f1f51cdf80473d54b7cccefce264649e2f476aeb75125eb624"
+      },
+      {
+        "format": "jp2",
+        "returncode": 0,
+        "milliseconds": 811.73,
+        "recognized": "We need to find a way out of here.",
+        "passed": true,
+        "sha256": "78d86b168fc16d000ea058bef8c6fefe42cdc141cc1dcd9ff7d5484c1ea5fc61"
+      }
+    ],
+    "tiff_codecs": {
+      "JPEG": true,
+      "DEFLATE": true,
+      "JBIG": true,
+      "LZMA": true,
+      "ZSTD": true,
+      "WEBP": true,
+      "LERC": true
+    },
+    "apng_exports": true,
+    "build_only_dlls_not_in_import_closure": [
+      "libexpat.dll",
+      "libwebpdecoder.dll",
+      "libwebpdemux.dll",
+      "turbojpeg.dll"
+    ],
+    "performance": [
+      {
+        "engine": "baseline",
+        "index": 0,
+        "milliseconds": 496.64,
+        "passed": true
+      },
+      {
+        "engine": "baseline",
+        "index": 1,
+        "milliseconds": 554.26,
+        "passed": true
+      },
+      {
+        "engine": "baseline",
+        "index": 2,
+        "milliseconds": 514.65,
+        "passed": true
+      },
+      {
+        "engine": "source_build_before_expat",
+        "index": 0,
+        "milliseconds": 756.09,
+        "passed": true
+      },
+      {
+        "engine": "source_build_before_expat",
+        "index": 1,
+        "milliseconds": 752.95,
+        "passed": true
+      },
+      {
+        "engine": "source_build_before_expat",
+        "index": 2,
+        "milliseconds": 659.13,
+        "passed": true
+      },
+      {
+        "engine": "interim_expat_header_not_detected",
+        "index": 0,
+        "milliseconds": 732.04,
+        "passed": true
+      },
+      {
+        "engine": "interim_expat_header_not_detected",
+        "index": 1,
+        "milliseconds": 725.4,
+        "passed": true
+      },
+      {
+        "engine": "interim_expat_header_not_detected",
+        "index": 2,
+        "milliseconds": 705.88,
+        "passed": true
+      },
+      {
+        "engine": "source_build_final_with_xml",
+        "index": 0,
+        "milliseconds": 719.09,
+        "passed": true
+      },
+      {
+        "engine": "source_build_final_with_xml",
+        "index": 1,
+        "milliseconds": 710.76,
+        "passed": true
+      },
+      {
+        "engine": "source_build_final_with_xml",
+        "index": 2,
+        "milliseconds": 724.82,
+        "passed": true
+      }
+    ],
+    "performance_limits": "One fixed PNG measurement per engine/sample, including process startup; not provider latency or a statistical benchmark. Source-build samples were slower and are retained unchanged.",
+    "microsoft_runtime": "External prerequisite; do not bundle VC DLL copies",
+    "source_modifications": "Original pinned Mozilla APNG patch adapted only for1.6.43 version context and export ordinals; gif strtok_r=strtok_s compile mapping; generic BLAKE2 reference build with generated config; ZSTD resource include directory; upstream zlib filename-only rename"
+  },
+  "vc_runtime": "External Microsoft prerequisite; no copies bundled"
+}

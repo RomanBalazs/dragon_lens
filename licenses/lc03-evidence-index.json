@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "evidence": [
+    {
+      "id": "NET01-1",
+      "sha256": "da4037a0fe0d2ea4be7d438bdb6279f4eaff1d48f93e0a67975bfc28cc45af63",
+      "bytes": 9810,
+      "origin": "https://pypi.org/integrity/scipy-openblas64/0.3.34.237.2/scipy_openblas64-0.3.34.237.2-py3-none-win_amd64.whl/provenance",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-2",
+      "sha256": "e2e3c64edab172132f77ce89a0e8c190db1cd30936a096344f45893bd5b75f8a",
+      "bytes": 114,
+      "origin": "https://api.github.com/repos/MacPython/openblas-libs/git/ref/tags/v0.3.34.237.2",
+      "role": "HTTP404; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-3",
+      "sha256": "e8654648f4b476ddf6e30db6c83cca0e979616573a1347627df962f26827b2b6",
+      "bytes": 147,
+      "origin": "https://api.github.com/repos/MacPython/openblas-libs/commits/v0.3.34.237.2",
+      "role": "HTTP422; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-4",
+      "sha256": "8c177a38af7c68d455e9554231def022cc2bcf62c1d3dab3626aaf5c319a5e04",
+      "bytes": 110,
+      "origin": "https://api.github.com/repos/MacPython/openblas-libs/git/trees/v0.3.34.237.2?recursive=1",
+      "role": "HTTP404; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-5",
+      "sha256": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
+      "bytes": 14,
+      "origin": "https://codeload.github.com/MacPython/openblas-libs/tar.gz/refs/tags/v0.3.34.237.2",
+      "role": "HTTP404; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-6",
+      "sha256": "818b94efaa7bcf067a7470349f3ee938232cd4613aa67014c6b6a64241a49fbd",
+      "bytes": 41724,
+      "origin": "https://doc.qt.io/qt-6.12/sbom.html",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-7",
+      "sha256": "b5bfda6cab6900031fc0597a73bdfe9368e375db3e31d23c3cc2618cdcd93518",
+      "bytes": 88635,
+      "origin": "https://doc.qt.io/qt-6/licenses-used-in-qt.html",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-8",
+      "sha256": "4e44ffea2f2a76d6a80d8d223b97fae88defcffa1c40e1a78ae418763c61a9f3",
+      "bytes": 24587,
+      "origin": "https://doc.qt.io/qt-6.12/licensing.html",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-9",
+      "sha256": "dabdfd2a5490533cbaf25814241ddc1a1b1f48f80633ce6a39ccc085d033d9d2",
+      "bytes": 266899,
+      "origin": "https://wiki.qt.io/SBOM",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-10",
+      "sha256": "be19eacc5cd6f60be7bb779aa73e20b99c71e5b9e3636d53f4521821d0fd5e0d",
+      "bytes": 49234,
+      "origin": "https://wiki.qt.io/Licensing_in_Qt%27s_modules",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET01-11",
+      "sha256": "3644593986bb393c4e4395c98120afe3d7af7570a12656bc9f89658a42d8424c",
+      "bytes": 2074,
+      "origin": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET02-1",
+      "sha256": "eaf139ea5fccdc3f2c08a5901e48ed51f62a8c6aae450d23567119da3595b24c",
+      "bytes": 21863,
+      "origin": "https://api.github.com/repos/MacPython/openblas-libs/commits/596ed7c42625e6a85b03cd1112b019d2e4c4b350",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET02-2",
+      "sha256": "6d3459cf7b85601146147011be0d5f405980b2baf8092d117feb4f1d7b55baec",
+      "bytes": 14055,
+      "origin": "https://api.github.com/repos/MacPython/openblas-libs/git/trees/596ed7c42625e6a85b03cd1112b019d2e4c4b350?recursive=1",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET02-3",
+      "sha256": "2b5c5ce203fa20a6f70931a87c112e721b8563f960847362cbe066cb4dcee94f",
+      "bytes": 406948,
+      "origin": "https://codeload.github.com/MacPython/openblas-libs/tar.gz/596ed7c42625e6a85b03cd1112b019d2e4c4b350",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET02-4",
+      "sha256": "6e44ea52964c88bfc57afb8fd4f24ed98ef9f031717fd2f2935e12bf2696c84e",
+      "bytes": 12965,
+      "origin": "https://api.github.com/repos/MacPython/openblas-libs/actions/runs/39048610721",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET02-5",
+      "sha256": "359edc5a03ad6f4d1ced2037a91529d9df220f7ba4e87c064332bbab318a192d",
+      "bytes": 77469,
+      "origin": "https://api.github.com/repos/MacPython/openblas-libs/actions/runs/39048610721/jobs?per_page=100",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "NET02-6",
+      "sha256": "eaa04f22dd7cccd8193038c782ade9c6ba485dcb2fb057cb905bf5093ddaea73",
+      "bytes": 17055,
+      "origin": "https://api.github.com/repos/MacPython/openblas-libs/actions/runs/39048610721/artifacts?per_page=100",
+      "role": "HTTP200; raw evidence, not automatically successful proof"
+    },
+    {
+      "id": "GNU-09",
+      "sha256": "986a5e64105f19e3e2ef1530fd1264b16807f8deadf56d6e826bbacf3edd4523",
+      "bytes": 15747,
+      "origin": "https://www.gnu.org/licenses/gcc-exception-3.1.html",
+      "role": "Previously cached official document, reused by exact SHA256"
+    },
+    {
+      "id": "GNU-10",
+      "sha256": "5d711a5b32f92ff218c13dbc3ab51b46821b91e0eb9f670b16135b4e9cbb2f4c",
+      "bytes": 26264,
+      "origin": "https://www.gnu.org/licenses/gcc-exception-3.1-faq.html",
+      "role": "Previously cached official document, reused by exact SHA256"
+    },
+    {
+      "id": "SRC-qtbase-6.12.0",
+      "sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+      "bytes": 51220268,
+      "origin": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz",
+      "role": "Previously reviewed official version-specific full source archive"
+    },
+    {
+      "id": "SRC-qtsvg-6.12.0",
+      "sha256": "e4ab39534ec97987b1b9b60ef7f4d3253d5912a69f8c713a01753174a4029331",
+      "bytes": 2341876,
+      "origin": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz",
+      "role": "Previously reviewed official version-specific full source archive"
+    },
+    {
+      "id": "SRC-qtimageformats-6.12.0",
+      "sha256": "0943132b5db8de6b6a7f1d162682173e8763c7ed94e80fd39113292845f67762",
+      "bytes": 1848620,
+      "origin": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtimageformats-everywhere-src-6.12.0.tar.xz",
+      "role": "Previously reviewed official version-specific full source archive"
+    },
+    {
+      "id": "SRC-pyside-shiboken-6.12.0",
+      "sha256": "099c1a597cf33c1b000e11cf68a0b82d216fb802bf81726efc720394f10c7751",
+      "bytes": 18211772,
+      "origin": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/pyside-setup-everywhere-src-6.12.0.tar.xz",
+      "role": "Previously reviewed official version-specific full source archive"
+    },
+    {
+      "id": "SRC-qttranslations-6.12.0",
+      "sha256": "85929c0c30d6f273f23bd879bb69803ea17b010ab73cab2f8abf95357f6f6bbb",
+      "bytes": 1745884,
+      "origin": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qttranslations-everywhere-src-6.12.0.tar.xz",
+      "role": "Previously reviewed official version-specific full source archive"
+    },
+    {
+      "id": "SRC-mesa-11.2.2",
+      "sha256": "40e148812388ec7c6d7b6657d5a16e2e8dabba8b97ddfceea5197947647bdfb4",
+      "bytes": 7860932,
+      "origin": "https://archive.mesa3d.org/older-versions/11.x/11.2.2/mesa-11.2.2.tar.xz",
+      "role": "Previously reviewed exact cached source archive; not independent binary rebuild proof"
+    },
+    {
+      "id": "SRC-llvm-3.6.2",
+      "sha256": "f60dc158bfda6822de167e87275848969f0558b3134892ff54fced87e4667b94",
+      "bytes": 12802380,
+      "origin": "https://releases.llvm.org/3.6.2/llvm-3.6.2.src.tar.xz",
+      "role": "Previously reviewed exact cached source archive; not independent binary rebuild proof"
+    },
+    {
+      "id": "SRC-gcc-10.3.0",
+      "sha256": "64f404c1a650f27fc33da242e1f2df54952e3963a49e06e73f6940f3223ac344",
+      "bytes": 76692288,
+      "origin": "https://ftp.gnu.org/gnu/gcc/gcc-10.3.0/gcc-10.3.0.tar.xz",
+      "role": "Previously reviewed exact cached source archive; not independent binary rebuild proof"
+    }
+  ],
+  "independent_sigstore_verified": false,
+  "compiled_payload_changed": false
+}

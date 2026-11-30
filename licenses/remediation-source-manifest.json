@@ -1,0 +1,161 @@
+[
+  {
+    "component": "cpython-3.13.17",
+    "archive": "Python-3.13.17.tar.xz",
+    "origin_url": "https://www.python.org/ftp/python/3.13.17/Python-3.13.17.tar.xz",
+    "sha256": "6020bd10aff3bf4821be16f088ebb1591beb7b811dcd8fab1da8f7c22a7b27e7",
+    "notices": [
+      {
+        "path": "licenses/upstream/cpython-3.13.17/Doc/copyright.rst",
+        "sha256": "2f455e3bd119869bf01369ab852d87d11c9e67e5351a7ebc64ab2c0af344aff6",
+        "bytes": 451
+      },
+      {
+        "path": "licenses/upstream/cpython-3.13.17/Doc/license.rst",
+        "sha256": "952ac05720d7f1dcb63589b35eb0931b1442eb250230a4ad31198eddf0ad6abc",
+        "bytes": 58181
+      },
+      {
+        "path": "licenses/upstream/cpython-3.13.17/Doc/using/mac_installer_03_license.png",
+        "sha256": "76d77efe7ccf2f8cc8e49e340843cf7552c3da011d49e94481d3420f1a57dbba",
+        "bytes": 120419
+      },
+      {
+        "path": "licenses/upstream/cpython-3.13.17/LICENSE",
+        "sha256": "78b12c3a81360b357002334f0e70ea0e92eebf7a9b358805c03c48484945f3bb",
+        "bytes": 13809
+      },
+      {
+        "path": "licenses/upstream/cpython-3.13.17/Mac/BuildScript/resources/License.rtf",
+        "sha256": "ab6df6040a4e24babad38f98454eb3263722fa6a1c441bfaa271798efbe55f27",
+        "bytes": 15068
+      },
+      {
+        "path": "licenses/upstream/cpython-3.13.17/Modules/expat/COPYING",
+        "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87",
+        "bytes": 1144
+      },
+      {
+        "path": "licenses/upstream/cpython-3.13.17/Tools/msi/bundle/bootstrap/LICENSE.txt",
+        "sha256": "cb95daf98edda8e08a242e1060691b6941f0911692bf468a3f9c5e4b58c09b8f",
+        "bytes": 3273
+      }
+    ],
+    "source_artifact_preserved": true
+  },
+  {
+    "component": "cpython-deps-libffi-3.4.4",
+    "archive": "cpython-deps-libffi-3.4.4.tar.gz",
+    "origin_url": "https://github.com/python/cpython-source-deps/archive/refs/tags/libffi-3.4.4.tar.gz",
+    "sha256": "9d802681adfea27d84cae0487a785fb9caa925bdad44c401b364c59ab2b8edda",
+    "notices": [
+      {
+        "path": "licenses/upstream/cpython-deps-libffi-3.4.4/LICENSE",
+        "sha256": "2c9c2acb9743e6b007b91350475308aee44691d96aa20eacef8e199988c8c388",
+        "bytes": 1132
+      },
+      {
+        "path": "licenses/upstream/cpython-deps-libffi-3.4.4/LICENSE-BUILDTOOLS",
+        "sha256": "e67978cd18816c0cb7d29aaaacde7b7447402c2fb321a051698890a8eaedda94",
+        "bytes": 18698
+      }
+    ],
+    "source_artifact_preserved": true
+  },
+  {
+    "component": "cpython-deps-openssl-3.5.9",
+    "archive": "cpython-deps-openssl-3.5.9.tar.gz",
+    "origin_url": "https://github.com/python/cpython-source-deps/archive/refs/tags/openssl-3.5.9.tar.gz",
+    "sha256": "d6cf0d9a651f25fe506f6b3dc133a80b9b79a0bc565f570dcf8fdbd597551485",
+    "notices": [
+      {
+        "path": "licenses/upstream/cpython-deps-openssl-3.5.9/AUTHORS.md",
+        "sha256": "b9f638dfc06b59c2d3b808186c3b30f713805a5db390f5b77b1703ac58acb83e",
+        "bytes": 1022
+      },
+      {
+        "path": "licenses/upstream/cpython-deps-openssl-3.5.9/LICENSE.txt",
+        "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+        "bytes": 10175
+      },
+      {
+        "path": "licenses/upstream/cpython-deps-openssl-3.5.9/external/perl/Text-Template-1.56/LICENSE",
+        "sha256": "9837f05336ef3cbacb6a96e1672a0426d81ad01191f214b8d48e22ca62338181",
+        "bytes": 18412
+      },
+      {
+        "path": "licenses/upstream/cpython-deps-openssl-3.5.9/util/perl/OpenSSL/copyright.pm",
+        "sha256": "04213b69dbebc8ba0dd8a6216af1d9422f9b63619c1cf2f1d8aa107b83bbb608",
+        "bytes": 1145
+      }
+    ],
+    "source_artifact_preserved": true
+  },
+  {
+    "component": "cpython-deps-sqlite-3.50.4.0",
+    "archive": "cpython-deps-sqlite-3.50.4.0.tar.gz",
+    "origin_url": "https://github.com/python/cpython-source-deps/archive/refs/tags/sqlite-3.50.4.0.tar.gz",
+    "sha256": "fb5ab81f27612b0a7b4861ba655906c76dc85ee969e7a4905d2075aff931e8d0",
+    "notices": [],
+    "source_artifact_preserved": true
+  },
+  {
+    "component": "Official PSF NuGet native runtime",
+    "notice": "licenses/upstream/cpython-3.13.17/official-nuget-LICENSE.txt",
+    "sha256": "62bec384df47b0328307db41455ff6ea2559e5546b394ac69148561b21703120",
+    "scope": "PSF and historical Python license; dependent component notices remain separate"
+  },
+  {
+    "component": "cpython-deps-mpdecimal-4.0.0",
+    "archive": "cpython-deps-mpdecimal-4.0.0.tar.gz",
+    "origin_url": "https://github.com/python/cpython-source-deps/archive/refs/tags/mpdecimal-4.0.0.tar.gz",
+    "sha256": "338fac3fb8cdd60f406b6326431338756f58a8af94229ffd9bf1e7c2b1ad71ca",
+    "notices": [
+      {
+        "path": "licenses/upstream/cpython-deps-mpdecimal-4.0.0/COPYRIGHT.txt",
+        "sha256": "2713324211652ce4a60e6e21e54f9dc3004299e591b0933a352f1a89c5fb53c2",
+        "bytes": 1285
+      },
+      {
+        "path": "licenses/upstream/cpython-deps-mpdecimal-4.0.0/doc/COPYRIGHT.txt",
+        "sha256": "25329ef0e2a8823b88786a39f168304a65a3138f720ab39ffc1e9fbee67b74a9",
+        "bytes": 2943
+      }
+    ],
+    "source_artifact_preserved": true
+  },
+  {
+    "component": "cpython-deps-xz-5.2.5",
+    "archive": "cpython-deps-xz-5.2.5.tar.gz",
+    "origin_url": "https://github.com/python/cpython-source-deps/archive/refs/tags/xz-5.2.5.tar.gz",
+    "sha256": "a15c168e39e87d750c3dc766edc7f19bdda57dacf01e509678467eace91ad282",
+    "notices": [
+      {
+        "path": "licenses/upstream/cpython-deps-xz-5.2.5/AUTHORS",
+        "sha256": "72d7a7ee8a4eaca5d0b53f20609eff95d5e6f9e155ecce98127414b8215b0b15",
+        "bytes": 1043
+      },
+      {
+        "path": "licenses/upstream/cpython-deps-xz-5.2.5/COPYING",
+        "sha256": "bcb02973ef6e87ea73d331b3a80df7748407f17efdb784b61b47e0e610d3bb5c",
+        "bytes": 2775
+      },
+      {
+        "path": "licenses/upstream/cpython-deps-xz-5.2.5/COPYING.GPLv2",
+        "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+        "bytes": 18092
+      },
+      {
+        "path": "licenses/upstream/cpython-deps-xz-5.2.5/COPYING.GPLv3",
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "bytes": 35147
+      },
+      {
+        "path": "licenses/upstream/cpython-deps-xz-5.2.5/COPYING.LGPLv2.1",
+        "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+        "bytes": 26530
+      }
+    ],
+    "source_artifact_preserved": true
+  }
+]

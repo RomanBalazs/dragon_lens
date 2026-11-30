@@ -1,0 +1,452 @@
+[
+  {
+    "name": "pillow",
+    "version": "13.0.0",
+    "metadata_license": "MIT-CMU",
+    "project_urls": [
+      "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+      "Changelog, https://github.com/python-pillow/Pillow/releases",
+      "Documentation, https://pillow.readthedocs.io",
+      "Funding, https://tidelift.com/lifter/search/pypi/pillow",
+      "Homepage, https://python-pillow.org",
+      "Mastodon, https://fosstodon.org/@pillow",
+      "Security, https://pillow.readthedocs.io/en/stable/handbook/security.html",
+      "Source, https://github.com/python-pillow/Pillow"
+    ],
+    "pypi_url": "https://pypi.org/pypi/pillow/13.0.0/json",
+    "source_url": "https://files.pythonhosted.org/packages/ce/a4/9cc30690a394a8305e8be4c9036aa16d0dfddadd09079860b582f562496d/pillow-13.0.0.tar.gz",
+    "archive": "pillow-13.0.0.tar.gz",
+    "sha256": "cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510",
+    "bytes": 47058631,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 7
+  },
+  {
+    "name": "numpy",
+    "version": "2.5.5",
+    "metadata_license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "project_urls": [
+      "homepage, https://numpy.org",
+      "documentation, https://numpy.org/doc/",
+      "source, https://github.com/numpy/numpy",
+      "download, https://pypi.org/project/numpy/#files",
+      "tracker, https://github.com/numpy/numpy/issues",
+      "release notes, https://numpy.org/doc/stable/release"
+    ],
+    "pypi_url": "https://pypi.org/pypi/numpy/2.5.5/json",
+    "source_url": "https://files.pythonhosted.org/packages/4e/3a/8770c288c47f0b5c2a786d3c20e79f66fd245f2d42cd232d7cd5e00e83e5/numpy-2.5.5.tar.gz",
+    "archive": "numpy-2.5.5.tar.gz",
+    "sha256": "5cddc243c75114ba845f01b1f87aca1572dbf7b6c2d88636ed3e1d2bccd7f1bf",
+    "bytes": 20873892,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 25
+  },
+  {
+    "name": "opencv-python",
+    "version": "5.1.0.95",
+    "metadata_license": "Apache 2.0",
+    "project_urls": [],
+    "pypi_url": "https://pypi.org/pypi/opencv-python/5.1.0.95/json",
+    "source_url": "https://files.pythonhosted.org/packages/24/a2/97d6867da049747d3cd39ddddbe31d421eec42a2f4edadd2e20d5a84b1da/opencv_python-5.1.0.95.tar.gz",
+    "archive": "opencv_python-5.1.0.95.tar.gz",
+    "sha256": "3d4a901a458e9503c92610f237850cfc970c66b3f1cc94f45f2942715280ebab",
+    "bytes": 83412736,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 29
+  },
+  {
+    "name": "windows-capture",
+    "version": "2.0.1",
+    "metadata_license": "MIT",
+    "project_urls": [],
+    "pypi_url": "https://pypi.org/pypi/windows-capture/2.0.1/json",
+    "source_url": "https://files.pythonhosted.org/packages/85/00/326a51bc2b27bc53e2a3e6d0c8f320af7e65f8315fb0d1d149699ca45995/windows_capture-2.0.1.tar.gz",
+    "archive": "windows_capture-2.0.1.tar.gz",
+    "sha256": "2c2b394f4587b067cf520456f7f64c11b00380851b077a4d061fe5356a9a7645",
+    "bytes": 148413,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 0
+  },
+  {
+    "name": "dxcam",
+    "version": "0.3.0",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Source, https://github.com/ra1nty/DXcam",
+      "Tracker, https://github.com/ra1nty/DXcam/issues"
+    ],
+    "pypi_url": "https://pypi.org/pypi/dxcam/0.3.0/json",
+    "source_url": "https://files.pythonhosted.org/packages/de/b7/b3d3e3fa42f347ac4b37fd639634935b4eefff1d5d61bdf72a6d8b906919/dxcam-0.3.0.tar.gz",
+    "archive": "dxcam-0.3.0.tar.gz",
+    "sha256": "d524da45adf70e044865e7d4e9098e655d6734951781155dda50c1292e20d8bd",
+    "bytes": 48742,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "comtypes",
+    "version": "1.5.0",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Source, https://github.com/enthought/comtypes",
+      "Download, https://github.com/enthought/comtypes/releases",
+      "Issues, https://github.com/enthought/comtypes/issues"
+    ],
+    "pypi_url": "https://pypi.org/pypi/comtypes/1.5.0/json",
+    "source_url": "https://files.pythonhosted.org/packages/21/cf/cd2f9e605c258d216ae48d86918ecff5bc652de338e090df3df4cd5d0d27/comtypes-1.5.0.tar.gz",
+    "archive": "comtypes-1.5.0.tar.gz",
+    "sha256": "831ddb867bc17bc89cac525b4f32132ebd4bef1ffe6432406ec9f5d858c1a122",
+    "bytes": 289180,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "winrt-runtime",
+    "version": "4.2.1",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Documentation, https://pywinrt.readthedocs.io",
+      "Repository, https://github.com/pywinrt/pywinrt",
+      "Changelog, https://github.com/pywinrt/pywinrt/blob/main/runtime/CHANGELOG.md"
+    ],
+    "pypi_url": "https://pypi.org/pypi/winrt-runtime/4.2.1/json",
+    "source_url": "https://files.pythonhosted.org/packages/55/fa/b0234f7d3656919ad02481b711eac6e63fae3628aef7970effa0270cf968/winrt_runtime-4.2.1.tar.gz",
+    "archive": "winrt_runtime-4.2.1.tar.gz",
+    "sha256": "5bd607fe329d4823fe3278105eedc4194efd60bd1eaba18103a93b3b2c90fe4d",
+    "bytes": 450941,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.4",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Bug Tracker, https://github.com/yaml/pyyaml/issues",
+      "CI, https://github.com/yaml/pyyaml/actions",
+      "Documentation, https://pyyaml.org/wiki/PyYAMLDocumentation",
+      "Mailing lists, http://lists.sourceforge.net/lists/listinfo/yaml-core",
+      "Source Code, https://github.com/yaml/pyyaml"
+    ],
+    "pypi_url": "https://pypi.org/pypi/PyYAML/6.0.4/json",
+    "source_url": "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz",
+    "archive": "pyyaml-6.0.4.tar.gz",
+    "sha256": "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a",
+    "bytes": 136336,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "brotli",
+    "version": "1.2.1",
+    "metadata_license": "MIT",
+    "project_urls": [],
+    "pypi_url": "https://pypi.org/pypi/brotli/1.2.1/json",
+    "source_url": "https://files.pythonhosted.org/packages/cf/81/1546c983678a9b4e77cb4718eaedd1b2caf24a6cdbf1eb8775938d22aff7/brotli-1.2.1.tar.gz",
+    "archive": "brotli-1.2.1.tar.gz",
+    "sha256": "02b2f7b5a83485efe448a44ddf7983def05c3bb1dcf917d4f7154070260e13de",
+    "bytes": 7389447,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.3",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+      "Documentation, https://charset-normalizer.readthedocs.io/",
+      "Code, https://github.com/jawah/charset_normalizer",
+      "Issue tracker, https://github.com/jawah/charset_normalizer/issues"
+    ],
+    "pypi_url": "https://pypi.org/pypi/charset-normalizer/3.5.3/json",
+    "source_url": "https://files.pythonhosted.org/packages/c2/c3/cae6d3bdefd96a941ffc247c714ac4babc488a69012e11c058f6c17c6c47/charset_normalizer-3.5.3.tar.gz",
+    "archive": "charset_normalizer-3.5.3.tar.gz",
+    "sha256": "a250888753faa289e2997962fbb17c4960cbdb58575533ca6fceee68c224bdff",
+    "bytes": 189359,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 2
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2",
+    "metadata_license": "BSD-3-Clause",
+    "project_urls": [],
+    "pypi_url": "https://pypi.org/pypi/psutil/7.2.2/json",
+    "source_url": "https://files.pythonhosted.org/packages/aa/c6/d1ddf4abb55e93cebc4f2ed8b5d6dbad109ecb8d63748dd2b20ab5e57ebe/psutil-7.2.2.tar.gz",
+    "archive": "psutil-7.2.2.tar.gz",
+    "sha256": "0746f5f8d406af344fd547f1c8daa5f5c33dbc293bb8d6a16d80b4bb88f59372",
+    "bytes": 493740,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "pyinstaller",
+    "version": "6.22.3",
+    "metadata_license": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+    "project_urls": [
+      "Homepage, https://pyinstaller.org",
+      "Documentation, https://pyinstaller.org",
+      "Source Code, https://github.com/pyinstaller/pyinstaller",
+      "Release Notes, https://pyinstaller.org/en/stable/CHANGES.html"
+    ],
+    "pypi_url": "https://pypi.org/pypi/pyinstaller/6.22.3/json",
+    "source_url": "https://files.pythonhosted.org/packages/63/41/f90302845945abd4ed647933ff5ee7c6ac93983187be67f897b6cb613331/pyinstaller-6.22.3.tar.gz",
+    "archive": "pyinstaller-6.22.3.tar.gz",
+    "sha256": "05eb2f5615503e72939a7224d68b4aff572c6b0438ee4a17d0a4b481f399362d",
+    "bytes": 4437180,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 4
+  },
+  {
+    "name": "pytesseract",
+    "version": "0.3.13",
+    "metadata_license": "Apache License 2.0",
+    "project_urls": [],
+    "pypi_url": "https://pypi.org/pypi/pytesseract/0.3.13/json",
+    "source_url": "https://files.pythonhosted.org/packages/9f/a6/7d679b83c285974a7cb94d739b461fa7e7a9b17a3abfd7bf6cbc5c2394b0/pytesseract-0.3.13.tar.gz",
+    "archive": "pytesseract-0.3.13.tar.gz",
+    "sha256": "4bf5f880c99406f52a3cfc2633e42d9dc67615e69d8a509d74867d3baddb5db9",
+    "bytes": 17689,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "metadata_license": "Apache-2.0",
+    "project_urls": [
+      "Documentation, https://requests.readthedocs.io",
+      "Source, https://github.com/psf/requests"
+    ],
+    "pypi_url": "https://pypi.org/pypi/requests/2.34.2/json",
+    "source_url": "https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz",
+    "archive": "requests-2.34.2.tar.gz",
+    "sha256": "f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed",
+    "bytes": 142856,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 2
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.0",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Changelog, https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+      "Documentation, https://urllib3.readthedocs.io",
+      "Code, https://github.com/urllib3/urllib3",
+      "Issue tracker, https://github.com/urllib3/urllib3/issues",
+      "Security policy, https://urllib3.readthedocs.io/en/latest/security.html"
+    ],
+    "pypi_url": "https://pypi.org/pypi/urllib3/2.8.0/json",
+    "source_url": "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz",
+    "archive": "urllib3-2.8.0.tar.gz",
+    "sha256": "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63",
+    "bytes": 458972,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "certifi",
+    "version": "2026.11.20",
+    "metadata_license": "MPL-2.0",
+    "project_urls": [
+      "Source, https://github.com/certifi/python-certifi"
+    ],
+    "pypi_url": "https://pypi.org/pypi/certifi/2026.11.20/json",
+    "source_url": "https://files.pythonhosted.org/packages/51/33/4cd27639502f010084bcef7a2036391dd637439901341ce1a530f36f6e51/certifi-2026.11.20.tar.gz",
+    "archive": "certifi-2026.11.20.tar.gz",
+    "sha256": "af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e",
+    "bytes": 128901,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "idna",
+    "version": "3.20",
+    "metadata_license": "BSD-3-Clause",
+    "project_urls": [
+      "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+      "Issue tracker, https://github.com/kjd/idna/issues",
+      "Source, https://github.com/kjd/idna"
+    ],
+    "pypi_url": "https://pypi.org/pypi/idna/3.20/json",
+    "source_url": "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz",
+    "archive": "idna-3.20.tar.gz",
+    "sha256": "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44",
+    "bytes": 216463,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "websocket-client",
+    "version": "1.9.2",
+    "metadata_license": "Apache-2.0",
+    "project_urls": [
+      "Documentation, https://websocket-client.readthedocs.io/",
+      "Source, https://github.com/websocket-client/websocket-client/"
+    ],
+    "pypi_url": "https://pypi.org/pypi/websocket-client/1.9.2/json",
+    "source_url": "https://files.pythonhosted.org/packages/d8/cb/a5abcc2891249f393827c650c6296660ce40374ac22d99ab9aea41f9d2a2/websocket_client-1.9.2.tar.gz",
+    "archive": "websocket_client-1.9.2.tar.gz",
+    "sha256": "0fcb57545848be86992e128218fd96dd87a6769ffdb1a968dff79632b85604d0",
+    "bytes": 84110,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "packaging",
+    "version": "26.4",
+    "metadata_license": "Apache-2.0 OR BSD-2-Clause",
+    "project_urls": [
+      "Documentation, https://packaging.pypa.io/",
+      "Source, https://github.com/pypa/packaging"
+    ],
+    "pypi_url": "https://pypi.org/pypi/packaging/26.4/json",
+    "source_url": "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz",
+    "archive": "packaging-26.4.tar.gz",
+    "sha256": "c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a",
+    "bytes": 355877,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 4
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "metadata_license": "PSF-2.0",
+    "project_urls": [
+      "Bug Tracker, https://github.com/python/typing_extensions/issues",
+      "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+      "Documentation, https://typing-extensions.readthedocs.io/",
+      "Home, https://github.com/python/typing_extensions",
+      "Q & A, https://github.com/python/typing/discussions",
+      "Repository, https://github.com/python/typing_extensions"
+    ],
+    "pypi_url": "https://pypi.org/pypi/typing_extensions/4.16.0/json",
+    "source_url": "https://files.pythonhosted.org/packages/f6/cc/6253133b5bb138fc3306cebfbda2c520f545d36b5be2c7255cc528bb45d6/typing_extensions-4.16.0.tar.gz",
+    "archive": "typing_extensions-4.16.0.tar.gz",
+    "sha256": "dc983d19a509c94dba722ee6abd33940f7c05a89e243c47e907eb4db6f1a43e5",
+    "bytes": 113555,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "winrt-Windows.Foundation",
+    "version": "4!10.0.28000.2957",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Documentation, https://pywinrt.readthedocs.io",
+      "Repository, https://github.com/pywinrt/pywinrt",
+      "Changelog, https://github.com/pywinrt/pywinrt/blob/main/projection/winrt/CHANGELOG.md"
+    ],
+    "pypi_url": "https://pypi.org/pypi/winrt-Windows.Foundation/4!10.0.28000.2957/json",
+    "source_url": "https://files.pythonhosted.org/packages/57/44/2e4c51cdaff9cecbeb2f93c1de1135f5ed1b135205eca01ac723082b349d/winrt_windows_foundation-4!10.0.28000.2957.tar.gz",
+    "archive": "winrt_windows_foundation-4!10.0.28000.2957.tar.gz",
+    "sha256": "6f7d8e932e283991cd931741f84dc7c2e8bc595b4df09de73d16c1d580fc678a",
+    "bytes": 13969,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "winrt-Windows.Foundation.Collections",
+    "version": "4!10.0.28000.2957",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Documentation, https://pywinrt.readthedocs.io",
+      "Repository, https://github.com/pywinrt/pywinrt",
+      "Changelog, https://github.com/pywinrt/pywinrt/blob/main/projection/winrt/CHANGELOG.md"
+    ],
+    "pypi_url": "https://pypi.org/pypi/winrt-Windows.Foundation.Collections/4!10.0.28000.2957/json",
+    "source_url": "https://files.pythonhosted.org/packages/4c/c3/ea71573d8aa64235a7860314c4d6ec69f726e5ead46d253873fb17639543/winrt_windows_foundation_collections-4!10.0.28000.2957.tar.gz",
+    "archive": "winrt_windows_foundation_collections-4!10.0.28000.2957.tar.gz",
+    "sha256": "38989873bbdace2346d24168ceb66359800b7429128ea2ef1a36da55b255af1e",
+    "bytes": 8693,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "winrt-Windows.Media.Ocr",
+    "version": "4!10.0.28000.2957",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Documentation, https://pywinrt.readthedocs.io",
+      "Repository, https://github.com/pywinrt/pywinrt",
+      "Changelog, https://github.com/pywinrt/pywinrt/blob/main/projection/winrt/CHANGELOG.md"
+    ],
+    "pypi_url": "https://pypi.org/pypi/winrt-Windows.Media.Ocr/4!10.0.28000.2957/json",
+    "source_url": "https://files.pythonhosted.org/packages/79/f3/a644dbf5800354620c2d1392de9b674fd8b9c3c37af788d5e423b3c16e59/winrt_windows_media_ocr-4!10.0.28000.2957.tar.gz",
+    "archive": "winrt_windows_media_ocr-4!10.0.28000.2957.tar.gz",
+    "sha256": "9502c925ed3b371fae097e59a72783fec32eee85c44e233517b984d3e1fbc758",
+    "bytes": 7035,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "winrt-Windows.Graphics.Imaging",
+    "version": "4!10.0.28000.2957",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Documentation, https://pywinrt.readthedocs.io",
+      "Repository, https://github.com/pywinrt/pywinrt",
+      "Changelog, https://github.com/pywinrt/pywinrt/blob/main/projection/winrt/CHANGELOG.md"
+    ],
+    "pypi_url": "https://pypi.org/pypi/winrt-Windows.Graphics.Imaging/4!10.0.28000.2957/json",
+    "source_url": "https://files.pythonhosted.org/packages/40/44/5e7a1ee1120a78db48d53da831bfb039617322dabbe2a3a51abf19ef807a/winrt_windows_graphics_imaging-4!10.0.28000.2957.tar.gz",
+    "archive": "winrt_windows_graphics_imaging-4!10.0.28000.2957.tar.gz",
+    "sha256": "c73b020093a2bfaa42fee0fa1f92a3b72ef363452a9a3cb147b44ad07bcc5a11",
+    "bytes": 19769,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "winrt-Windows.Globalization",
+    "version": "4!10.0.28000.2957",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Documentation, https://pywinrt.readthedocs.io",
+      "Repository, https://github.com/pywinrt/pywinrt",
+      "Changelog, https://github.com/pywinrt/pywinrt/blob/main/projection/winrt/CHANGELOG.md"
+    ],
+    "pypi_url": "https://pypi.org/pypi/winrt-Windows.Globalization/4!10.0.28000.2957/json",
+    "source_url": "https://files.pythonhosted.org/packages/3a/7b/a07085aa0d7a79de5616c9e97320ee73abab972a789d53d4d7e040e69fc1/winrt_windows_globalization-4!10.0.28000.2957.tar.gz",
+    "archive": "winrt_windows_globalization-4!10.0.28000.2957.tar.gz",
+    "sha256": "9d0b63b245b351310a8b23211860a8a5958be547fa88656a883bcab42be3ef3f",
+    "bytes": 16808,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "winrt-Windows.Storage.Streams",
+    "version": "4!10.0.28000.2957",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Documentation, https://pywinrt.readthedocs.io",
+      "Repository, https://github.com/pywinrt/pywinrt",
+      "Changelog, https://github.com/pywinrt/pywinrt/blob/main/projection/winrt/CHANGELOG.md"
+    ],
+    "pypi_url": "https://pypi.org/pypi/winrt-Windows.Storage.Streams/4!10.0.28000.2957/json",
+    "source_url": "https://files.pythonhosted.org/packages/9b/5a/db5b75cf82b834963d4440e23ea0d6ecbd06d788d4f2b854ef0eec48376a/winrt_windows_storage_streams-4!10.0.28000.2957.tar.gz",
+    "archive": "winrt_windows_storage_streams-4!10.0.28000.2957.tar.gz",
+    "sha256": "6284341b4b01ab872007def0b8d29bf30d84d46f6922f6e42be1d738d6bf2ff7",
+    "bytes": 16649,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 1
+  },
+  {
+    "name": "setuptools",
+    "version": "84.2.1",
+    "metadata_license": "MIT",
+    "project_urls": [
+      "Source, https://github.com/pypa/setuptools",
+      "Documentation, https://setuptools.pypa.io/",
+      "Changelog, https://setuptools.pypa.io/en/stable/history.html"
+    ],
+    "pypi_url": "https://pypi.org/pypi/setuptools/84.2.1/json",
+    "source_url": "https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz",
+    "archive": "setuptools-84.2.1.tar.gz",
+    "sha256": "3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc",
+    "bytes": 1230289,
+    "status": "Source archive verified against PyPI digest; installed-wheel correspondence requires RECORD proof",
+    "notice_files": 18
+  }
+]

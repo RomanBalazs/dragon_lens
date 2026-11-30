@@ -1,0 +1,100 @@
+[
+  {
+    "component": "msys2-source-jbigkit-2.1-5",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-jbigkit-2.1-5.src.tar.zst",
+    "archive": "mingw-w64-jbigkit-2.1-5.src.tar.zst",
+    "status": 200,
+    "sha256": "402e264e13ffd10424d3217e83076d9e1e3ab0db16303a33d42a4bd4cda4088b",
+    "bytes": 443510,
+    "pkgbuild_sha256": [
+      {
+        "path": "mingw-w64-jbigkit/PKGBUILD",
+        "sha256": "95e0df2be8fb755c7e9a0ccbba56412fed191d34e13c6a9d55c3469c029425a8"
+      }
+    ]
+  },
+  {
+    "component": "msys2-source-libdatrie-0.2.13-3",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libdatrie-0.2.13-3.src.tar.zst",
+    "archive": "mingw-w64-libdatrie-0.2.13-3.src.tar.zst",
+    "status": 200,
+    "sha256": "bca8a3d93f01f68390cde45edbfb89c5b2e376e5e8ce60742e16c21d37281ddc",
+    "bytes": 315838,
+    "pkgbuild_sha256": [
+      {
+        "path": "mingw-w64-libdatrie/PKGBUILD",
+        "sha256": "85c009b4a604326d8f59cccac1ce433081c8e6f2c486f1338704026cda093aab"
+      }
+    ]
+  },
+  {
+    "component": "msys2-source-libthai-0.1.29-3",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libthai-0.1.29-3.src.tar.zst",
+    "archive": "mingw-w64-libthai-0.1.29-3.src.tar.zst",
+    "status": 200,
+    "sha256": "6010a30c34f0f23a10f6174fd42ccaf7cabd0adb3dfe42ca435e0f7b1f977490",
+    "bytes": 420518,
+    "pkgbuild_sha256": [
+      {
+        "path": "mingw-w64-libthai/PKGBUILD",
+        "sha256": "6ac8ed87c4daee7e188866081fe04490625af4a5cc1f08c8d5ef01bf570971ff"
+      }
+    ]
+  },
+  {
+    "component": "msys2-source-giflib-5.2.2-1",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-giflib-5.2.2-1.src.tar.zst",
+    "archive": "mingw-w64-giflib-5.2.2-1.src.tar.zst",
+    "status": 200,
+    "sha256": "6d616349b0e707253f29e68298b4ed489783ebb8ce4b964e1ce1c1cfcc93425c",
+    "bytes": 447933,
+    "pkgbuild_sha256": [
+      {
+        "path": "mingw-w64-giflib/PKGBUILD",
+        "sha256": "d8859601293f13677bf01c7be34b2ee760e7240bb5220603a80ae0580a0cc9c4"
+      }
+    ]
+  },
+  {
+    "component": "msys2-source-gcc-14.1.0-3",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-gcc-14.1.0-3.src.tar.zst",
+    "archive": "mingw-w64-gcc-14.1.0-3.src.tar.zst",
+    "status": 404
+  },
+  {
+    "component": "msys2-source-glib2-2.80.2-2",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-glib2-2.80.2-2.src.tar.zst",
+    "archive": "mingw-w64-glib2-2.80.2-2.src.tar.zst",
+    "status": 404
+  },
+  {
+    "component": "msys2-source-cairo-1.18.0-3",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-cairo-1.18.0-3.src.tar.zst",
+    "archive": "mingw-w64-cairo-1.18.0-3.src.tar.zst",
+    "status": 404
+  },
+  {
+    "component": "msys2-source-pango-1.52.2-1",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-pango-1.52.2-1.src.tar.zst",
+    "archive": "mingw-w64-pango-1.52.2-1.src.tar.zst",
+    "status": 404
+  },
+  {
+    "component": "msys2-source-fribidi-1.0.14-1",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-fribidi-1.0.14-1.src.tar.zst",
+    "archive": "mingw-w64-fribidi-1.0.14-1.src.tar.zst",
+    "status": 404
+  },
+  {
+    "component": "msys2-source-libiconv-1.17-4",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libiconv-1.17-4.src.tar.zst",
+    "archive": "mingw-w64-libiconv-1.17-4.src.tar.zst",
+    "status": 404
+  },
+  {
+    "component": "msys2-source-gettext-0.22.5-2",
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-gettext-0.22.5-2.src.tar.zst",
+    "archive": "mingw-w64-gettext-0.22.5-2.src.tar.zst",
+    "status": 404
+  }
+]

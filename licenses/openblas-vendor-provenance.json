@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "component": "OpenBLAS with statically linked compiler runtime",
+  "version": "0.3.34.237.2",
+  "package": "scipy_openblas64-0.3.34.237.2-py3-none-win_amd64.whl",
+  "origin_url": "https://files.pythonhosted.org/packages/21/8c/5e1b2f6029044c8ece2c58b65146575003a4e75d099189f1f9460d39a8f6/scipy_openblas64-0.3.34.237.2-py3-none-win_amd64.whl",
+  "metadata_url": "https://pypi.org/pypi/scipy-openblas64/0.3.34.237.2/json",
+  "package_sha256": "a9115196d496c31db5065144b214d2906835843bd150b25ea175051993f0c44d",
+  "binary_sha256": "4e39871015dc1470c682dc512497ee22cc0dd189fc35aac1d6767605843f2a7a",
+  "binary_bytes": 20589568,
+  "binary_matches": [
+    {
+      "zip": "scipy_openblas64-0.3.34.237.2-py3-none-win_amd64.whl",
+      "member": "scipy_openblas64/lib/libscipy_openblas64_.dll",
+      "bytes": 20589568,
+      "sha256": "4e39871015dc1470c682dc512497ee22cc0dd189fc35aac1d6767605843f2a7a"
+    },
+    {
+      "zip": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+      "member": "numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+      "bytes": 20589568,
+      "sha256": "4e39871015dc1470c682dc512497ee22cc0dd189fc35aac1d6767605843f2a7a"
+    },
+    {
+      "zip": "numpy-2.5.5-cp312-cp312-win_amd64.whl",
+      "member": "numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+      "bytes": 20589568,
+      "sha256": "4e39871015dc1470c682dc512497ee22cc0dd189fc35aac1d6767605843f2a7a"
+    }
+  ],
+  "notices": [
+    {
+      "wheel_member": "scipy_openblas64/include/openblas_config.h",
+      "repository_path": "licenses/upstream/openblas-libs-0.3.34.237.2/openblas_config.h",
+      "sha256": "284d610374dacc077fdc20f7f4535ca5ef07c0bab32e2041c7a1f347ebb597ff",
+      "bytes": 5257
+    },
+    {
+      "wheel_member": "scipy_openblas64-0.3.34.237.2.dist-info/licenses/LICENSE.txt",
+      "repository_path": "licenses/upstream/openblas-libs-0.3.34.237.2/LICENSE.txt",
+      "sha256": "7317b3a9eb806cc83a0cc6b1c7c2fbe6018eed556daa9996e6e3a727a2a5bfbe",
+      "bytes": 46462
+    },
+    {
+      "wheel_member": "scipy_openblas64-0.3.34.237.2.dist-info/METADATA",
+      "repository_path": "licenses/upstream/openblas-libs-0.3.34.237.2/METADATA",
+      "sha256": "df0a8eb34b04466000591812dfb39b31c4823690d318a7525a5b20c46f4e0e42",
+      "bytes": 57131
+    },
+    {
+      "wheel_member": "scipy_openblas64-0.3.34.237.2.dist-info/WHEEL",
+      "repository_path": "licenses/upstream/openblas-libs-0.3.34.237.2/WHEEL",
+      "sha256": "1a30cf3d0c0472b8a954fe8fdabdd1c4b6be8792dbf627c607b15862d6cb0d3d",
+      "bytes": 98
+    }
+  ],
+  "declared_license_scopes": [
+    {
+      "scope": "MacPython packaging",
+      "license": "BSD-2-Clause",
+      "note": "Preserved vendor wrapper notice; not a relabel of every DLL component"
+    },
+    {
+      "scope": "OpenBLAS and LAPACK",
+      "license": "Vendor metadata labels retained verbatim; actual permissive terms in LICENSE.txt",
+      "source_obligation": "Do not presume corresponding-source delivery merely from inability to reproduce a permissive binary; preserve applicable notices/acknowledgments"
+    },
+    {
+      "scope": "GCC runtime statically linked into target code",
+      "license": "GPL-3.0-or-later WITH GCC-exception-3.1 as declared in exact vendor wheel",
+      "source_obligation": "Assess additional permission and Eligible Compilation Process separately; do not conflate with distributing standalone GCC runtime DLLs",
+      "eligibility_status": "Supported vendor declaration: exact publisher commit, GNU build recipe and successful Windows x64 ILP64 job; not independent Sigstore verification or binary rebuild. See lc03-openblas-obligations.json."
+    }
+  ],
+  "source_rebuild_executed": false,
+  "vendor_binary_origin_status": "VERIFIED_BYTES_FROM_EXACT_VENDOR_WHEEL",
+  "reproducibility_status": "NOT_PROVEN; not automatically a permissive-license violation",
+  "release_clearance": "LC03_NOTICE_COVERAGE_PREPARED_OB10_RESOLVED; not overall portable/publication clearance",
+  "lc03_followup": "lc03-openblas-build-evidence.json",
+  "ob10_status": "OB10/OB10_STATUS.json"
+}

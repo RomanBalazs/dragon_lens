@@ -1,0 +1,3 @@
+# Preserve upstream license bytes, encodings and provenance hashes on checkout.
+/licenses/** -text
+/dragonlens/assets/** -text

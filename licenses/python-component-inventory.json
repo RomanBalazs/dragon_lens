@@ -1,0 +1,516 @@
+{
+  "distributions": [
+    {
+      "name": "distlib",
+      "version": "0.4.4",
+      "declared_license": "PSF-2.0",
+      "notice_directory": "licenses/python-packages/distlib",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "detect-secrets",
+      "version": "1.5.0",
+      "declared_license": "UNKNOWN",
+      "notice_directory": "licenses/python-packages/detect-secrets",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "brotli",
+      "version": "1.2.1",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/brotli",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "altgraph",
+      "version": "0.17.5",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/altgraph",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "winrt-Windows.Storage.Streams",
+      "version": "4!10.0.28000.2957",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/winrt-Windows.Storage.Streams",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "winrt-Windows.Media.Ocr",
+      "version": "4!10.0.28000.2957",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/winrt-Windows.Media.Ocr",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "winrt-Windows.Graphics.Imaging",
+      "version": "4!10.0.28000.2957",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/winrt-Windows.Graphics.Imaging",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "winrt-Windows.Globalization",
+      "version": "4!10.0.28000.2957",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/winrt-Windows.Globalization",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "winrt-Windows.Foundation.Collections",
+      "version": "4!10.0.28000.2957",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/winrt-Windows.Foundation.Collections",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "winrt-Windows.Foundation",
+      "version": "4!10.0.28000.2957",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/winrt-Windows.Foundation",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "winrt-runtime",
+      "version": "4.2.1",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/winrt-runtime",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "windows-capture",
+      "version": "2.0.1",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/windows-capture",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "websocket-client",
+      "version": "1.9.2",
+      "declared_license": "Apache-2.0",
+      "notice_directory": "licenses/python-packages/websocket-client",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "virtualenv",
+      "version": "21.15.13",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/virtualenv",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/urllib3",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0",
+      "declared_license": "PSF-2.0",
+      "notice_directory": "licenses/python-packages/typing_extensions",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "soupsieve",
+      "version": "4.1.3",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/soupsieve",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "shiboken6",
+      "version": "6.12.0",
+      "declared_license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "notice_directory": "licenses/python-packages/shiboken6",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/setuptools",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2",
+      "declared_license": "Apache-2.0",
+      "notice_directory": "licenses/python-packages/requests",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.4",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/PyYAML",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pywin32-ctypes",
+      "version": "0.2.3",
+      "declared_license": "BSD-3-Clause",
+      "notice_directory": "licenses/python-packages/pywin32-ctypes",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "python-discovery",
+      "version": "1.9.7",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/python-discovery",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/pytest",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pytesseract",
+      "version": "0.3.13",
+      "declared_license": "Apache License 2.0",
+      "notice_directory": "licenses/python-packages/pytesseract",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "PySide6_Essentials",
+      "version": "6.12.0",
+      "declared_license": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only",
+      "notice_directory": "licenses/python-packages/PySide6_Essentials",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pyinstaller-hooks-contrib",
+      "version": "2026.10",
+      "declared_license": null,
+      "notice_directory": "licenses/python-packages/pyinstaller-hooks-contrib",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pyinstaller",
+      "version": "6.22.3",
+      "declared_license": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+      "notice_directory": "licenses/python-packages/pyinstaller",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0",
+      "declared_license": "BSD-2-Clause",
+      "notice_directory": "licenses/python-packages/Pygments",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2",
+      "declared_license": "BSD-3-Clause",
+      "notice_directory": "licenses/python-packages/psutil",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pre_commit",
+      "version": "4.5.1",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/pre_commit",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/pluggy",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.14.8",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/platformdirs",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pip",
+      "version": "25.0.1",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/pip",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "declared_license": "MIT-CMU",
+      "notice_directory": "licenses/python-packages/pillow",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "pefile",
+      "version": "2024.8.26",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/pefile",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4",
+      "declared_license": "Apache-2.0 OR BSD-2-Clause",
+      "notice_directory": "licenses/python-packages/packaging",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "opencv-python",
+      "version": "5.1.0.95",
+      "declared_license": "Apache 2.0",
+      "notice_directory": "licenses/python-packages/opencv-python",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "numpy",
+      "version": "2.5.5",
+      "declared_license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "notice_directory": "licenses/python-packages/numpy",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "nodeenv",
+      "version": "1.12.0",
+      "declared_license": "BSD",
+      "notice_directory": "licenses/python-packages/nodeenv",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/iniconfig",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "declared_license": "BSD-3-Clause",
+      "notice_directory": "licenses/python-packages/idna",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "identify",
+      "version": "2.6.20",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/identify",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.68.0",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/fonttools",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "filelock",
+      "version": "4.3.1",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/filelock",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "dxcam",
+      "version": "0.3.0",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/dxcam",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "deep-translator",
+      "version": "1.11.4",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/deep-translator",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "comtypes",
+      "version": "1.5.0",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/comtypes",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6",
+      "declared_license": null,
+      "notice_directory": "licenses/python-packages/colorama",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/charset-normalizer",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "cfgv",
+      "version": "3.5.0",
+      "declared_license": "MIT",
+      "notice_directory": "licenses/python-packages/cfgv",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "declared_license": "MPL-2.0",
+      "notice_directory": "licenses/python-packages/certifi",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0",
+      "declared_license": "MIT License",
+      "notice_directory": "licenses/python-packages/beautifulsoup4",
+      "scope": "Verified build-environment distribution, not automatic proof every file/module is frozen"
+    }
+  ],
+  "actual_frozen_module_roots": [
+    "PIL",
+    "PySide6",
+    "__future__",
+    "_aix_support",
+    "_colorize",
+    "_compat_pickle",
+    "_compression",
+    "_distutils_hack",
+    "_opcode_metadata",
+    "_osx_support",
+    "_py_abc",
+    "_pydatetime",
+    "_pydecimal",
+    "_pyi_rth_utils",
+    "_pyrepl",
+    "_sitebuiltins",
+    "_strptime",
+    "_threading_local",
+    "argparse",
+    "ast",
+    "asyncio",
+    "base64",
+    "bdb",
+    "bisect",
+    "brotli",
+    "bz2",
+    "calendar",
+    "certifi",
+    "charset_normalizer",
+    "cmd",
+    "code",
+    "codeop",
+    "colorsys",
+    "comtypes",
+    "concurrent",
+    "configparser",
+    "contextlib",
+    "contextvars",
+    "copy",
+    "csv",
+    "ctypes",
+    "curses",
+    "dataclasses",
+    "datetime",
+    "decimal",
+    "difflib",
+    "dis",
+    "doctest",
+    "dragonlens",
+    "dxcam",
+    "email",
+    "fileinput",
+    "fnmatch",
+    "fractions",
+    "ftplib",
+    "getopt",
+    "getpass",
+    "gettext",
+    "glob",
+    "gzip",
+    "hashlib",
+    "hmac",
+    "html",
+    "http",
+    "idna",
+    "importlib",
+    "inspect",
+    "ipaddress",
+    "json",
+    "logging",
+    "lzma",
+    "mimetypes",
+    "multiprocessing",
+    "netrc",
+    "nturl2path",
+    "numbers",
+    "numpy",
+    "opcode",
+    "packaging",
+    "pathlib",
+    "pdb",
+    "pickle",
+    "pkgutil",
+    "platform",
+    "pprint",
+    "psutil",
+    "py_compile",
+    "pydoc",
+    "pydoc_data",
+    "pytesseract",
+    "queue",
+    "quopri",
+    "random",
+    "requests",
+    "rlcompleter",
+    "runpy",
+    "secrets",
+    "selectors",
+    "setuptools",
+    "shiboken6",
+    "shlex",
+    "shutil",
+    "signal",
+    "site",
+    "smtplib",
+    "socket",
+    "socketserver",
+    "sqlite3",
+    "ssl",
+    "statistics",
+    "string",
+    "stringprep",
+    "subprocess",
+    "sysconfig",
+    "tarfile",
+    "tempfile",
+    "textwrap",
+    "threading",
+    "token",
+    "tokenize",
+    "tomllib",
+    "tracemalloc",
+    "tty",
+    "typing",
+    "typing_extensions",
+    "unittest",
+    "urllib",
+    "urllib3",
+    "uuid",
+    "webbrowser",
+    "websocket",
+    "windows_capture",
+    "winrt",
+    "xml",
+    "xmlrpc",
+    "yaml",
+    "zipfile",
+    "zipimport"
+  ],
+  "vendored_module_note": "Setuptools-vendored modules are listed in static-and-assets.json; original nested dist-info/source notices are retained. Parent MIT does not relicense vendored components."
+}

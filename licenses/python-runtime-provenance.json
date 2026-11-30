@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "python_version": "3.13.17",
+  "platform": "Windows-x64 GIL",
+  "origin": "Official PSF CPython NuGet package",
+  "url": "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg",
+  "published_sha512_base64": "DmZ5KLtPGVc8bNiPZRM7LgeyQ6XHFvM1tWqma7nsb4IyglbSLDop4joCdqxcam14YhH+q1JIkK0eVmKRlsaynA==",
+  "official_windows_sbom": "https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe.spdx.json",
+  "native_files": [
+    {
+      "runtime_path": "python.exe",
+      "sha256": "7c2fc2b303a4ee3cc14cc17b47bc6e8bca98c78792edd123b846a560da44b203",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "python3.dll",
+      "sha256": "a45d898ba8b796f1883fc2fcd55e4736163dfb7cea825d52e3477f1957dfb45a",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "python313.dll",
+      "sha256": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "pythonw.exe",
+      "sha256": "9c1437a2e692e9ec9d8b9eb0fd8a6432f8376510ac81b174437ad6a216c2c84b",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "vcruntime140.dll",
+      "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+      "observed_file_version": "14.51.36247.0",
+      "embedded_signer": "CN=Microsoft Windows Software Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "vcruntime140_1.dll",
+      "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+      "observed_file_version": "14.51.36247.0",
+      "embedded_signer": "CN=Microsoft Windows Software Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_asyncio.pyd",
+      "sha256": "0e53f227048492830bf0328bbc3bebc336268821c88c1da1ba1711855b51cd01",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_bz2.pyd",
+      "sha256": "0adf0680f54eec173401230df0aa561aa188c7f4d40e5f2ba790d333c6057d8d",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_ctypes.pyd",
+      "sha256": "487d9041455132d74ed26c0eae514675c31010a926db0cd6c6f391fcccc66c42",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_decimal.pyd",
+      "sha256": "7e8e5d026e22be2669b2ac6175fece6b7fbe2faf1e456fa4785130832d244955",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_elementtree.pyd",
+      "sha256": "5436c3d722e4b7709d20cb9bbb8385253337651417cc6a5d447f7b9e8a9da7a9",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_hashlib.pyd",
+      "sha256": "fc9075f3a836fdcbb826b541f4d1e9382d84c73f830f5f51f8ca3b9ccb9d42cb",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_lzma.pyd",
+      "sha256": "09596ee41dadfabe006429f1cbb7505a3006daa80206ae2dd2d0d8d5936b6229",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_multiprocessing.pyd",
+      "sha256": "56bc0f253e74f965d5565377e40737093ee084a8ca4b4347f2f6bb9c15661c6d",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_overlapped.pyd",
+      "sha256": "b2dcaefadf6194783f24184fd074b83983091d46c6b50e88dc8a652a8569d614",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_queue.pyd",
+      "sha256": "aa1bc394ac6ed619b2525e631665431e9fbd798cd7d8374755efed9c3d325539",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_socket.pyd",
+      "sha256": "03ac131ec3fa4c550d36fa7c5cad3601cbe6c8f18e1a65b9bd8a65ce1131f9e1",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_sqlite3.pyd",
+      "sha256": "721707b1a66b51e2c1a3be964f4d5d0c6eb89dc6671b8ea121a10d46f5041338",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_ssl.pyd",
+      "sha256": "74bfe7a396737cf5910cf4a789d9cf4263ba6ba93c994ce8d5e2f61fa972097d",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_uuid.pyd",
+      "sha256": "0d7589ac0965d1ad7b19bcdfddc726eefa5896aafa6702d68dc9ca6cd58820dc",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_wmi.pyd",
+      "sha256": "927aab8eef564d2dee1bbcf8e11f488789f664eafb4a0d2aacd99e224be2f10a",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/_zoneinfo.pyd",
+      "sha256": "12603a4fd550248d86c41d6faef73c77b27e20ccf6a942cea1329ae393742e8b",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/libcrypto-3.dll",
+      "sha256": "75495fe0e079ab00d49be740d3c710a0b94e3f74f9648cb7cc9f768fc7f52319",
+      "observed_file_version": "3.5.9",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/libffi-8.dll",
+      "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+      "observed_file_version": null,
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/libssl-3.dll",
+      "sha256": "8957182a9c385bfd9f3f790921de2ddc614cf91f99edbed4e9e5446a46504e32",
+      "observed_file_version": "3.5.9",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/pyexpat.pyd",
+      "sha256": "4095f444c5d0fe9d24c1a46a8630459f8488c5392dc82be9af67f4045ea9c368",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/select.pyd",
+      "sha256": "f2b8f6008d9e8697700b73fd645a76d83e096e8214a6e31e644de32f56122f6a",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/sqlite3.dll",
+      "sha256": "9044e1dea980cd0514dc2e266e039320e35b00c6326fd2c2d14c6b3301c8518d",
+      "observed_file_version": "3.50.4.0",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/unicodedata.pyd",
+      "sha256": "541f46cf1ab49239b008a563eee6762086c7288f64631cb5cf59451cf22fc70c",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "DLLs/winsound.pyd",
+      "sha256": "be5394496d9ef633dc6d81d95c7816f0b0ffa3e90763af3aa41270fba0c16fe6",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "Lib/site-packages/pip/_vendor/distlib/t32.exe",
+      "sha256": "6b4195e640a85ac32eb6f9628822a622057df1e459df7c17a12f97aeabc9415b",
+      "observed_file_version": null,
+      "embedded_signer": null,
+      "trusted_cache_only": false
+    },
+    {
+      "runtime_path": "Lib/site-packages/pip/_vendor/distlib/t64-arm.exe",
+      "sha256": "ebc4c06b7d95e74e315419ee7e88e1d0f71e9e9477538c00a93a9ff8c66a6cfc",
+      "observed_file_version": null,
+      "embedded_signer": null,
+      "trusted_cache_only": false
+    },
+    {
+      "runtime_path": "Lib/site-packages/pip/_vendor/distlib/t64.exe",
+      "sha256": "81a618f21cb87db9076134e70388b6e9cb7c2106739011b6a51772d22cae06b7",
+      "observed_file_version": null,
+      "embedded_signer": null,
+      "trusted_cache_only": false
+    },
+    {
+      "runtime_path": "Lib/site-packages/pip/_vendor/distlib/w32.exe",
+      "sha256": "47872cc77f8e18cf642f868f23340a468e537e64521d9a3a416c8b84384d064b",
+      "observed_file_version": null,
+      "embedded_signer": null,
+      "trusted_cache_only": false
+    },
+    {
+      "runtime_path": "Lib/site-packages/pip/_vendor/distlib/w64-arm.exe",
+      "sha256": "c5dc9884a8f458371550e09bd396e5418bf375820a31b9899f6499bf391c7b2e",
+      "observed_file_version": null,
+      "embedded_signer": null,
+      "trusted_cache_only": false
+    },
+    {
+      "runtime_path": "Lib/site-packages/pip/_vendor/distlib/w64.exe",
+      "sha256": "7a319ffaba23a017d7b1e18ba726ba6c54c53d6446db55f92af53c279894f8ad",
+      "observed_file_version": null,
+      "embedded_signer": null,
+      "trusted_cache_only": false
+    },
+    {
+      "runtime_path": "Lib/venv/scripts/nt/venvlauncher.exe",
+      "sha256": "4e67d9e9a3673aa7b6219f1280d5ec3f1b6c0d5bd98ea8688c72d0cb7582d664",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    },
+    {
+      "runtime_path": "Lib/venv/scripts/nt/venvwlauncher.exe",
+      "sha256": "22ced961587b067d18c9ff7a0505b8c4c3031d111e0a662f72f970b96f14654c",
+      "observed_file_version": "3.13.17",
+      "embedded_signer": "CN=Python Software Foundation, O=Python Software Foundation, L=Beaverton, S=Oregon, C=US",
+      "trusted_cache_only": true
+    }
+  ],
+  "scope": "Exact source environment, not a runtime signature/immutability check. Locally modified libraries may be built with documented custom-build opt-in; never claim official release clearance."
+}

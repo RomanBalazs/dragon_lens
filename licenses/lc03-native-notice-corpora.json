@@ -1,0 +1,24 @@
+[
+  {
+    "component": "mesa-11.2.2",
+    "source_archive": "mesa-11.2.2.tar.xz",
+    "archive_sha256": "40e148812388ec7c6d7b6657d5a16e2e8dabba8b97ddfceea5197947647bdfb4",
+    "corpus": "licenses/LC03-mesa-11.2.2-runtime-notices.txt",
+    "corpus_sha256": "fe8cd7fbbfb87dbc98aea695696c731d480e845f81cbe475f4962a2ec6f8ef7e",
+    "unique_blocks": 761,
+    "source_occurrences": 3322,
+    "bytes": 1033090,
+    "scope": "Conservative source notice superset, not exact linked membership; runtime source/header extensions under src/lib/include, first64KiB per file; full original archive also retained"
+  },
+  {
+    "component": "llvm-3.6.2",
+    "source_archive": "llvm-3.6.2.tar.xz",
+    "archive_sha256": "f60dc158bfda6822de167e87275848969f0558b3134892ff54fced87e4667b94",
+    "corpus": "licenses/LC03-llvm-3.6.2-runtime-notices.txt",
+    "corpus_sha256": "b1574811b4eb867285d948982d15b815e0c423df76ce3b411125374fe4419434",
+    "unique_blocks": 2043,
+    "source_occurrences": 2051,
+    "bytes": 1316862,
+    "scope": "Conservative source notice superset, not exact linked membership; runtime source/header extensions under src/lib/include, first64KiB per file; full original archive also retained"
+  }
+]

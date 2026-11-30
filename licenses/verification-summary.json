@@ -1,0 +1,55 @@
+{
+  "status": "LOCAL_RELEASE_CHECKS_PASSED_OWNER_AUTHORIZED_PUBLIC_BETA",
+  "version": "2.5.0-beta",
+  "full_suite": {
+    "passed": 705,
+    "skipped": 0,
+    "seconds": 643.44,
+    "full_runs": 1
+  },
+  "targeted_updater_tests": 138,
+  "new_journal_cases": 16,
+  "frozen_helper_scenarios": {
+    "success": {
+      "passed": true,
+      "state": "COMMITTED",
+      "synthetic_user_data_preserved": true
+    },
+    "health-failure": {
+      "passed": true,
+      "state": "ROLLED_BACK",
+      "synthetic_user_data_preserved": true
+    },
+    "interrupted": {
+      "passed": true,
+      "state": "ROLLED_BACK",
+      "synthetic_user_data_preserved": true
+    }
+  },
+  "native_occurrences": 116,
+  "unchanged_third_party_native_occurrences": 114,
+  "first_party_executables_rebuilt": 2,
+  "clean_windows_validation": "PENDING; owner will perform personally; not a release blocker by explicit owner decision",
+  "r01": "Documented fallback CLI beta limitation; not whole-pipeline measurement",
+  "r03": "Generated PNG subtitle path and bounded subprocess; no malformed-XAR security clearance",
+  "r04": "Bounded journal-only Windows5/32/33 retries; permanent read-only5/183 and unrelated I/O fail immediately; finite1s deadline, last valid state/cleanup/recovery verified",
+  "live_github_upgrade": "Deferred until next genuine approved release; no fake official update",
+  "own_executables": [
+    {
+      "file": "_internal/DragonLensUpdater.exe",
+      "previous_sha256": "82a456d32107022411bb56c0b497a119c51fca89861230aa3f6d95e07afdea75",
+      "sha256": "e84d2ca0c8142bdab2c562c7ed6482890f51f586307d45a64691cdf45f441a1d",
+      "bytes": 7632321,
+      "first_party_rebuild": true,
+      "unchanged": false
+    },
+    {
+      "file": "DragonLens.exe",
+      "previous_sha256": "3ff10b390153ff58a2ba0c29291cf2c8873f8a32764d0f611fa9e5c875bc4688",
+      "sha256": "4d0767b3cbc40ac5c43df1fbc449624baa77878befbabc59e6c1896612b754a1",
+      "bytes": 8145618,
+      "first_party_rebuild": true,
+      "unchanged": false
+    }
+  ]
+}

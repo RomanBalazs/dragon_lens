@@ -1,0 +1,549 @@
+[
+  {
+    "component": "CPython",
+    "versions": [
+      "3.13.17"
+    ],
+    "licenses": [
+      "PSF-2.0 and historical/file-specific notices"
+    ],
+    "binary_count": 28,
+    "statuses": [
+      "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "DragonLens executable / PyInstaller bootloader",
+    "versions": [
+      "2.5.0-beta / PyInstaller 6.22.3"
+    ],
+    "licenses": [
+      "MIT original application; GPL-2.0-or-later WITH PyInstaller bootloader exception"
+    ],
+    "binary_count": 2,
+    "statuses": [
+      "LOCAL_OFFICIAL_ENVIRONMENT_BUILD"
+    ]
+  },
+  {
+    "component": "Expat (OCR archive metadata)",
+    "versions": [
+      "2.6.2"
+    ],
+    "licenses": [
+      "MIT"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "JBIG-KIT",
+    "versions": [
+      "2.1"
+    ],
+    "licenses": [
+      "GPL-2.0-or-later; GPLv3-compatible route selected for combined OCR"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "LERC",
+    "versions": [
+      "4.0.0"
+    ],
+    "licenses": [
+      "Apache-2.0"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "LZ4 library",
+    "versions": [
+      "1.9.4"
+    ],
+    "licenses": [
+      "BSD-2-Clause"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "Leptonica",
+    "versions": [
+      "1.84.1"
+    ],
+    "licenses": [
+      "BSD-2-Clause"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "Mesa llvmpipe / LLVM",
+    "versions": [
+      "Mesa 11.2.2 / LLVM 3.6.2"
+    ],
+    "licenses": [
+      "MIT and LLVM/NCSA/file-specific permissive notices"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "OpenBLAS with compiler runtimes",
+    "versions": [
+      "0.3.34.237.2"
+    ],
+    "licenses": [
+      "Vendor BSD/LAPACK and GPL-3.0 WITH GCC-exception-3.1 notices; see static inventory"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "OpenCV FFmpeg wrapper",
+    "versions": [
+      "FFmpeg 9.0.2 / wrapper 2026.10.0"
+    ],
+    "licenses": [
+      "LGPL-2.1-or-later plus OpenCV wrapper and libvpx/AOM/OpenH264 notices"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "OpenJPEG",
+    "versions": [
+      "2.5.2"
+    ],
+    "licenses": [
+      "BSD-2-Clause"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "OpenSSL (PSF CPython)",
+    "versions": [
+      "3.5.9"
+    ],
+    "licenses": [
+      "Apache-2.0"
+    ],
+    "binary_count": 3,
+    "statuses": [
+      "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "PySide6 Essentials",
+    "versions": [
+      "6.12.0"
+    ],
+    "licenses": [
+      "LGPL-3.0-only (selected); upstream also offers GPL/commercial alternatives"
+    ],
+    "binary_count": 4,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "PyYAML",
+    "versions": [
+      "6.0.4"
+    ],
+    "licenses": [
+      "MIT"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "Qt Base",
+    "versions": [
+      "6.12.0"
+    ],
+    "licenses": [
+      "LGPL-3.0-only (selected) AND applicable Qt third-party notices"
+    ],
+    "binary_count": 14,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "Qt ImageFormats",
+    "versions": [
+      "6.12.0"
+    ],
+    "licenses": [
+      "LGPL-3.0-only (selected) AND applicable Qt third-party notices"
+    ],
+    "binary_count": 4,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "Qt SVG",
+    "versions": [
+      "6.12.0"
+    ],
+    "licenses": [
+      "LGPL-3.0-only (selected) AND applicable Qt third-party notices"
+    ],
+    "binary_count": 3,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "SQLite (PSF CPython)",
+    "versions": [
+      "3.50.4"
+    ],
+    "licenses": [
+      "Public domain"
+    ],
+    "binary_count": 2,
+    "statuses": [
+      "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "Shiboken6",
+    "versions": [
+      "6.12.0"
+    ],
+    "licenses": [
+      "LGPL-3.0-only (selected); upstream also offers GPL/commercial alternatives"
+    ],
+    "binary_count": 2,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "Tesseract (UB source tag)",
+    "versions": [
+      "5.4.0 source tag 5.4.0.20240606"
+    ],
+    "licenses": [
+      "Apache-2.0 original engine; linked OCR combination GPLv3"
+    ],
+    "binary_count": 2,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "XZ liblzma",
+    "versions": [
+      "5.6.2"
+    ],
+    "licenses": [
+      "0BSD / public domain / original file-specific library terms"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "Zstandard",
+    "versions": [
+      "1.5.6"
+    ],
+    "licenses": [
+      "BSD-3-Clause selected (upstream GPL alternative retained)"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "brotli",
+    "versions": [
+      "1.2.1"
+    ],
+    "licenses": [
+      "MIT"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "bzip2 library",
+    "versions": [
+      "1.0.8"
+    ],
+    "licenses": [
+      "bzip2-1.0.6"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "charset-normalizer",
+    "versions": [
+      "3.5.3"
+    ],
+    "licenses": [
+      "MIT"
+    ],
+    "binary_count": 2,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "dxcam",
+    "versions": [
+      "0.3.0"
+    ],
+    "licenses": [
+      "MIT"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "giflib",
+    "versions": [
+      "5.2.2"
+    ],
+    "licenses": [
+      "MIT and ISC for original OpenBSD reallocarray file"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "libarchive",
+    "versions": [
+      "3.7.4"
+    ],
+    "licenses": [
+      "BSD-2-Clause and file-specific permissive terms"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "libb2",
+    "versions": [
+      "0.98.1"
+    ],
+    "licenses": [
+      "CC0-1.0 and file-specific notices"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "libdeflate",
+    "versions": [
+      "1.20"
+    ],
+    "licenses": [
+      "MIT"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "libffi (PSF CPython)",
+    "versions": [
+      "3.4.4"
+    ],
+    "licenses": [
+      "MIT"
+    ],
+    "binary_count": 2,
+    "statuses": [
+      "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "libjpeg-turbo",
+    "versions": [
+      "3.0.3"
+    ],
+    "licenses": [
+      "BSD-3-Clause AND IJG AND Zlib"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "libpng + APNG",
+    "versions": [
+      "1.6.43 + pinned Mozilla APNG patch"
+    ],
+    "licenses": [
+      "libpng-2.0 and original historical notices"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "libtiff",
+    "versions": [
+      "4.6.0"
+    ],
+    "licenses": [
+      "libtiff permissive terms; linked JBIG combination subject to GPLv3"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "libwebp / SharpYUV",
+    "versions": [
+      "1.4.0"
+    ],
+    "licenses": [
+      "BSD-3-Clause and original notices"
+    ],
+    "binary_count": 3,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  },
+  {
+    "component": "numpy",
+    "versions": [
+      "2.5.5"
+    ],
+    "licenses": [
+      "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0"
+    ],
+    "binary_count": 13,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "VERIFIED_VENDOR_WHEEL_WITH_RECORDED_MSVCP_IMPORT_NORMALIZATION"
+    ]
+  },
+  {
+    "component": "opencv-python",
+    "versions": [
+      "5.1.0.95"
+    ],
+    "licenses": [
+      "Apache 2.0"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "pillow",
+    "versions": [
+      "13.0.0"
+    ],
+    "licenses": [
+      "MIT-CMU"
+    ],
+    "binary_count": 5,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "psutil",
+    "versions": [
+      "7.2.2"
+    ],
+    "licenses": [
+      "BSD-3-Clause"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "windows-capture",
+    "versions": [
+      "2.0.1"
+    ],
+    "licenses": [
+      "MIT"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "winrt-runtime",
+    "versions": [
+      "4.2.1"
+    ],
+    "licenses": [
+      "MIT"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH"
+    ]
+  },
+  {
+    "component": "zlib",
+    "versions": [
+      "1.3.1"
+    ],
+    "licenses": [
+      "Zlib"
+    ],
+    "binary_count": 1,
+    "statuses": [
+      "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED"
+    ]
+  }
+]

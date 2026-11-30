@@ -1,0 +1,9 @@
+{
+  "original_sha256": "27e16acaf7c98f77efaf4165fe787c8ce961d6437f1338cf15cb3acd951b3b50",
+  "sanitized_sha256": "aa89677658b958b350b20a10fd19bb3763fe0dad46836c4789f5b7f45b2e7215",
+  "changes": {
+    "unique_identifiers": 3,
+    "occurrences": 6
+  },
+  "scope": "Only upstream build-local bom-ref/ref/dependsOn identifiers replaced consistently. Component versions, licenses, authors and dependency graph relationships preserved. Original bytes kept in private audit; not DragonLens user data."
+}

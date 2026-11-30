@@ -1,0 +1,601 @@
+[
+  {
+    "package": "altgraph",
+    "version": "0.17.5",
+    "wheel": "altgraph-0.17.5-py2.py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/a9/ba/000a1996d4308bc65120167c21241a3b205464a2e0b58deda26ae8ac21d1/altgraph-0.17.5-py2.py3-none-any.whl",
+    "wheel_sha256": "f3a22400bce1b0c701683820ac4f3b159cd301acab067c51c653e06961600597",
+    "bytes": 21228,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "beautifulsoup4",
+    "version": "4.15.0",
+    "wheel": "beautifulsoup4-4.15.0-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl",
+    "wheel_sha256": "d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9",
+    "bytes": 109924,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "brotli",
+    "version": "1.2.1",
+    "wheel": "brotli-1.2.1-cp313-cp313-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/96/c2/0c7abb25013043d4bcf7dd768d343bf7dee6ce99ac8c172f7ee4aef1c772/brotli-1.2.1-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "e6c4fa55eab6b5684b33239597876a18a35ce1280b63ab960164032afbb8783f",
+    "bytes": 371072,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/_brotli.cp313-win_amd64.pyd"
+    ]
+  },
+  {
+    "package": "certifi",
+    "version": "2026.11.20",
+    "wheel": "certifi-2026.11.20-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+    "wheel_sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+    "bytes": 127913,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "charset-normalizer",
+    "version": "3.5.3",
+    "wheel": "charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/6c/53/c56cbbee8fc51fef0a8e775488c4ef5205047a190ad850c43ad4b2ae7b35/charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "cb18428af7399e0a6f7e3b45f110d57a1a47cf07fd4b3ce50e2366d99a38959a",
+    "bytes": 213792,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/charset_normalizer/cd.cp313-win_amd64.pyd",
+      "_internal/charset_normalizer/md.cp313-win_amd64.pyd"
+    ]
+  },
+  {
+    "package": "colorama",
+    "version": "0.4.6",
+    "wheel": "colorama-0.4.6-py2.py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+    "wheel_sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+    "bytes": 25335,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "deep-translator",
+    "version": "1.11.4",
+    "wheel": "deep_translator-1.11.4-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/38/3f/61a8ef73236dbea83a1a063a8af2f8e1e41a0df64f122233938391d0f175/deep_translator-1.11.4-py3-none-any.whl",
+    "wheel_sha256": "d635df037e23fa35d12fd42dab72a0b55c9dd19e6292009ee7207e3f30b9e60a",
+    "bytes": 42285,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "fonttools",
+    "version": "4.68.0",
+    "wheel": "fonttools-4.68.0-cp313-cp313-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/61/2b/6c6f578176edeec83c5e02b7e745c1c8029f8cec4e32b4898d2c573bb881/fonttools-4.68.0-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "6ed796b220654b4d37ad20af73419ec7969b669dd678cab88afb602c5683a331",
+    "bytes": 2531658,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "idna",
+    "version": "3.20",
+    "wheel": "idna-3.20-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/58/a2/bb081bab032533a855d44de1d56f8e8426114ff1ba5d1f07a438a0a654f8/idna-3.20-py3-none-any.whl",
+    "wheel_sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+    "bytes": 69583,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "iniconfig",
+    "version": "2.3.1",
+    "wheel": "iniconfig-2.3.1-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/56/43/4ca9e49d27a1fcf6bece6f6aec0ea46bb9112489b93d4b688fb415457bdb/iniconfig-2.3.1-py3-none-any.whl",
+    "wheel_sha256": "9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7",
+    "bytes": 7552,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "packaging",
+    "version": "26.4",
+    "wheel": "packaging-26.4-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+    "wheel_sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+    "bytes": 140049,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "pefile",
+    "version": "2024.8.26",
+    "wheel": "pefile-2024.8.26-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/54/16/12b82f791c7f50ddec566873d5bdd245baa1491bac11d15ffb98aecc8f8b/pefile-2024.8.26-py3-none-any.whl",
+    "wheel_sha256": "76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f",
+    "bytes": 74766,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "pillow",
+    "version": "13.0.0",
+    "wheel": "pillow-13.0.0-cp313-cp313-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42",
+    "bytes": 7284777,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/PIL/_avif.cp313-win_amd64.pyd",
+      "_internal/PIL/_imaging.cp313-win_amd64.pyd",
+      "_internal/PIL/_imagingcms.cp313-win_amd64.pyd",
+      "_internal/PIL/_imagingtk.cp313-win_amd64.pyd",
+      "_internal/PIL/_webp.cp313-win_amd64.pyd"
+    ]
+  },
+  {
+    "package": "pip",
+    "version": "25.0.1",
+    "wheel": "pip-25.0.1-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/c9/bc/b7db44f5f39f9d0494071bddae6880eb645970366d0a200022a1a93d57f5/pip-25.0.1-py3-none-any.whl",
+    "wheel_sha256": "c46efd13b6aa8279f33f2864459c8ce587ea6a1a59ee20de055868d8f7688f7f",
+    "bytes": 1841526,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "pluggy",
+    "version": "1.7.0",
+    "wheel": "pluggy-1.7.0-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl",
+    "wheel_sha256": "7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec",
+    "bytes": 27082,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "Pygments",
+    "version": "2.21.0",
+    "wheel": "pygments-2.21.0-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl",
+    "wheel_sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9",
+    "bytes": 1250147,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "pyinstaller",
+    "version": "6.22.3",
+    "wheel": "pyinstaller-6.22.3-py3-none-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/24/83/c5422204772a27aef643280fdc887b7ef55679989096b21dceb1b9625fc4/pyinstaller-6.22.3-py3-none-win_amd64.whl",
+    "wheel_sha256": "500bd58c7bf7e584a8435adccbd763a0b918d5c12b08d74ff50fd79b2915458b",
+    "bytes": 1454907,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "pyinstaller-hooks-contrib",
+    "version": "2026.10",
+    "wheel": "pyinstaller_hooks_contrib-2026.10-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/08/10/4a6d13adaa93d0bbcfea082a78965e970cae7a8bfa82ac1557a1dc8f1cba/pyinstaller_hooks_contrib-2026.10-py3-none-any.whl",
+    "wheel_sha256": "dfc3cde20a7ce6c92e803016e66eed4b7050467e2c5f886a3745d89b258c6d6d",
+    "bytes": 463652,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "pytesseract",
+    "version": "0.3.13",
+    "wheel": "pytesseract-0.3.13-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/7a/33/8312d7ce74670c9d39a532b2c246a853861120486be9443eebf048043637/pytesseract-0.3.13-py3-none-any.whl",
+    "wheel_sha256": "7a99c6c2ac598360693d83a416e36e0b33a67638bb9d77fdcac094a3589d4b34",
+    "bytes": 14705,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "pytest",
+    "version": "9.2.0",
+    "wheel": "pytest-9.2.0-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/51/39/1f5d8c8877a0fa327db959c19341d4be61660de1ab6b7391f9eb805bcd67/pytest-9.2.0-py3-none-any.whl",
+    "wheel_sha256": "07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588",
+    "bytes": 411776,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "pywin32-ctypes",
+    "version": "0.2.3",
+    "wheel": "pywin32_ctypes-0.2.3-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/de/3d/8161f7711c017e01ac9f008dfddd9410dff3674334c233bde66e7ba65bbf/pywin32_ctypes-0.2.3-py3-none-any.whl",
+    "wheel_sha256": "8a1513379d709975552d202d942d9837758905c8d01eb82b8bcc30918929e7b8",
+    "bytes": 30756,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "PyYAML",
+    "version": "6.0.4",
+    "wheel": "pyyaml-6.0.4-cp313-cp313-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/bd/09/e785d2a9d64de2449cc3aecaa03f1c34670d7a688dc00da7246a858b7e8f/pyyaml-6.0.4-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "0a3a351f04dc124f9357512bdb80ac37cd1750cf1371da33e7cbb96d80ac865f",
+    "bytes": 154298,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/yaml/_yaml.cp313-win_amd64.pyd"
+    ]
+  },
+  {
+    "package": "requests",
+    "version": "2.34.2",
+    "wheel": "requests-2.34.2-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+    "wheel_sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+    "bytes": 73075,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "setuptools",
+    "version": "84.2.1",
+    "wheel": "setuptools-84.2.1-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+    "wheel_sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2",
+    "bytes": 876263,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "soupsieve",
+    "version": "4.1.3",
+    "wheel": "soupsieve-4.1.3-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/f6/f7/be207468cac6ad79389f36cf1fce4f2836960df91659979ec486c727bb2e/soupsieve-4.1.3-py3-none-any.whl",
+    "wheel_sha256": "7a390d1a57d1ab7bb228531e9b8a750a5ebf87db774e0ef6faeeac057d22a5bf",
+    "bytes": 59792,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "typing_extensions",
+    "version": "4.16.0",
+    "wheel": "typing_extensions-4.16.0-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+    "wheel_sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "bytes": 45571,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "urllib3",
+    "version": "2.8.0",
+    "wheel": "urllib3-2.8.0-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/92/9d/c4e665119135114480843e7ab388fa94d8480650450e6f8e26b70d323a4c/urllib3-2.8.0-py3-none-any.whl",
+    "wheel_sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+    "bytes": 135717,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "websocket-client",
+    "version": "1.9.2",
+    "wheel": "websocket_client-1.9.2-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/d5/d2/cc4dc1271e464942db7ee278baae2daa99ee77cb2af744025c04da585a3e/websocket_client-1.9.2-py3-none-any.whl",
+    "wheel_sha256": "e1a673830a9c7bfa47b1cd3d5e4178f4c9651d80a4eab02c9c23a1c3ec6250ce",
+    "bytes": 95786,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "winrt-runtime",
+    "version": "4.2.1",
+    "wheel": "winrt_runtime-4.2.1-cp313-cp313-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/07/ee/3ad1571223a5c8c8f96e6fcbdecb5afbd4eb92e28825129571b30651029c/winrt_runtime-4.2.1-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "63c1105fd84c96e5db9757364333645d4f5cfe56907d40538a1bb3b19394c32c",
+    "bytes": 252163,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/winrt/_winrt.cp313-win_amd64.pyd"
+    ]
+  },
+  {
+    "package": "shiboken6",
+    "version": "6.12.0",
+    "wheel": "shiboken6-6.12.0-cp310-abi3-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/2a/b6/bee97e7a2edeab72aafabb46ee5adc939790a638d107860b4cad7a20e407/shiboken6-6.12.0-cp310-abi3-win_amd64.whl",
+    "wheel_sha256": "a1906cb8116869178c64b6bab52623bbc8b4ceed7b30bfc3c9aa0f6e67f6438e",
+    "bytes": 1265476,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/shiboken6/Shiboken.pyd",
+      "_internal/shiboken6/shiboken6.abi3.dll"
+    ]
+  },
+  {
+    "package": "numpy",
+    "version": "2.5.5",
+    "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68",
+    "bytes": 12573354,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/numpy/_core/_multiarray_tests.cp313-win_amd64.pyd",
+      "_internal/numpy/_core/_multiarray_umath.cp313-win_amd64.pyd",
+      "_internal/numpy/fft/_pocketfft_umath.cp313-win_amd64.pyd",
+      "_internal/numpy/linalg/_umath_linalg.cp313-win_amd64.pyd",
+      "_internal/numpy/random/_bounded_integers.cp313-win_amd64.pyd",
+      "_internal/numpy/random/_common.cp313-win_amd64.pyd",
+      "_internal/numpy/random/_generator.cp313-win_amd64.pyd",
+      "_internal/numpy/random/_mt19937.cp313-win_amd64.pyd",
+      "_internal/numpy/random/_pcg64.cp313-win_amd64.pyd",
+      "_internal/numpy/random/_philox.cp313-win_amd64.pyd",
+      "_internal/numpy/random/_sfc64.cp313-win_amd64.pyd",
+      "_internal/numpy/random/bit_generator.cp313-win_amd64.pyd",
+      "_internal/numpy/random/mtrand.cp313-win_amd64.pyd",
+      "_internal/numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll"
+    ]
+  },
+  {
+    "package": "opencv-python",
+    "version": "5.1.0.95",
+    "wheel": "opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/b2/40/e8c3938d34f22e629a7c599482360b1cadebc22b3c5b25bbbdccded52624/opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+    "wheel_sha256": "ab505983b1c1e21e89b5c43bf59cccc805b8aa7981f4385a17812efa63ceccb9",
+    "bytes": 47965460,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/cv2/cv2.pyd",
+      "_internal/cv2/opencv_videoio_ffmpeg510_64.dll"
+    ]
+  },
+  {
+    "package": "windows-capture",
+    "version": "2.0.1",
+    "wheel": "windows_capture-2.0.1-cp39-abi3-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/6c/02/cdb3c75e60863e94fbd53c2b3607e61af5d464a4f9301e45897fcb08dbfa/windows_capture-2.0.1-cp39-abi3-win_amd64.whl",
+    "wheel_sha256": "209c2318e2168802b9afd1005e99499639e8835e71a1e188a3ddc77c7ccc3f04",
+    "bytes": 229121,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/windows_capture/windows_capture.pyd"
+    ]
+  },
+  {
+    "package": "winrt-Windows.Foundation.Collections",
+    "version": "4!10.0.28000.2957",
+    "wheel": "winrt_windows_foundation_collections-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/b7/f1/c8d3b74f1f89397ee826a1a5dc8085431664fc5f4d3660643b3cf9c9b536/winrt_windows_foundation_collections-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_sha256": "0401c1b6ed512d1fdad8ba1571698e9000ebee6a69781db9a01994ffcc54a503",
+    "bytes": 11342,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "winrt-Windows.Foundation",
+    "version": "4!10.0.28000.2957",
+    "wheel": "winrt_windows_foundation-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/aa/9d/fd8d66972454141acb2c7bbdc01655d62f305e8b65104502a9ce248c3723/winrt_windows_foundation-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_sha256": "0669de7ce480806a0f9a46d005837799e37f1738911b54c4bc04788b37974e69",
+    "bytes": 17675,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "winrt-Windows.Storage.Streams",
+    "version": "4!10.0.28000.2957",
+    "wheel": "winrt_windows_storage_streams-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/d5/8d/0fc70dedc79e36acab9aff05cdceb112a7512176f901ee37f6e522dfbfad/winrt_windows_storage_streams-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_sha256": "e113832320f2e7f8b09cedfb400cb7eaf0ac769ad1f2038ddbe88801497916c4",
+    "bytes": 18829,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "winrt-Windows.Media.Ocr",
+    "version": "4!10.0.28000.2957",
+    "wheel": "winrt_windows_media_ocr-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/13/e7/341b69f049081213665ad0630505482c3ba137678aaf66dc9031a78b5925/winrt_windows_media_ocr-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_sha256": "945140b8964e0583018e69968cfbcbfee336ec2940542009cd861ab5a51af8ec",
+    "bytes": 8947,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "winrt-Windows.Graphics.Imaging",
+    "version": "4!10.0.28000.2957",
+    "wheel": "winrt_windows_graphics_imaging-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/be/be/d11c554f17aa976c80a063f5b8239d143ec94e6cf82774955d20eb8ff4d0/winrt_windows_graphics_imaging-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_sha256": "af6f0b463cb0588b014e0a0c82d76e27c73be372d06d6cb2c25b63c573b204ac",
+    "bytes": 22021,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "winrt-Windows.Globalization",
+    "version": "4!10.0.28000.2957",
+    "wheel": "winrt_windows_globalization-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/f3/7a/fa563b8bd5a2f0026fdf2db979e0282280fac9229f13e03f67a6634c61c0/winrt_windows_globalization-4!10.0.28000.2957-py3-none-any.whl",
+    "wheel_sha256": "188dfa558bee1b75b5c5f9d12ca1b335501a014e3733bfe884b515c2f5ede4a2",
+    "bytes": 20633,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "PySide6_Essentials",
+    "version": "6.12.0",
+    "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+    "wheel_sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42",
+    "bytes": 82153795,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/PySide6/opengl32sw.dll",
+      "_internal/PySide6/plugins/generic/qtuiotouchplugin.dll",
+      "_internal/PySide6/plugins/iconengines/qsvgicon.dll",
+      "_internal/PySide6/plugins/imageformats/qgif.dll",
+      "_internal/PySide6/plugins/imageformats/qicns.dll",
+      "_internal/PySide6/plugins/imageformats/qico.dll",
+      "_internal/PySide6/plugins/imageformats/qjpeg.dll",
+      "_internal/PySide6/plugins/imageformats/qsvg.dll",
+      "_internal/PySide6/plugins/imageformats/qtga.dll",
+      "_internal/PySide6/plugins/imageformats/qtiff.dll",
+      "_internal/PySide6/plugins/imageformats/qwbmp.dll",
+      "_internal/PySide6/plugins/imageformats/qwebp.dll",
+      "_internal/PySide6/plugins/platforms/qdirect2d.dll",
+      "_internal/PySide6/plugins/platforms/qminimal.dll",
+      "_internal/PySide6/plugins/platforms/qoffscreen.dll",
+      "_internal/PySide6/plugins/platforms/qwindows.dll",
+      "_internal/PySide6/plugins/styles/qmodernwindowsstyle.dll",
+      "_internal/PySide6/pyside6.abi3.dll",
+      "_internal/PySide6/Qt6Core.dll",
+      "_internal/PySide6/Qt6Gui.dll",
+      "_internal/PySide6/Qt6Network.dll",
+      "_internal/PySide6/Qt6Svg.dll",
+      "_internal/PySide6/Qt6Widgets.dll",
+      "_internal/PySide6/QtCore.pyd",
+      "_internal/PySide6/QtGui.pyd",
+      "_internal/PySide6/QtWidgets.pyd"
+    ]
+  },
+  {
+    "package": "psutil",
+    "version": "7.2.2",
+    "wheel": "psutil-7.2.2-cp37-abi3-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl",
+    "wheel_sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988",
+    "bytes": 137737,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/psutil/_psutil_windows.pyd"
+    ]
+  },
+  {
+    "package": "comtypes",
+    "version": "1.5.0",
+    "wheel": "comtypes-1.5.0-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/89/dc/818b43a6766800973e1611aeaff55e20cb38e36f3c499db1795838675f44/comtypes-1.5.0-py3-none-any.whl",
+    "wheel_sha256": "c648ed3b243b1eb3b7cb893a873d1b35104ca1c8922061f4b1efafeb255bacb5",
+    "bytes": 325563,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "dxcam",
+    "version": "0.3.0",
+    "wheel": "dxcam-0.3.0-cp313-cp313-win_amd64.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/32/a0/f4c321b068cc1eb20aa56cd531c5cb449370d77b115075d9828853da8a05/dxcam-0.3.0-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "d3de4d64e6d85a4c3c5b869dd35eba82d4784e5b6c4b1703e0cb09da14be9575",
+    "bytes": 339188,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": [
+      "_internal/dxcam/processor/_numpy_kernels.cp313-win_amd64.pyd"
+    ]
+  },
+  {
+    "package": "detect-secrets",
+    "version": "1.5.0",
+    "wheel": "detect_secrets-1.5.0-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/4e/5e/4f5fe4b89fde1dc3ed0eb51bd4ce4c0bca406246673d370ea2ad0c58d747/detect_secrets-1.5.0-py3-none-any.whl",
+    "wheel_sha256": "e24e7b9b5a35048c313e983f76c4bd09dad89f045ff059e354f9943bf45aa060",
+    "bytes": 120341,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "distlib",
+    "version": "0.4.4",
+    "wheel": "distlib-0.4.4-py2.py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/c1/2b/238f02a4927fa2e27aa995371d240a468b52e42eae44a678434aff736b38/distlib-0.4.4-py2.py3-none-any.whl",
+    "wheel_sha256": "cf09d55b1e85a89576b036aeb71550bfd68320f3f21761ca329eadadad918638",
+    "bytes": 472099,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "platformdirs",
+    "version": "4.14.8",
+    "wheel": "platformdirs-4.14.8-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/5b/be/373cc7341f53bfd3acba3e5db62433fd960a45fcf73ad64a5f4d27e74910/platformdirs-4.14.8-py3-none-any.whl",
+    "wheel_sha256": "1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392",
+    "bytes": 94267,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "nodeenv",
+    "version": "1.12.0",
+    "wheel": "nodeenv-1.12.0-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/2d/6a/8a9ac7d5e2f7cf53c459bfef90ebc17a2f8cd54b665af96799d4c534840e/nodeenv-1.12.0-py3-none-any.whl",
+    "wheel_sha256": "80644d65c10cc2be12e3e4b54b3367ff288c7ad24ae75c2dcc65454fc7449d4d",
+    "bytes": 39442,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "identify",
+    "version": "2.6.20",
+    "wheel": "identify-2.6.20-py2.py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/fa/70/fffc9613501877c0a10a1ef73a165e6ded3e53f6e7502227fef56d973933/identify-2.6.20-py2.py3-none-any.whl",
+    "wheel_sha256": "6a16b69b93187244e0548cbfd25b3e4a6f9a7a2ad784625c3bec2b8d27b81aaa",
+    "bytes": 99506,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "filelock",
+    "version": "4.3.1",
+    "wheel": "filelock-4.3.1-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/53/7b/678c8fbd372ff96375ac0bbdd20b78f20ef8ba6ca5966c49548fa5886557/filelock-4.3.1-py3-none-any.whl",
+    "wheel_sha256": "79e43df8e9fe509cd83a3899a7c186c8077cbbe4d200a1ed3705c2f3bb6bc487",
+    "bytes": 244559,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "cfgv",
+    "version": "3.5.0",
+    "wheel": "cfgv-3.5.0-py2.py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/db/3c/33bac158f8ab7f89b2e59426d5fe2e4f63f7ed25df84c036890172b412b5/cfgv-3.5.0-py2.py3-none-any.whl",
+    "wheel_sha256": "a8dc6b26ad22ff227d2634a65cb388215ce6cc96bbcc5cfde7641ae87e8dacc0",
+    "bytes": 7445,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "python-discovery",
+    "version": "1.9.7",
+    "wheel": "python_discovery-1.9.7-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/6c/47/d4852249f59b263ff1bc66456c6ca13dfd5d67900ce72c0418389b33db5d/python_discovery-1.9.7-py3-none-any.whl",
+    "wheel_sha256": "3add4a4dfc794f8e4a8c0fa0d9d6563172196d68709071a627e89fc36af39177",
+    "bytes": 99275,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "virtualenv",
+    "version": "21.15.13",
+    "wheel": "virtualenv-21.15.13-py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/0f/d8/bc11d9ca589a030f9af2dd99f8329e250a9072d0e1d7dcaa4c291ed468ea/virtualenv-21.15.13-py3-none-any.whl",
+    "wheel_sha256": "2744de3b2ba59027ed7eb87c773d4907f56287f4db23b459e8172dcdb41c208d",
+    "bytes": 5750972,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  },
+  {
+    "package": "pre_commit",
+    "version": "4.5.1",
+    "wheel": "pre_commit-4.5.1-py2.py3-none-any.whl",
+    "wheel_url": "https://files.pythonhosted.org/packages/5d/19/fd3ef348460c80af7bb4669ea7926651d1f95c23ff2df18b9d24bab4f3fa/pre_commit-4.5.1-py2.py3-none-any.whl",
+    "wheel_sha256": "3b3afd891e97337708c1674210f8eba659b52a38ea5f822ff142d10786221f77",
+    "bytes": 226437,
+    "scope": "Verified build-environment wheel; actual frozen membership is inventoried separately",
+    "matched_native_payloads": []
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "binary_package_matches": {
+    "_internal/ocr-runtime.zip!/libjbig-0.dll": {
+      "package": "jbigkit-2.1-5",
+      "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-jbigkit-2.1-5-any.pkg.tar.zst",
+      "package_sha256": "3343b02d3b5e5e44304d68f0122f2de1faba2df6c180b8ddc8ef01f9ad5fe75a",
+      "source_pkgbuild_matches_BUILDINFO": true
+    },
+    "_internal/ocr-runtime.zip!/libdatrie-1.dll": {
+      "package": "libdatrie-0.2.13-3",
+      "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libdatrie-0.2.13-3-any.pkg.tar.zst",
+      "package_sha256": "4e242a868f32a04869a67cf5bbf83325af060b77d76f23fbd85dffa2c8951fa3",
+      "source_pkgbuild_matches_BUILDINFO": true
+    },
+    "_internal/ocr-runtime.zip!/libthai-0.dll": {
+      "package": "libthai-0.1.29-3",
+      "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libthai-0.1.29-3-any.pkg.tar.zst",
+      "package_sha256": "17d40b586a2dc8358e85548f261945245ad353e257a076ef0fb14722a947db03",
+      "source_pkgbuild_matches_BUILDINFO": true
+    },
+    "_internal/ocr-runtime.zip!/libb2-1.dll": {
+      "package": "libb2-0.98.1-2",
+      "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libb2-0.98.1-2-any.pkg.tar.zst",
+      "package_sha256": "81ac713e0c58997c75b29a7660e1ee9c8c9b884db9625d79eecec460733246da",
+      "source_pkgbuild_matches_BUILDINFO": false
+    },
+    "_internal/ocr-runtime.zip!/libLerc.dll": {
+      "package": "lerc-4.0.0-1",
+      "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-lerc-4.0.0-1-any.pkg.tar.zst",
+      "package_sha256": "e73d57113679fac87194a2c2b7a5762697256990babc850551e3b1cef93fc9d4",
+      "source_pkgbuild_matches_BUILDINFO": false
+    },
+    "_internal/ocr-runtime.zip!/libbz2-1.dll": {
+      "package": "bzip2-1.0.8-3",
+      "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-bzip2-1.0.8-3-any.pkg.tar.zst",
+      "package_sha256": "653ec97c18dc139ca94e2b4b9d161a9b4d9e77ceb18dfb064eb95ef2a71171b6",
+      "source_pkgbuild_matches_BUILDINFO": false
+    },
+    "_internal/ocr-runtime.zip!/libgif-7.dll": {
+      "package": "giflib-5.2.2-1",
+      "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-giflib-5.2.2-1-any.pkg.tar.zst",
+      "package_sha256": "41364563c9220aa04fb8433256d20a11b579d2385909dc4673b919667e8696f7",
+      "source_pkgbuild_matches_BUILDINFO": true
+    },
+    "_internal/ocr-runtime.zip!/libgraphite2.dll": {
+      "package": "graphite2-1.3.14-3",
+      "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-graphite2-1.3.14-3-any.pkg.tar.zst",
+      "package_sha256": "7a34b730ebdb7b4be8df91c2ddc9ff4965bd3f8359bb248cb774b5d099fdf5b1",
+      "source_pkgbuild_matches_BUILDINFO": false
+    },
+    "_internal/ocr-runtime.zip!/zlib1.dll": {
+      "package": "zlib-1.3.1-1",
+      "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-zlib-1.3.1-1-any.pkg.tar.zst",
+      "package_sha256": "ca04caafd73e15de216502d53038406e79d29b20c47d9a409e9b2d12858105f0",
+      "source_pkgbuild_matches_BUILDINFO": false
+    }
+  },
+  "scope": "Exact byte identity, not a claim of independently reproduced compiler output"
+}

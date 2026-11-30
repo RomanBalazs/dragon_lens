@@ -1,0 +1,63 @@
+[
+  {
+    "component": "qtbase-6.12.0",
+    "version": "6.12.0",
+    "source_url": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz",
+    "upstream_checksum_url": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz.sha256",
+    "archive": "qtbase-everywhere-src-6.12.0.tar.xz",
+    "bytes": 51220268,
+    "sha256": "a951bd163c7b80fc6b8c88d7668fb56abf91c152373e13c10666763238131307",
+    "notices": 173,
+    "attribution_files": 78,
+    "missing_notice_references": []
+  },
+  {
+    "component": "qtsvg-6.12.0",
+    "version": "6.12.0",
+    "source_url": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz",
+    "upstream_checksum_url": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz.sha256",
+    "archive": "qtsvg-everywhere-src-6.12.0.tar.xz",
+    "bytes": 2341876,
+    "sha256": "e4ab39534ec97987b1b9b60ef7f4d3253d5912a69f8c713a01753174a4029331",
+    "notices": 9,
+    "attribution_files": 0,
+    "missing_notice_references": []
+  },
+  {
+    "component": "qtimageformats-6.12.0",
+    "version": "6.12.0",
+    "source_url": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtimageformats-everywhere-src-6.12.0.tar.xz",
+    "upstream_checksum_url": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtimageformats-everywhere-src-6.12.0.tar.xz.sha256",
+    "archive": "qtimageformats-everywhere-src-6.12.0.tar.xz",
+    "bytes": 1848620,
+    "sha256": "0943132b5db8de6b6a7f1d162682173e8763c7ed94e80fd39113292845f67762",
+    "notices": 13,
+    "attribution_files": 2,
+    "missing_notice_references": []
+  },
+  {
+    "component": "pyside-shiboken-6.12.0",
+    "version": "6.12.0",
+    "source_url": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/pyside-setup-everywhere-src-6.12.0.tar.xz",
+    "upstream_checksum_url": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.12.0-src/pyside-setup-everywhere-src-6.12.0.tar.xz.sha256",
+    "archive": "pyside-setup-everywhere-src-6.12.0.tar.xz",
+    "bytes": 18211772,
+    "sha256": "099c1a597cf33c1b000e11cf68a0b82d216fb802bf81726efc720394f10c7751",
+    "notices": 30,
+    "attribution_files": 5,
+    "missing_notice_references": []
+  },
+  {
+    "component": "qttranslations-6.12.0",
+    "version": "6.12.0",
+    "source_url": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qttranslations-everywhere-src-6.12.0.tar.xz",
+    "upstream_checksum_url": "https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qttranslations-everywhere-src-6.12.0.tar.xz.sha256",
+    "archive": "qttranslations-everywhere-src-6.12.0.tar.xz",
+    "bytes": 1745884,
+    "sha256": "85929c0c30d6f273f23bd879bb69803ea17b010ab73cab2f8abf95357f6f6bbb",
+    "notices": 6,
+    "translation_source_files": 301,
+    "license_route": "LGPL-3.0-only selected for translation catalogues under original module licenseRule.json default; build scripts BSD-3-Clause, Perl tools GPL-3.0-only WITH Qt-GPL-exception-1.0 and original alternatives retained",
+    "missing_notice_references": []
+  }
+]

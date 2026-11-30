@@ -1,0 +1,360 @@
+{
+  "source_archive": "Python-3.13.17.tar.xz",
+  "scope": "Original first comment bytes for bundled HACL and libmpdec source files; unchanged full source also supplied",
+  "files": [
+    {
+      "source_file": "Modules/_decimal/libmpdec/basearith.c",
+      "source_sha256": "ad498362c31a5b99ab19fce320ac540cf14c5c4ec09478f0ad3858da1428113d",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/basearith.h",
+      "source_sha256": "2eaac88a71b9bcf3144396c12dcfeced573e0e550a0050d75b9ed3903248596d",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/bench.c",
+      "source_sha256": "007e38542ec8d9d8805fe243b5390d79211b9360e2797a20079e833e68ad9e45",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/bench_full.c",
+      "source_sha256": "1b9e892d4b268deea835ec8906f20a1e5d25e037b2e698edcd34315613f3608c",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/bits.h",
+      "source_sha256": "ce7741e58ea761a24250c0bfa10058cec8c4fd220dca70a41de3927a2e4f5376",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/constants.c",
+      "source_sha256": "cd430b8657cf8a616916e02f9bd5ca044d5fc19e69333f5d427e1fdb90b0864b",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/constants.h",
+      "source_sha256": "19dc46df04abb7ee08e9a403f87c8aac8d4a077efcce314c597f8b73e22884f2",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/context.c",
+      "source_sha256": "9a265d366f31894aad78bca7fcdc1457bc4a3aa3887ca231b7d78e41f79541c0",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/convolute.c",
+      "source_sha256": "66fe27b9bb37039cad5be32b105ed509e5aefa15c1957a9058af8ee23cddc97a",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/convolute.h",
+      "source_sha256": "c00d17450c2b8e1d7f1eb8a084f7e6a68f257a453f8701600e860bf357c531d7",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/crt.c",
+      "source_sha256": "1f4e65c44864c3e911a6e91f33adec76765293e90553459e3ebce35a58898dba",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/crt.h",
+      "source_sha256": "7d31f1d0dd73b62964dab0f7a1724473bf87f1f95d8febf0b40c15430ae9a47c",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/difradix2.c",
+      "source_sha256": "0a9fef8a374f55277e9f6000b7277bb037b9763c32b156c29950422b057498bd",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/difradix2.h",
+      "source_sha256": "5c6766496224de657400995b58b64db3e7084004bf00daebdd7e08d0c5995243",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/examples/compare.c",
+      "source_sha256": "452666ee4eb10a8cf0a926cb3bcf5e95b5c361fa129dbdfe27b654e6d640417e",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/examples/div.c",
+      "source_sha256": "6d369f5a24d0bb1e7cb6a4f8b0e97a273260e7668c8a540a8fcc92e039f7af2e",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/examples/divmod.c",
+      "source_sha256": "5db54bae75ac3d7fa12f1bb0f7ce1bf797df86a81030e8c3ce44d3b1f9b958b7",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/examples/multiply.c",
+      "source_sha256": "22ed39b18fa740a27aacfd29a7bb40066be24500ba49b9b1f24e2af1e039fcd9",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/examples/pow.c",
+      "source_sha256": "cd8c037649b3d4d6897c9acd2f92f3f9d5390433061d5e48623a5d526a3f4f9c",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/examples/powmod.c",
+      "source_sha256": "e29614b43abf1856b656a84d6b67c22cc5dc7af8cbae8ddc7acf17022220ee12",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/examples/shift.c",
+      "source_sha256": "203f2dbf11d115580cb3c7c524ac6ccca2a7b31d89545db1b6263381b5de2b6a",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/examples/sqrt.c",
+      "source_sha256": "f3dc2ce321833bbd4b3d1d9ea6fa2e0bcc1bfe1e39abb8d55be53e46c33949db",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/fnt.c",
+      "source_sha256": "a9f923524d53a9445769f27405375ec3d95fa804bb11db5ee249ae047f11cfce",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/fnt.h",
+      "source_sha256": "3b03e69adf78fde68c8f87d33595d557237581d33fc067e1039eed9e9f2cc44c",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/fourstep.c",
+      "source_sha256": "cf2e69b946ec14b087e523c0ff606553070d13c23e851fb0ba1df51a728017e6",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/fourstep.h",
+      "source_sha256": "dbaced03b52d0f880c377b86c943bcb36f24d557c99a5e9732df3ad5debb5917",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/io.c",
+      "source_sha256": "7cac49fef5e9d952ec9390bf81c54d83f1b5da32fdf76091c2f0770ed943b7fe",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/io.h",
+      "source_sha256": "259eab89fe27914e0e39e61199094a357ac60d86b2aab613c909040ff64a4a0c",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/mpalloc.c",
+      "source_sha256": "5ba2f4c80302e71fb216aa247c858e0bf6c8cfabffe7980ac17d4d023c0fef2b",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/mpalloc.h",
+      "source_sha256": "f7412521de38afb837fcabc2b1d48b971b86bfaa55f3f40d58ff9e46e92debd3",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/mpdecimal.c",
+      "source_sha256": "4f89b8095e408a18deff79cfb605299e615bae747898eb105d8936064f7fb626",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/mpdecimal.h",
+      "source_sha256": "ea0b9c6b296c13aed6ecaa50b463e39a9c1bdc059b84f50507fd8247b2e660f9",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/mpsignal.c",
+      "source_sha256": "653171cf2549719478417db7e9800fa0f9d99c02dec6da6876329ccf2c07b93f",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/numbertheory.c",
+      "source_sha256": "bdbf2e246f341a3ba3f6f9d8759e7cb222eb9b15f9ed1e7c9f6a59cbb9f8bc91",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/numbertheory.h",
+      "source_sha256": "2f7d5b40af508fa6ac86f5d62101fa3bf683c63b24aa87c9548e3fdd13abc57b",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/sixstep.c",
+      "source_sha256": "7602aaf98ec9525bc4b3cab9631615e1be2efd9af894002ef4e3f5ec63924fcf",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/sixstep.h",
+      "source_sha256": "a191366348b3d3dd49b9090ec5c77dbd77bb3a523c01ff32adafa137e5097ce7",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/transpose.c",
+      "source_sha256": "2d12fcae512143a9376c8a0d4c1ba3008e420e024497a7e7ec64c6bec23fcddc",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/transpose.h",
+      "source_sha256": "fafeb2b901b2b41bf0df00be7d99b84df1a78e3cc1e582e09cbfc3b6d44d4abe",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/typearith.h",
+      "source_sha256": "25e0a0703b51744277834e6b2398d7b7d2c17f92bf30f8b6f949e0486ae2b346",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_decimal/libmpdec/umodarith.h",
+      "source_sha256": "bfe1ddb2ca92906456b80745adcbe02c83cadac3ef69caa21bc09b7292cc152b",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad.txt",
+      "notice_sha256": "e5217e08225fee5ea0c5b9dbbd0907a4f6bed878c806d1ded65482489f3865ad"
+    },
+    {
+      "source_file": "Modules/_hacl/Hacl_Hash_MD5.c",
+      "source_sha256": "f71cf6a0e8f09354c2af2c785a1d36e0cba7613a589be01ca8a3d8478f4c8874",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/Hacl_Hash_MD5.h",
+      "source_sha256": "9a02e2a6e163515ea0228a859d5e55c1f57b11fae5908c42f9f9814ce9bca230",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/Hacl_Hash_SHA1.c",
+      "source_sha256": "5b29bd9951646861e0e19427be5d923a5bab7a4516824ccc068f696469195eec",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/Hacl_Hash_SHA1.h",
+      "source_sha256": "5640295c790d56b1b4df147d6a6c58803b1845cd7d93365bf7cc7b75ba3cacd5",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/Hacl_Hash_SHA2.c",
+      "source_sha256": "30638efb75c8b185bb09c3df6977e3f3c5d21a1e696218cf7ade6bc4d5201b31",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/Hacl_Hash_SHA2.h",
+      "source_sha256": "093d7693084af0999d2a13d207311d74b5bdfdc9c08447ed4a979e3f7505ae6b",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/Hacl_Hash_SHA3.c",
+      "source_sha256": "17c0db96d40d1849f02546d5f55428fa89b61b07748d5b5df45cec25c5f29c0f",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/Hacl_Hash_SHA3.h",
+      "source_sha256": "d8d4d14bbc3a561a4e590d9b18b326e6a8095efb12423edbd949cf3c00953621",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/Hacl_Streaming_Types.h",
+      "source_sha256": "26913613f3b4f8ffff0a3e211a5ebc849159094e5e11de0a31fcb95b6105b74c",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/include/krml/FStar_UInt128_Verified.h",
+      "source_sha256": "455e94f24a0900deda7e6e36f4714e4253d32cea077f97e23f90c569a717bc48",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/511880afbff3f2f29d61ef38837a610f8c9fc9b50581c974583c1a2501d3eac7.txt",
+      "notice_sha256": "511880afbff3f2f29d61ef38837a610f8c9fc9b50581c974583c1a2501d3eac7"
+    },
+    {
+      "source_file": "Modules/_hacl/include/krml/FStar_UInt_8_16_32_64.h",
+      "source_sha256": "65decdb74c24049aa19430462a51219250cfc65d8c162778e42df88b3142fa42",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/511880afbff3f2f29d61ef38837a610f8c9fc9b50581c974583c1a2501d3eac7.txt",
+      "notice_sha256": "511880afbff3f2f29d61ef38837a610f8c9fc9b50581c974583c1a2501d3eac7"
+    },
+    {
+      "source_file": "Modules/_hacl/include/krml/fstar_uint128_struct_endianness.h",
+      "source_sha256": "fe57e1bc5ce3224d106e36cb8829b5399c63a68a70b0ccd0c91d82a4565c8869",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/c08e0378f872c9c177f03a27220f62226672a1fe5a24675db91c9250793e2f1a.txt",
+      "notice_sha256": "c08e0378f872c9c177f03a27220f62226672a1fe5a24675db91c9250793e2f1a"
+    },
+    {
+      "source_file": "Modules/_hacl/include/krml/internal/target.h",
+      "source_sha256": "d16a59f37a1d4982626870e370889eb9d332a9ad035661b8062f549fc734d061",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/c08e0378f872c9c177f03a27220f62226672a1fe5a24675db91c9250793e2f1a.txt",
+      "notice_sha256": "c08e0378f872c9c177f03a27220f62226672a1fe5a24675db91c9250793e2f1a"
+    },
+    {
+      "source_file": "Modules/_hacl/include/krml/lowstar_endianness.h",
+      "source_sha256": "3734c7942bec9a434e16df069fa45bdcb84b130f14417bc5f7bfe8546272d9f5",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/c08e0378f872c9c177f03a27220f62226672a1fe5a24675db91c9250793e2f1a.txt",
+      "notice_sha256": "c08e0378f872c9c177f03a27220f62226672a1fe5a24675db91c9250793e2f1a"
+    },
+    {
+      "source_file": "Modules/_hacl/internal/Hacl_Hash_MD5.h",
+      "source_sha256": "370d8ef9c48cb55472ece11e12eaf94c58118de3f5515b6df1c130b696597828",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/internal/Hacl_Hash_SHA1.h",
+      "source_sha256": "ab52c6092bdbbfc9884f841bf4824016792ffa96167577cbe0df00dd96f56a34",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/internal/Hacl_Hash_SHA2.h",
+      "source_sha256": "10e959a92b3288a6165a404c8fae2bbcd7fb00a9abbae2b7809fa55d6fe9068d",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    },
+    {
+      "source_file": "Modules/_hacl/internal/Hacl_Hash_SHA3.h",
+      "source_sha256": "6853125de10d0f605e9bc3a3dbbd7254713709e9893cc3f69929ea8d3f254934",
+      "notice": "licenses/upstream/cpython-3.13.17/file-header-notices/912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993.txt",
+      "notice_sha256": "912ad428ca5f4b181100446204776c71c53552a265e13413d769ef6671204993"
+    }
+  ]
+}

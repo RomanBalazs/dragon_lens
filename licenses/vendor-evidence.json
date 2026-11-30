@@ -1,0 +1,128 @@
+[
+  {
+    "component": "Microsoft Visual C++ Runtime 2015-2022",
+    "source_url": "https://visualstudio.microsoft.com/wp-content/uploads/2021/09/Visual-C-Runtime-2015-2022-License-1.docx",
+    "original_sha256": "f1e3d56ceb2ad68aae0711b910375009e651ac5530fa0760f0dea6e81e54fae1",
+    "text_sha256": "db7d5f8dea1805267cbad92bd394ae61433a8903bfd6dfdd4f73565de334ec25",
+    "note": "Runtime end-user terms retained; developer redistributable-code rights require separate evidence, not inferred from this document"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "build_update.sh",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/build_update.sh",
+    "git_blob_sha1": "a8468104f0edb5a1c85e0dce8bae45070742c6db",
+    "sha256": "16fbec0553e281295ed685d504adb820fbded41b1355a771974594638f4ae410"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/archive_src.sh",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/archive_src.sh",
+    "git_blob_sha1": "03f9ac20aac958a4bd64d120ba485882309b90a7",
+    "sha256": "20c5a48f3447d1a8de5449fdff1f05dda6a6118f3022faa6ad14b4456790cfb6"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/build_via_docker.sh",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/build_via_docker.sh",
+    "git_blob_sha1": "8174c4e54ae961c966461a5b36ec0ec1a1619a5e",
+    "sha256": "0ad8cfc8bd3b8e28120eee19654a4d0a784033869ef50f56fafd6c2ad64331c3"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/build_videoio_plugin.sh",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/build_videoio_plugin.sh",
+    "git_blob_sha1": "445bf11be98fbdad04526766e9033aa5a7d66d74",
+    "sha256": "d9d6a15cfdb90eebc3136bad76eea3eb5d26cec97bd7b04c4063ac26f8cfde02"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/docker/Dockerfile",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/docker/Dockerfile",
+    "git_blob_sha1": "301fc3e76d9df5a51e9a2c5f49318348bd9ee4ef",
+    "sha256": "31dc0f663053c80e63967b624f9e90efb6ed1f014d66fe094544ec5c599a8242"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/docker/entry.sh",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/docker/entry.sh",
+    "git_blob_sha1": "1785c35e3b7a8ffcd93cb9c2517e89480ad1d270",
+    "sha256": "34ef720bdeca44e8871cfae03deb5757429d7d3c7e603ea86dd827dae84141c4"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/download_src.sh",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/download_src.sh",
+    "git_blob_sha1": "0c27d3a920a9232ec7bf5399db72e1dc0d7a113b",
+    "sha256": "27c69c8fd45314a21dd2e5b85327d36b183fde6eb4cc0857ec850d45ba7ea395"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/dump_versions.sh",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/dump_versions.sh",
+    "git_blob_sha1": "7d3deedea3fa1c13196afeccf0baf66c02cbb748",
+    "sha256": "8136820a53e0322caa36363dcdfba4268252c8258058fa78555d576422514ed1"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/ffmpeg_version.cmake",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/ffmpeg_version.cmake",
+    "git_blob_sha1": "ed891e30d19c91b87773fc506339004458a885e9",
+    "sha256": "b80bdaa929c09ddcac092ae4b14845cc5f8a3fe932a22f6a4180aeef5ca71fae"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/make_mingw.sh",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/make_mingw.sh",
+    "git_blob_sha1": "349e2bd9915b153bfa677662189367ff74aa1f28",
+    "sha256": "dacb03dbe78fd1e9bc8d72a46bc628afbbb25421041a34e22e6e4150880b7fe2"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/mingw-toolchain-i686.cmake",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/mingw-toolchain-i686.cmake",
+    "git_blob_sha1": "4f3cefe6d7170066e9f4d837083fd5eee83bb7ec",
+    "sha256": "f4e407e61fe818a12f88e74eac5b91a901361abc1cbfc1d20578aeef841c88f3"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/mingw-toolchain-x86_64.cmake",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/mingw-toolchain-x86_64.cmake",
+    "git_blob_sha1": "2577a34c2fcc3010aed9acfe997dac66e9b3797b",
+    "sha256": "687a0f7d6919a76305dbeb70c5216835ff562c2f8ddc8ff93bb5b93e661e8597"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/opencv_ffmpeg.rc",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/opencv_ffmpeg.rc",
+    "git_blob_sha1": "f350b8260d354fc22507ad0a672f97bc46bbdf18",
+    "sha256": "413be36aad753fb2bfa67ba33765b38f770aabd6166932151c0f3083608a4d84"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/openh264_wrapper/wels/codec_api.h",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/openh264_wrapper/wels/codec_api.h",
+    "git_blob_sha1": "90a2bf4cefd702bd27d162ba58f0a435253504ee",
+    "sha256": "13c668ff6733d6caa65336f6c8f8f1d3eff39501b40ba74fbdda253d0916023b"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "ffmpeg/openh264_wrapper/wels/openh264_wrapper.c",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/ffmpeg/openh264_wrapper/wels/openh264_wrapper.c",
+    "git_blob_sha1": "75d2acefd012615e182edf51c08e62baf01d9906",
+    "sha256": "af0c1b0d4fbec2b2c582eb31f4fcda9339d91d24b09cf4141198833c0ad1330d"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "license.txt",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/license.txt",
+    "git_blob_sha1": "e018837a39f7de3b0f61539ec3decf120052d0f1",
+    "sha256": "1f9d4168b4a9a2bdd1851023735a41d0ab09ffa5fcc1a721a99ebc1d7d35a9c5"
+  },
+  {
+    "component": "OpenCV FFmpeg build inputs",
+    "file": "readme.txt",
+    "source_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/11bef4e1575a7f3c1577e726c1d7845ea02bce45/readme.txt",
+    "git_blob_sha1": "597aa139ca45f641ee9f76ba1b5b6684e4370a28",
+    "sha256": "26e4734e7ac1e72adac7a06a747ac9a997ee3714bc2ed8b745ff27dee35a2ad9"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "component": "Intel IPP ICV/IW",
+  "version": "2026.1.0",
+  "artifact_url": "https://raw.githubusercontent.com/opencv/opencv_3rdparty/4fe81acdb1688d5f2a3fa6f34b1c28793e706f0b/ippicv/ippicv_2026.1.0_win_intel64_20260922_general.zip",
+  "artifact_sha256": "b3821238b07bd25f33cba7c2756557a90bb7f20584c406003881a480b7a31be4",
+  "upstream_recipe_md5": "d24183f73b413c5b4e2d2b371affc82a",
+  "notices": [
+    "ippicv_win/EULA.rtf",
+    "ippicv_win/third-party-programs.txt",
+    "ippicv_win/icv/readme.htm",
+    "ippicv_win/iw/readme.htm"
+  ],
+  "scope": "Version-specific vendor notices from the artifact named by the exact OpenCV 5.1.0.95 source recipe; artifact itself is private audit evidence, not a corresponding-source archive"
+}

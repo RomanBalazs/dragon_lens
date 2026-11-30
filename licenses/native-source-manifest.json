@@ -1,0 +1,493 @@
+[
+  {
+    "component": "msys2-recipes-edae22b756bcae8780bc9bfd38671787bb395c4c",
+    "source_url": "https://codeload.github.com/msys2/MINGW-packages/tar.gz/edae22b756bcae8780bc9bfd38671787bb395c4c",
+    "archive": "msys2-recipes-edae22b756bcae8780bc9bfd38671787bb395c4c.tar.gz",
+    "bytes": 21646607,
+    "sha256": "43ea40380b1e194ac19d95f20dc128a7e6ac33504bf7be32dce657c09157bfce",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 43,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "cpython-3.12.14",
+    "source_url": "https://codeload.github.com/python/cpython/tar.gz/refs/tags/v3.12.14",
+    "archive": "cpython-3.12.14.tar.gz",
+    "bytes": 27777501,
+    "sha256": "5b8f5847fc28eea401f7415dc367b8365485ee97f068cd1a0cee124a096bb171",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 6,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "gcc-14.1.0",
+    "source_url": "https://ftp.gnu.org/gnu/gcc/gcc-14.1.0/gcc-14.1.0.tar.xz",
+    "archive": "gcc-14.1.0.tar.xz",
+    "bytes": 92265736,
+    "sha256": "e283c654987afe3de9d8080bc0bd79534b5ca0d681a73a11ff2b5d3767426840",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 39,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libarchive-3.7.4",
+    "source_url": "https://codeload.github.com/libarchive/libarchive/tar.gz/refs/tags/v3.7.4",
+    "archive": "libarchive-3.7.4.tar.gz",
+    "bytes": 5426322,
+    "sha256": "cf7fc85b9f663c06dc2b7036b7ee54d02712167e04b07bdcc4c27553abf2d6ff",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 1,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "brotli-1.1.0",
+    "source_url": "https://codeload.github.com/google/brotli/tar.gz/refs/tags/v1.1.0",
+    "archive": "brotli-1.1.0.tar.gz",
+    "bytes": 511969,
+    "sha256": "e720a6ca29428b803f4ad165371771f5398faba397edf6778837a18599ea13ff",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 1,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "bzip2-1.0.8",
+    "source_url": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+    "archive": "bzip2-1.0.8.tar.gz",
+    "bytes": 810029,
+    "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 1,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "expat-2.6.2",
+    "source_url": "https://codeload.github.com/libexpat/libexpat/tar.gz/refs/tags/R_2_6_2",
+    "archive": "expat-2.6.2.tar.gz",
+    "bytes": 8416128,
+    "sha256": "fbd032683370d761ba68dba2566d3280a154f5290634172d60a79b24d366d9dc",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 3,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "fontconfig-2.15.0",
+    "source_url": "https://www.freedesktop.org/software/fontconfig/release/fontconfig-2.15.0.tar.xz",
+    "archive": "fontconfig-2.15.0.tar.xz",
+    "bytes": 1447820,
+    "sha256": "63a0658d0e06e0fa886106452b58ef04f21f58202ea02a94c39de0d3335d7c0e",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "freetype-2.13.2",
+    "source_url": "https://download.savannah.gnu.org/releases/freetype/freetype-2.13.2.tar.xz",
+    "archive": "freetype-2.13.2.tar.xz",
+    "bytes": 2501764,
+    "sha256": "12991c4e55c506dd7f9b765933e62fd2be2e06d421505d7950a132e4f1bb484d",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 1,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "harfbuzz-8.5.0",
+    "source_url": "https://codeload.github.com/harfbuzz/harfbuzz/tar.gz/refs/tags/8.5.0",
+    "archive": "harfbuzz-8.5.0.tar.gz",
+    "bytes": 36326383,
+    "sha256": "7ad8e4e23ce776efb6a322f653978b3eb763128fd56a90252775edb9fd327956",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 6,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "icu-75.1",
+    "source_url": "https://github.com/unicode-org/icu/releases/download/release-75-1/icu4c-75_1-src.tgz",
+    "archive": "icu-75.1.tar.gz",
+    "bytes": 26568378,
+    "sha256": "cb968df3e4d2e87e8b11c49a5d01c787bd13b9545280fc6642f826527618caef",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "graphite2-1.3.14",
+    "source_url": "https://codeload.github.com/silnrsi/graphite/tar.gz/refs/tags/1.3.14",
+    "archive": "graphite2-1.3.14.tar.gz",
+    "bytes": 6629829,
+    "sha256": "7a3b342c5681921ce2e0c2496509d30b5b078399d5a7bd2358f95166d57d91df",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 3,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libjpeg-turbo-3.0.3",
+    "source_url": "https://codeload.github.com/libjpeg-turbo/libjpeg-turbo/tar.gz/refs/tags/3.0.3",
+    "archive": "libjpeg-turbo-3.0.3.tar.gz",
+    "bytes": 2832827,
+    "sha256": "a649205a90e39a548863a3614a9576a3fb4465f8e8e66d54999f127957c25b21",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 3,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "lz4-1.9.4",
+    "source_url": "https://codeload.github.com/lz4/lz4/tar.gz/refs/tags/v1.9.4",
+    "archive": "lz4-1.9.4.tar.gz",
+    "bytes": 354063,
+    "sha256": "0b0e3aa07c8c063ddf40b082bdf7e37a1562bda40a0ff5272957f3e987e0e54b",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 7,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "xz-5.6.2",
+    "source_url": "https://github.com/tukaani-project/xz/releases/download/v5.6.2/xz-5.6.2.tar.xz",
+    "archive": "xz-5.6.2.tar.xz",
+    "bytes": 1307448,
+    "sha256": "a9db3bb3d64e248a0fae963f8fb6ba851a26ba1822e504dc0efd18a80c626caf",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 6,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "openjpeg-2.5.2",
+    "source_url": "https://codeload.github.com/uclouvain/openjpeg/tar.gz/refs/tags/v2.5.2",
+    "archive": "openjpeg-2.5.2.tar.gz",
+    "bytes": 1871948,
+    "sha256": "90e3896fed910c376aaf79cdd98bdfdaf98c6472efd8e1debf0a854938cbda6a",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 6,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "pcre2-10.43",
+    "source_url": "https://codeload.github.com/PCRE2Project/pcre2/tar.gz/refs/tags/pcre2-10.43",
+    "archive": "pcre2-10.43.tar.gz",
+    "bytes": 2899411,
+    "sha256": "f0048e26b02bdfaf43b8cec75030a9c2fe28552bf5caa693d3ccbf4d886fa930",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 3,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "pixman-0.43.4",
+    "source_url": "https://cairographics.org/releases/pixman-0.43.4.tar.gz",
+    "archive": "pixman-0.43.4.tar.gz",
+    "bytes": 794035,
+    "sha256": "a0624db90180c7ddb79fc7a9151093dc37c646d8c38d3f232f767cf64b85a226",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libtiff-4.6.0",
+    "source_url": "https://download.osgeo.org/libtiff/tiff-4.6.0.tar.gz",
+    "archive": "libtiff-4.6.0.tar.gz",
+    "bytes": 3584534,
+    "sha256": "88b3979e6d5c7e32b50d7ec72fb15af724f6ab2cbf7e10880c360a77e4b5d99a",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 4,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libwebp-1.4.0",
+    "source_url": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.4.0.tar.gz",
+    "archive": "libwebp-1.4.0.tar.gz",
+    "bytes": 4281370,
+    "sha256": "61f873ec69e3be1b99535634340d5bde750b2e4447caa1db9f61be3fd49ab1e5",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "zstd-1.5.6",
+    "source_url": "https://codeload.github.com/facebook/zstd/tar.gz/refs/tags/v1.5.6",
+    "archive": "zstd-1.5.6.tar.gz",
+    "bytes": 2425452,
+    "sha256": "30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 3,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "zlib-1.3.1",
+    "source_url": "https://zlib.net/fossils/zlib-1.3.1.tar.gz",
+    "archive": "zlib-1.3.1.tar.gz",
+    "bytes": 1512791,
+    "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libdatrie-0.2.13-candidate",
+    "source_url": "https://linux.thai.net/pub/thailinux/software/libthai/libdatrie-0.2.13.tar.xz",
+    "archive": "libdatrie-0.2.13-candidate.tar.xz",
+    "bytes": 314072,
+    "sha256": "12231bb2be2581a7f0fb9904092d24b0ed2a271a16835071ed97bed65267f4be",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libthai-0.1.29-candidate",
+    "source_url": "https://linux.thai.net/pub/thailinux/software/libthai/libthai-0.1.29.tar.xz",
+    "archive": "libthai-0.1.29-candidate.tar.xz",
+    "bytes": 417728,
+    "sha256": "fc80cc7dcb50e11302b417cebd24f2d30a8b987292e77e003267b9100d0f4bcd",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libb2-0.98.1-candidate",
+    "source_url": "https://github.com/BLAKE2/libb2/releases/download/v0.98.1/libb2-0.98.1.tar.gz",
+    "archive": "libb2-0.98.1-candidate.tar.gz",
+    "bytes": 534928,
+    "sha256": "53626fddce753c454a3fea581cbbc7fe9bbcf0bc70416d48fdbbf5d87ef6c72e",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 1,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libdeflate-1.20-candidate",
+    "source_url": "https://codeload.github.com/ebiggers/libdeflate/tar.gz/refs/tags/v1.20",
+    "archive": "libdeflate-1.20-candidate.tar.gz",
+    "bytes": 194212,
+    "sha256": "ed1454166ced78913ff3809870a4005b7170a6fd30767dc478a09b96847b9c2a",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 1,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libffi-3.4.6-candidate",
+    "source_url": "https://github.com/libffi/libffi/releases/download/v3.4.6/libffi-3.4.6.tar.gz",
+    "archive": "libffi-3.4.6-candidate.tar.gz",
+    "bytes": 1391684,
+    "sha256": "b0dea9df23c863a7a50e825440f3ebffabd65df1497108e5d437747843895a4e",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "lerc-4.0.0-candidate",
+    "source_url": "https://codeload.github.com/Esri/lerc/tar.gz/refs/tags/v4.0.0",
+    "archive": "lerc-4.0.0-candidate.tar.gz",
+    "bytes": 4710408,
+    "sha256": "91431c2b16d0e3de6cbaea188603359f87caed08259a645fd5a3805784ee30a0",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "tesseract-ub-5.4.0.20240606",
+    "source_url": "https://codeload.github.com/UB-Mannheim/tesseract/tar.gz/refs/tags/v5.4.0.20240606",
+    "archive": "tesseract-ub-5.4.0.20240606.tar.gz",
+    "bytes": 8248938,
+    "sha256": "d2710c75903ae24ef5325069f4f2ada7c0760326b39bca2b9864124ae0992e7b",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "jbigkit-2.1",
+    "source_url": "https://www.cl.cam.ac.uk/~mgk25/jbigkit/download/jbigkit-2.1.tar.gz",
+    "archive": "jbigkit-2.1.tar.gz",
+    "bytes": 438710,
+    "sha256": "de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 10,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "glib-2.80.2",
+    "source_url": "https://download.gnome.org/sources/glib/2.80/glib-2.80.2.tar.xz",
+    "archive": "glib-2.80.2.tar.xz",
+    "bytes": 5529096,
+    "sha256": "b9cfb6f7a5bd5b31238fd5d56df226b2dda5ea37611475bf89f6a0f9400fe8bd",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 5,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "pango-1.52.2",
+    "source_url": "https://download.gnome.org/sources/pango/1.52/pango-1.52.2.tar.xz",
+    "archive": "pango-1.52.2.tar.xz",
+    "bytes": 1963588,
+    "sha256": "d0076afe01082814b853deec99f9349ece5f2ce83908b8e58ff736b41f78a96b",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 1,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "cairo-1.18.0",
+    "source_url": "https://cairographics.org/releases/cairo-1.18.0.tar.xz",
+    "archive": "cairo-1.18.0.tar.xz",
+    "bytes": 33761148,
+    "sha256": "243a0736b978a33dee29f9cca7521733b78a65b5418206fef7bd1c3d4cf10b64",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 10,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "fribidi-1.0.14",
+    "source_url": "https://codeload.github.com/fribidi/fribidi/tar.gz/refs/tags/v1.0.14",
+    "archive": "fribidi-1.0.14.tar.gz",
+    "bytes": 2113247,
+    "sha256": "7b1b3837f6583432068c71ca333a8988c803e9b94259edbd37c85367bbc51446",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 2,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libiconv-1.17",
+    "source_url": "https://ftp.gnu.org/gnu/libiconv/libiconv-1.17.tar.gz",
+    "archive": "libiconv-1.17.tar.gz",
+    "bytes": 5413283,
+    "sha256": "8f74213b56238c85a50a5329f77e06198771e70dd9a739779f4c02f65d971313",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 5,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "gettext-0.22.5",
+    "source_url": "https://ftp.gnu.org/gnu/gettext/gettext-0.22.5.tar.xz",
+    "archive": "gettext-0.22.5.tar.xz",
+    "bytes": 10270724,
+    "sha256": "fe10c37353213d78a5b83d48af231e005c4da84db5ce88037d88355938259640",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 16,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "openssl-3.5.8",
+    "source_url": "https://codeload.github.com/openssl/openssl/tar.gz/refs/tags/openssl-3.5.8",
+    "archive": "openssl-3.5.8.tar.gz",
+    "bytes": 53396153,
+    "sha256": "59f86483992995df5a213df38d93f31eeafe3b34599309b3e088ba67ca0aad9c",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 4,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "openssl-3.3.1",
+    "source_url": "https://codeload.github.com/openssl/openssl/tar.gz/refs/tags/openssl-3.3.1",
+    "archive": "openssl-3.3.1.tar.gz",
+    "bytes": 18236011,
+    "sha256": "133bf39b8d1635ac94a8483042cc448251b770a0d12c7af0c05ea895ddd98f1d",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 4,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "sqlite-3.53.1",
+    "source_url": "https://codeload.github.com/sqlite/sqlite/tar.gz/refs/tags/version-3.53.1",
+    "archive": "sqlite-3.53.1.tar.gz",
+    "bytes": 13125948,
+    "sha256": "71e13e0fa5b925b28a7c5b5515079e8ec21c739b1ddc9cbb87e6524626317c15",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 4,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "leptonica-1.84.1",
+    "source_url": "https://codeload.github.com/DanBloomberg/leptonica/tar.gz/refs/tags/1.84.1",
+    "archive": "leptonica-1.84.1.tar.gz",
+    "bytes": 13160084,
+    "sha256": "ecd7a868403b3963c4e33623595d77f2c87667e2cfdd9b370f87729192061bef",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 3,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "mesa-11.2.2",
+    "source_url": "https://archive.mesa3d.org/older-versions/11.x/11.2.2/mesa-11.2.2.tar.xz",
+    "archive": "mesa-11.2.2.tar.xz",
+    "bytes": 7860932,
+    "sha256": "40e148812388ec7c6d7b6657d5a16e2e8dabba8b97ddfceea5197947647bdfb4",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 3,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "ffmpeg-9.0.2",
+    "source_url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/refs/tags/n9.0.2",
+    "archive": "ffmpeg-9.0.2.tar.gz",
+    "bytes": 17319950,
+    "sha256": "6e374ed621e48faa40639307dff48ba6fe574a509977956d2cce9669b7cc27e9",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 9,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "libvpx-1.17.0",
+    "source_url": "https://codeload.github.com/webmproject/libvpx/tar.gz/refs/tags/v1.17.0",
+    "archive": "libvpx-1.17.0.tar.gz",
+    "bytes": 5670546,
+    "sha256": "1020f184046187baa2985dbde38e0691f49c44088bca7a1842b0236c6081dc0a",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 8,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "aom-3.15.0",
+    "source_url": "https://aomedia.googlesource.com/aom/+archive/refs/tags/v3.15.0.tar.gz",
+    "archive": "aom-3.15.0.tar.gz",
+    "bytes": 6692694,
+    "sha256": "e7b75f2a9db6c3c1eca487c287e05ce153bcf4a22600c81e4abdfaae9af83689",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 10,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "openh264-2.7.0",
+    "source_url": "https://codeload.github.com/cisco/openh264/tar.gz/refs/tags/v2.7.0",
+    "archive": "openh264-2.7.0.tar.gz",
+    "bytes": 60330936,
+    "sha256": "5178775c8b440073e70920e97d195efff721c0e56d0a78cc82c919e95d54924d",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 1,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "llvm-3.6.2",
+    "source_url": "https://releases.llvm.org/3.6.2/llvm-3.6.2.src.tar.xz",
+    "archive": "llvm-3.6.2.tar.xz",
+    "bytes": 12802380,
+    "sha256": "f60dc158bfda6822de167e87275848969f0558b3134892ff54fced87e4667b94",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 8,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "rust-31fca3adb283cc9dfd56b49cdee9a96eb9c96ffd",
+    "source_url": "https://codeload.github.com/rust-lang/rust/tar.gz/31fca3adb283cc9dfd56b49cdee9a96eb9c96ffd",
+    "archive": "rust-31fca3adb283cc9dfd56b49cdee9a96eb9c96ffd.tar.gz",
+    "bytes": 37606016,
+    "sha256": "d02387a69875027fdb6227546afeea5b2ae45eeb288e6c6b20db058bc365c3f3",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 63,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "gcc-10.3.0",
+    "source_url": "https://ftp.gnu.org/gnu/gcc/gcc-10.3.0/gcc-10.3.0.tar.xz",
+    "archive": "gcc-10.3.0.tar.xz",
+    "bytes": 76692288,
+    "sha256": "64f404c1a650f27fc33da242e1f2df54952e3963a49e06e73f6940f3223ac344",
+    "checksum_basis": "Locally computed from upstream HTTPS; not an independently signed release checksum",
+    "notices": 32,
+    "vendor_correspondence": "Requires exact vendor patch/configuration comparison"
+  },
+  {
+    "component": "openblas-libs-publisher-596ed7c42625e6a85b03cd1112b019d2e4c4b350",
+    "version": "596ed7c42625e6a85b03cd1112b019d2e4c4b350",
+    "source_url": "https://codeload.github.com/MacPython/openblas-libs/tar.gz/596ed7c42625e6a85b03cd1112b019d2e4c4b350",
+    "archive": "openblas-libs-596ed7c42625e6a85b03cd1112b019d2e4c4b350.tar.gz",
+    "bytes": 406948,
+    "sha256": "2b5c5ce203fa20a6f70931a87c112e721b8563f960847362cbe066cb4dcee94f",
+    "checksum_basis": "Received under bounded approval LC03_02; exact Git tree and all49 archive blob identities verified against commit metadata; no independent signature verification claimed",
+    "vendor_correspondence": "Exact publisher recipe/workflows/patches for matched PyPI wheel. OpenBLAS input gitlink1ad90fb122f1e5d06646c40d807c7d48f38f7d9b is identified, not included as submodule source in this archive; BSD/RLE duties assessed separately.",
+    "status": "STATIC_BUILD_EVIDENCE_NO_PAYLOAD_CHANGE"
+  }
+]

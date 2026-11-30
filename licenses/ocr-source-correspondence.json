@@ -1,0 +1,231 @@
+{
+  "passed": true,
+  "components": [
+    {
+      "component": "tesseract",
+      "archive": "tesseract-ub-5.4.0.20240606.tar.gz",
+      "sha256": "d2710c75903ae24ef5325069f4f2ada7c0760326b39bca2b9864124ae0992e7b",
+      "regular_files": 739,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "leptonica",
+      "archive": "leptonica-1.84.1.tar.gz",
+      "sha256": "ecd7a868403b3963c4e33623595d77f2c87667e2cfdd9b370f87729192061bef",
+      "regular_files": 974,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "zlib",
+      "archive": "zlib-1.3.1.tar.gz",
+      "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+      "regular_files": 253,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "jpeg",
+      "archive": "libjpeg-turbo-3.0.3.tar.gz",
+      "sha256": "a649205a90e39a548863a3614a9576a3fb4465f8e8e66d54999f127957c25b21",
+      "regular_files": 537,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "openjpeg",
+      "archive": "openjpeg-2.5.2.tar.gz",
+      "sha256": "90e3896fed910c376aaf79cdd98bdfdaf98c6472efd8e1debf0a854938cbda6a",
+      "regular_files": 470,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "tiff",
+      "archive": "libtiff-4.6.0.tar.gz",
+      "sha256": "88b3979e6d5c7e32b50d7ec72fb15af724f6ab2cbf7e10880c360a77e4b5d99a",
+      "regular_files": 872,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "webp",
+      "archive": "libwebp-1.4.0.tar.gz",
+      "sha256": "61f873ec69e3be1b99535634340d5bde750b2e4447caa1db9f61be3fd49ab1e5",
+      "regular_files": 358,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "jbig",
+      "archive": "jbigkit-2.1.tar.gz",
+      "sha256": "de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932",
+      "regular_files": 50,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "lerc",
+      "archive": "lerc-4.0.0-candidate.tar.gz",
+      "sha256": "91431c2b16d0e3de6cbaea188603359f87caed08259a645fd5a3805784ee30a0",
+      "regular_files": 93,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "deflate",
+      "archive": "libdeflate-1.20-candidate.tar.gz",
+      "sha256": "ed1454166ced78913ff3809870a4005b7170a6fd30767dc478a09b96847b9c2a",
+      "regular_files": 95,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "xz",
+      "archive": "xz-5.6.2.tar.xz",
+      "sha256": "a9db3bb3d64e248a0fae963f8fb6ba851a26ba1822e504dc0efd18a80c626caf",
+      "regular_files": 602,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "zstd",
+      "archive": "zstd-1.5.6.tar.gz",
+      "sha256": "30f35f71c1203369dc979ecde0400ffea93c27391bfd2ac5a9715d2173d92ff7",
+      "regular_files": 634,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "bz2",
+      "archive": "bzip2-1.0.8.tar.gz",
+      "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+      "regular_files": 56,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "archive",
+      "archive": "libarchive-3.7.4.tar.gz",
+      "sha256": "cf7fc85b9f663c06dc2b7036b7ee54d02712167e04b07bdcc4c27553abf2d6ff",
+      "regular_files": 1207,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "lz4",
+      "archive": "lz4-1.9.4.tar.gz",
+      "sha256": "0b0e3aa07c8c063ddf40b082bdf7e37a1562bda40a0ff5272957f3e987e0e54b",
+      "regular_files": 187,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "b2",
+      "archive": "libb2-0.98.1-candidate.tar.gz",
+      "sha256": "53626fddce753c454a3fea581cbbc7fe9bbcf0bc70416d48fdbbf5d87ef6c72e",
+      "regular_files": 48,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "gif",
+      "archive": "mingw-w64-giflib-5.2.2-1.src.tar.zst",
+      "sha256": "6d616349b0e707253f29e68298b4ed489783ebb8ce4b964e1ce1c1cfcc93425c",
+      "regular_files": 5,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "png",
+      "archive": "libpng-1.6.43.tar.xz",
+      "sha256": "6a5ca0652392a2d7c9db2ae5b40210843c0bbc081cbd410825ab00cc59f14a6c",
+      "regular_files": 538,
+      "recorded_modified_files": [
+        "png.h",
+        "pngget.c",
+        "pnginfo.h",
+        "pngpread.c",
+        "pngpriv.h",
+        "pngread.c",
+        "pngrutil.c",
+        "pngset.c",
+        "pngstruct.h",
+        "pngwrite.c",
+        "pngwutil.c"
+      ]
+    },
+    {
+      "component": "gif-upstream",
+      "archive": "giflib-5.2.2.tar.gz",
+      "sha256": "be7ffbd057cadebe2aa144542fd90c6838c6a083b5e8a9048b8ee3b66b29d5fb",
+      "regular_files": 169,
+      "recorded_modified_files": []
+    },
+    {
+      "component": "expat",
+      "archive": "expat-2.6.2.tar.gz",
+      "sha256": "fbd032683370d761ba68dba2566d3280a154f5290634172d60a79b24d366d9dc",
+      "regular_files": 198,
+      "recorded_modified_files": []
+    }
+  ],
+  "problems": [],
+  "scope": "All regular files from pinned archives; build extraction skips symlinks/devices but unchanged full archives remain in source delivery",
+  "apng_patch": {
+    "original_patch_sha256": "2a65fa19b126e85ad14ef1d1d9fc5079193e92af6b8db4454e3a875da5fdb79d",
+    "adapted_patch_sha256": "5f45cf238160794fbcd0a94f97fd8e9721ba3e9278aea434ef5fc70ab129baba",
+    "adaptation": "Version context 1.6.37 -> 1.6.43; twenty APNG export ordinals 248..267 -> 250..269, preserving existing 248/249 eXIf_1 APIs",
+    "files": [
+      {
+        "file": "png.h",
+        "before_sha256": "4be1482ccb03edbb14998345fa47cfe7ceca0463767032ab728c12f941ae0558",
+        "after_sha256": "6a58e84564754998296771e75294039768ba4f406f02b1dfe2be830caebf2cd8"
+      },
+      {
+        "file": "pngget.c",
+        "before_sha256": "63df6a755c70262f4e5d8054aae49ad0f1cddc6d7dcf36087ebefd76172fb611",
+        "after_sha256": "e0e2f120bf70aaca854702140a2a6d7f1c242fe22815e21a1f2a5ac8ed4bbdfb"
+      },
+      {
+        "file": "pnginfo.h",
+        "before_sha256": "87cb3efc4dcf22b46f2a01225d5c6eea7722753d85cb4e6f69cc48bb61b7687c",
+        "after_sha256": "1e68d389dec60092e5834ded3ed097972c90f922d37a0cbe19cf72465741a593"
+      },
+      {
+        "file": "pngpread.c",
+        "before_sha256": "90636e07a0d811a803dbfbc75d81da37a7dc44099b819cfe760816e278344e5e",
+        "after_sha256": "2b3d6aba0e825d7dfa425c318884768c5c74e0c9254c69fbaa24e2bbed5652bb"
+      },
+      {
+        "file": "pngpriv.h",
+        "before_sha256": "0ae1a77455f947a54be7f2a560415d4a0960e64c599b6d769f4f27dbd6542e2f",
+        "after_sha256": "b04dd65d0f66624e72c935d448134515ae571d0b01cc5248ccd6f1eff12112e9"
+      },
+      {
+        "file": "pngread.c",
+        "before_sha256": "2b80c8e3477eec6c778039d011e5cacc81653a2e243571184df147309fec2c52",
+        "after_sha256": "5a474ae805d14002179128e4020f71be58cd4756853fd7f6537185f3a55e3c7e"
+      },
+      {
+        "file": "pngrutil.c",
+        "before_sha256": "a606ae5b03b2c58a48096f6baba0816d54ac293fe65fdb146a43cb856a17ba3f",
+        "after_sha256": "6d9ba5c3e42731ae0f402ba0c6614f93f6bf3f9db4abe58a90e5ae63dbd97451"
+      },
+      {
+        "file": "pngset.c",
+        "before_sha256": "dcb7ec5bd64d03472a0c44ef546c719c8d52425f078a061d29b4c1c2e76c4069",
+        "after_sha256": "11d9d787d26be924f210490bcc9c12fbe7b1b37440a3bee7a2bd7ec08cd3ee47"
+      },
+      {
+        "file": "pngstruct.h",
+        "before_sha256": "4f41e1c6920c6532d069a0af58618906f53681b2cddd7dfb51d81c6382ac3950",
+        "after_sha256": "890e9ecbab87afb57d8562ce5a2f6cdfbe3356fabbf7e8d060c07c69b362fe25"
+      },
+      {
+        "file": "pngwrite.c",
+        "before_sha256": "0e49ca2ad9a92f82323c5c3fb191f50e29cbc5ad27a58c1cc69bce3f23e99602",
+        "after_sha256": "b94fa9d6b13b99d63007d146abe757ac7cccd7cee539aa042428ca13b878a780"
+      },
+      {
+        "file": "pngwutil.c",
+        "before_sha256": "341ab864d6f5f402ac012c91226562952831754189177b08c7c81853c4421b5f",
+        "after_sha256": "d5bf43b5531485924235e59147a3cd17dc7abaee6ba52c67be3b5c16a0f440ee"
+      }
+    ]
+  },
+  "upstream_build_renames": [
+    {
+      "component": "zlib",
+      "archive_path": "zlib-1.3.1/zconf.h",
+      "build_tree_path": "zlib-1.3.1/zconf.h.included",
+      "sha256": "f5134250a67d57459234b63858f0d9d3ef8dcc48e9e1028d3f4fdcf6eae677ae",
+      "evidence": "Unmodified upstream CMakeLists.txt lines71-76 explicitly rename this bundled file to avoid collision with generated config. Original bytes match."
+    }
+  ],
+  "extended_after_batch05": true
+}

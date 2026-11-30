@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "wheel": "scipy_openblas64-0.3.34.237.2-py3-none-win_amd64.whl",
+  "wheel_sha256": "a9115196d496c31db5065144b214d2906835843bd150b25ea175051993f0c44d",
+  "binary_sha256": "4e39871015dc1470c682dc512497ee22cc0dd189fc35aac1d6767605843f2a7a",
+  "publisher_repository": "https://github.com/MacPython/openblas-libs",
+  "publishing_commit": "596ed7c42625e6a85b03cd1112b019d2e4c4b350",
+  "publishing_run": "https://github.com/MacPython/openblas-libs/actions/runs/39048610721",
+  "publishing_predicate": "https://docs.pypi.org/attestations/publish/v1 (null build predicate)",
+  "independent_sigstore_verification": false,
+  "git_root_tree": "c2ef989a093a65b0d1907486348299487cbf139f",
+  "git_blob_files_verified": 49,
+  "openblas_input_commit": "1ad90fb122f1e5d06646c40d807c7d48f38f7d9b",
+  "openblas_input_label": "v0.3.34-237-g1ad90fb1",
+  "lapack_input": "lapack-netlib subtree of the pinned OpenBLAS input; no separate LAPACK semver inferred",
+  "toolchain_declaration": {
+    "distribution": "Chocolatey Rtools",
+    "package_version": "4.0.0.20220206",
+    "shell": "Rtools40 Bash",
+    "msystem": "UCRT64",
+    "cc": "gcc",
+    "runtime_source_indicator": "gcc-10.3.0/libgfortran; not proof of every compiler executable version",
+    "link_flags": "-lucrt -static -static-libgcc -Wl,--defsym,quadmath_snprintf=snprintf"
+  },
+  "flags": {
+    "c": "-O2 -march=x86-64 -mtune=generic -fno-asynchronous-unwind-tables",
+    "fortran": "C flags plus -frecursive -ffpe-summary=invalid,zero -fdefault-integer-8",
+    "openblas": "BINARY=64 DYNAMIC_ARCH=1 USE_THREAD=1 USE_OPENMP=0 NUM_THREADS=24 NO_WARMUP=1 NO_AFFINITY=1 CONSISTENT_FPCSR=1 BUILD_LAPACK_DEPRECATED=1 TARGET=PRESCOTT BUFFERSIZE=20 MAX_STACK_ALLOC=2048 INTERFACE64=1 SYMBOLPREFIX=scipy_ SYMBOLSUFFIX=64_ LIBNAMESUFFIX=64_",
+    "dynamic_list": "PRESCOTT NEHALEM SANDYBRIDGE HASWELL SKYLAKEX"
+  },
+  "windows_patches": [
+    {
+      "file": "openblas-make-libs.patch",
+      "sha256": "97e310ef10f2d489eb21498141e666dc6fe9549db368171be21c350d766b88ba"
+    },
+    {
+      "file": "openblas-win32-pool-queue-link.patch",
+      "sha256": "d7c4d672cb3947719f49fe2a5acba9cbbd5020d78799e229dcd6d677f647a57a"
+    }
+  ],
+  "vendor_recipe_blob_hashes": {
+    ".github/workflows/publish.yml": "835e3b2ea3c33f910f2c92475bdd81889ec85d18",
+    ".github/workflows/windows.yml": "303c422f76bda95de1c203267d7013ac36975dd7",
+    "tools/build_steps_windows.sh": "7fbb9ae83a62a6a83f7bb1950fab762b1cb316c1",
+    "tools/LICENSE_win32.txt": "686114181ae99af3e14673455bf4c7b9f1c96008",
+    "openblas_commit.txt": "4123da13a53aa662826830a7497582c59176aacb"
+  },
+  "quadmath_assessment": "Successful vendor Windows job plus recipe rejects any libquadmath.a(member) in the linker map; supported vendor exclusion, not an independently obtained link map",
+  "remaining_notice_gap": "OB10 RESOLVED by original notice inclusion; exact MinGW/Winpthreads binary versions remain unidentified and are not a requirement of the assessed notice terms",
+  "no_independent_rebuild_required_as_automatic_license_condition": true,
+  "ob10_status": "OB10/OB10_STATUS.json"
+}

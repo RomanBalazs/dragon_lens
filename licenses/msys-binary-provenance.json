@@ -1,0 +1,259 @@
+[
+  {
+    "package": "jbigkit-2.1-5",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-jbigkit-2.1-5-any.pkg.tar.zst",
+    "status": 200,
+    "sha256": "3343b02d3b5e5e44304d68f0122f2de1faba2df6c180b8ddc8ef01f9ad5fe75a",
+    "binary_matches": [
+      {
+        "file": "mingw64/bin/libjbig-0.dll",
+        "sha256": "275a827ba6839d47cfdbe059db1b1b403a92ff26e2b76a29362915487868bef2",
+        "matching_payload": "_internal/ocr-runtime.zip!/libjbig-0.dll"
+      }
+    ]
+  },
+  {
+    "package": "libdatrie-0.2.13-3",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libdatrie-0.2.13-3-any.pkg.tar.zst",
+    "status": 200,
+    "sha256": "4e242a868f32a04869a67cf5bbf83325af060b77d76f23fbd85dffa2c8951fa3",
+    "binary_matches": [
+      {
+        "file": "mingw64/bin/libdatrie-1.dll",
+        "sha256": "f760aef8a31b7c3670484ca4eabab1ab8e95c14052167e191463f6371c3f0850",
+        "matching_payload": "_internal/ocr-runtime.zip!/libdatrie-1.dll"
+      }
+    ]
+  },
+  {
+    "package": "libthai-0.1.29-3",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libthai-0.1.29-3-any.pkg.tar.zst",
+    "status": 200,
+    "sha256": "17d40b586a2dc8358e85548f261945245ad353e257a076ef0fb14722a947db03",
+    "binary_matches": [
+      {
+        "file": "mingw64/bin/libthai-0.dll",
+        "sha256": "420e08cedaf9daaabcf8f6c92349d9dadb7b5ad9e4e79d1126bb2a55a7cdbe09",
+        "matching_payload": "_internal/ocr-runtime.zip!/libthai-0.dll"
+      }
+    ]
+  },
+  {
+    "package": "libb2-0.98.1-2",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libb2-0.98.1-2-any.pkg.tar.zst",
+    "status": 200,
+    "sha256": "81ac713e0c58997c75b29a7660e1ee9c8c9b884db9625d79eecec460733246da",
+    "binary_matches": [
+      {
+        "file": "mingw64/bin/libb2-1.dll",
+        "sha256": "7fb8418a1172042dab5227fcd466b1bf293737f5b5cf35359e851516227f109c",
+        "matching_payload": "_internal/ocr-runtime.zip!/libb2-1.dll"
+      }
+    ]
+  },
+  {
+    "package": "libdeflate-1.20-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libdeflate-1.20-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "libffi-3.4.6-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libffi-3.4.6-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "lerc-4.0.0-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-lerc-4.0.0-1-any.pkg.tar.zst",
+    "status": 200,
+    "sha256": "e73d57113679fac87194a2c2b7a5762697256990babc850551e3b1cef93fc9d4",
+    "binary_matches": [
+      {
+        "file": "mingw64/bin/libLerc.dll",
+        "sha256": "4ab688c7c5c4afdfee0f519f942759137067a7876a1c1bb825ee575b0a5760b1",
+        "matching_payload": "_internal/ocr-runtime.zip!/libLerc.dll"
+      }
+    ]
+  },
+  {
+    "package": "brotli-1.1.0-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-brotli-1.1.0-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "bzip2-1.0.8-3",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-bzip2-1.0.8-3-any.pkg.tar.zst",
+    "status": 200,
+    "sha256": "653ec97c18dc139ca94e2b4b9d161a9b4d9e77ceb18dfb064eb95ef2a71171b6",
+    "binary_matches": [
+      {
+        "file": "mingw64/bin/libbz2-1.dll",
+        "sha256": "b79cd3a7102e359ef6324e98966a67939e58ec2b651ae2847cae84a4dfa453f7",
+        "matching_payload": "_internal/ocr-runtime.zip!/libbz2-1.dll"
+      }
+    ]
+  },
+  {
+    "package": "cairo-1.18.0-3",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-cairo-1.18.0-3-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "expat-2.6.2-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-expat-2.6.2-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "fontconfig-2.15.0-2",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-fontconfig-2.15.0-2-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "freetype-2.13.2-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-freetype-2.13.2-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "gcc-libs-14.1.0-3",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-gcc-libs-14.1.0-3-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "gettext-runtime-0.22.5-2",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-gettext-runtime-0.22.5-2-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "giflib-5.2.2-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-giflib-5.2.2-1-any.pkg.tar.zst",
+    "status": 200,
+    "sha256": "41364563c9220aa04fb8433256d20a11b579d2385909dc4673b919667e8696f7",
+    "binary_matches": [
+      {
+        "file": "mingw64/bin/libgif-7.dll",
+        "sha256": "a1a179853ae6fad8eb045b8e9f12c55e6fc99929446b02fa345512354cf5e582",
+        "matching_payload": "_internal/ocr-runtime.zip!/libgif-7.dll"
+      }
+    ]
+  },
+  {
+    "package": "glib2-2.80.2-2",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-glib2-2.80.2-2-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "graphite2-1.3.14-3",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-graphite2-1.3.14-3-any.pkg.tar.zst",
+    "status": 200,
+    "sha256": "7a34b730ebdb7b4be8df91c2ddc9ff4965bd3f8359bb248cb774b5d099fdf5b1",
+    "binary_matches": [
+      {
+        "file": "mingw64/bin/libgraphite2.dll",
+        "sha256": "f927efecd958f0e54a24ae297f86cd6aed05e7fc20e5da0882050ab9ec464395",
+        "matching_payload": "_internal/ocr-runtime.zip!/libgraphite2.dll"
+      }
+    ]
+  },
+  {
+    "package": "harfbuzz-8.5.0-2",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-harfbuzz-8.5.0-2-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "icu-75.1-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-icu-75.1-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "libarchive-3.7.4-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libarchive-3.7.4-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "libiconv-1.17-4",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libiconv-1.17-4-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "libjpeg-turbo-3.0.3-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libjpeg-turbo-3.0.3-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "libpng-1.6.43-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libpng-1.6.43-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "libtiff-4.6.0-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libtiff-4.6.0-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "libwebp-1.4.0-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libwebp-1.4.0-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "lz4-1.9.4-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-lz4-1.9.4-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "openjpeg2-2.5.2-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-openjpeg2-2.5.2-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "openssl-3.3.1-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-openssl-3.3.1-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "pango-1.52.2-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-pango-1.52.2-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "pcre2-10.43-2",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-pcre2-10.43-2-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "pixman-0.43.4-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-pixman-0.43.4-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "libwinpthread-git-12.0.0.r32.gf977e1c38-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-libwinpthread-git-12.0.0.r32.gf977e1c38-1-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "xz-5.6.2-2",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-xz-5.6.2-2-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "zlib-1.3.1-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-zlib-1.3.1-1-any.pkg.tar.zst",
+    "status": 200,
+    "sha256": "ca04caafd73e15de216502d53038406e79d29b20c47d9a409e9b2d12858105f0",
+    "binary_matches": [
+      {
+        "file": "mingw64/bin/zlib1.dll",
+        "sha256": "cb7ab3788d10940df874acd97b1821bbb5ee4a91f3eec11982bb5bf7a3c96443",
+        "matching_payload": "_internal/ocr-runtime.zip!/zlib1.dll"
+      }
+    ]
+  },
+  {
+    "package": "zstd-1.5.6-2",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-zstd-1.5.6-2-any.pkg.tar.zst",
+    "status": 404
+  },
+  {
+    "package": "fribidi-1.0.14-1",
+    "url": "https://repo.msys2.org/mingw/mingw64/mingw-w64-x86_64-fribidi-1.0.14-1-any.pkg.tar.zst",
+    "status": 404
+  }
+]

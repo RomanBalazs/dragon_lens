@@ -1,0 +1,1593 @@
+{
+  "schema": 2,
+  "scope": "Actual module/capability evidence separated from original source attribution supersets and unresolved obligations",
+  "components": [
+    {
+      "component": "Font Inter.ttf",
+      "version": [
+        "Version 4.001;git-66647c0bb"
+      ],
+      "sha256": "d68177ab57f37056355dfa2fe13fd6936416c01e6d86c95eb6616d68a7962077",
+      "license": "OFL-1.1; original notices in licenses/fonts",
+      "name_table": {
+        "0": [
+          "Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)"
+        ],
+        "1": [
+          "Inter"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 4.001;git-66647c0bb"
+        ],
+        "13": [
+          "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      },
+      "scope": "Bundled font asset"
+    },
+    {
+      "component": "Font JetBrainsMono.ttf",
+      "version": [
+        "Version 2.211"
+      ],
+      "sha256": "19b03ea574ed57b1248fb35f041be5f4eb999eaccce0a768b43fc581c3f1521a",
+      "license": "OFL-1.1; original notices in licenses/fonts",
+      "name_table": {
+        "0": [
+          "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)"
+        ],
+        "1": [
+          "JetBrains Mono"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 2.211"
+        ],
+        "13": [
+          "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+        ],
+        "14": [
+          "https://scripts.sil.org/OFL"
+        ]
+      },
+      "scope": "Bundled font asset"
+    },
+    {
+      "component": "Font NotoSansArabic.ttf",
+      "version": [
+        "Version 2.012"
+      ],
+      "sha256": "63111b5b2e074dd48cc67692e0a2726d86ee94c1c37fe8598257b7b4e87e869e",
+      "license": "OFL-1.1; original notices in licenses/fonts",
+      "name_table": {
+        "0": [
+          "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)"
+        ],
+        "1": [
+          "Noto Sans Arabic"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 2.012"
+        ],
+        "13": [
+          "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL"
+        ],
+        "14": [
+          "https://scripts.sil.org/OFL"
+        ]
+      },
+      "scope": "Bundled font asset"
+    },
+    {
+      "component": "Font NotoSansDevanagari.ttf",
+      "version": [
+        "Version 2.007"
+      ],
+      "sha256": "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e",
+      "license": "OFL-1.1; original notices in licenses/fonts",
+      "name_table": {
+        "0": [
+          "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)"
+        ],
+        "1": [
+          "Noto Sans Devanagari"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 2.007"
+        ],
+        "13": [
+          "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org"
+        ],
+        "14": [
+          "https://openfontlicense.org"
+        ]
+      },
+      "scope": "Bundled font asset"
+    },
+    {
+      "component": "Font Orbitron.ttf",
+      "version": [
+        "Version 2.001"
+      ],
+      "sha256": "4eef2df8d4cb1095723c780cd2cd939ef820789ef6a92bb95e98fe1163fb277c",
+      "license": "OFL-1.1; original notices in licenses/fonts",
+      "name_table": {
+        "0": [
+          "Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron), with Reserved Font Name: \"Orbitron\"."
+        ],
+        "1": [
+          "Orbitron"
+        ],
+        "2": [
+          "Regular"
+        ],
+        "5": [
+          "Version 2.001"
+        ],
+        "13": [
+          "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL"
+        ],
+        "14": [
+          "http://scripts.sil.org/OFL"
+        ]
+      },
+      "scope": "Bundled font asset"
+    },
+    {
+      "component": "Rust standard library / compiler builtins",
+      "version": "Embedded rustc source commit 31fca3adb283cc9dfd56b49cdee9a96eb9c96ffd",
+      "origin": "https://github.com/rust-lang/rust/tree/31fca3adb283cc9dfd56b49cdee9a96eb9c96ffd",
+      "license": "MIT OR Apache-2.0 plus compiler-builtins/third-party exceptions and notices",
+      "status": "Exact source-commit archive and notices collected; independent compiler rebuild not claimed"
+    },
+    {
+      "component": "Windows capture Rust crates",
+      "version": "windows-capture 2.0.1 Cargo.lock",
+      "license": "Per-crate original MIT/Apache/BSD/etc. licenses in rust-source-manifest.json",
+      "scope": "Registry source/notice superset includes dev/build/non-Windows crates, not proof all are linked",
+      "vendor_sbom": {
+        "file": "upstream/windows-capture-2.0.1-vendor-sbom/windows-capture-python.cyclonedx.json",
+        "sha256": "aa89677658b958b350b20a10fd19bb3763fe0dad46836c4789f5b7f45b2e7215",
+        "components": 42,
+        "scope": "Vendor CycloneDX superset; only 3 build-local identifier paths sanitized, with reference relationships preserved; not proof all_targets are linked.",
+        "original_sha256": "27e16acaf7c98f77efaf4165fe787c8ce961d6437f1338cf15cb3acd951b3b50"
+      }
+    },
+    {
+      "component": "Windows OS APIs / installed Windows OCR",
+      "scope": "System dependencies named by native import tables and Windows projections; not bundled",
+      "license": "Microsoft Windows user license; no Windows system DLLs redistributed by this package"
+    },
+    {
+      "component": "Brand icon/avatar/Revolut QR",
+      "scope": "Owner-approved original assets preserved; first-party source asset hashes verified separately",
+      "license": "Owner-supplied brand/support assets; no third-party license invented"
+    },
+    {
+      "component": "OCR model eng.traineddata",
+      "model": "eng.traineddata",
+      "payload_path": "tessdata/eng.traineddata",
+      "bytes": 4113088,
+      "sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+      "source_url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.0.0/eng.traineddata",
+      "upstream_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+      "byte_identical": true,
+      "license": "Apache-2.0, exact tessdata_fast 4.0.0 COPYING"
+    },
+    {
+      "component": "OCR model osd.traineddata",
+      "model": "osd.traineddata",
+      "payload_path": "tessdata/osd.traineddata",
+      "bytes": 10562727,
+      "sha256": "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff",
+      "source_url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/4.0.0/osd.traineddata",
+      "upstream_sha256": "9cf5d576fcc47564f11265841e5ca839001e7e6f38ff7f7aacf46d15a96b00ff",
+      "byte_identical": true,
+      "license": "Apache-2.0, exact tessdata_fast 4.0.0 COPYING"
+    },
+    {
+      "component": "Official CPython static and dependent components",
+      "version": "3.13.17",
+      "inventory": "cpython-component-inventory.json",
+      "license": "Original PSF and per-component terms",
+      "scope": "Actual frozen native occurrences separately listed; official SBOM/build environment is a superset"
+    },
+    {
+      "component": "Pillow native codec subset",
+      "version": "13.0.0",
+      "frozen_modules": [
+        "_internal/PIL/_avif.cp313-win_amd64.pyd",
+        "_internal/PIL/_imaging.cp313-win_amd64.pyd",
+        "_internal/PIL/_imagingcms.cp313-win_amd64.pyd",
+        "_internal/PIL/_imagingtk.cp313-win_amd64.pyd",
+        "_internal/PIL/_webp.cp313-win_amd64.pyd"
+      ],
+      "license": "MIT-CMU plus complete original wheel codec notices",
+      "observed_versions": {
+        "libjpeg_turbo": "3.2.0",
+        "libtiff": "4.7.2",
+        "openjpeg": "2.5.4",
+        "zlib_ng": "2.3.3",
+        "libwebp": "1.6.0",
+        "libavif": "1.4.2",
+        "littlecms": "2.19 runtime API / wheel notice2.19.1",
+        "avif_codecs": "dav1d [dec]:1.5.3-0-gb546257, aom [enc]:3.14.1"
+      },
+      "verified_absences": [
+        "Pillow _imagingft is not in the frozen payload; do not claim its installed FreeType component is shipped",
+        "RAQM and libimagequant are not installed"
+      ],
+      "notice_evidence": "Full original Pillow wheel/source notices retained, including codec copyright/NOTICE files and IJG acknowledgement. Permissive codec source reproducibility is not itself a corresponding-source obligation.",
+      "limits": "Exact entire compiler/link graph is not independently reproduced; actual module membership and vendor/runtime feature evidence are distinguished."
+    },
+    {
+      "component": "OpenCV compiled dependencies",
+      "version": "5.1.0 / wheel5.1.0.95",
+      "build_information": [
+        "Non-free algorithms:         NO",
+        "ZLib:                        build (ver 1.3.2)",
+        "JPEG:                        build-libjpeg-turbo (ver 3.1.2-70)",
+        "WEBP:                        build (ver decoder: 0x0210, encoder: 0x0210, demux: 0x0107)",
+        "PNG:                         build (ver 1.6.57)",
+        "TIFF:                        build (ver 42 - 4.7.2)",
+        "JPEG 2000:                   build (ver 2.5.4)",
+        "FFMPEG:                      YES (prebuilt binaries)",
+        "avcodec:                   YES (63.1.102)",
+        "avformat:                  YES (63.1.102)",
+        "avutil:                    YES (61.1.102)",
+        "swscale:                   YES (10.1.102)",
+        "Intel IPP:                   2026.1.0 [2026.1.0]",
+        "Intel IPP IW:                sources (2026.1.0)",
+        "Lapack:                      YES (Built-In libclapack)",
+        "Protobuf:                    build (3.19.1)"
+      ],
+      "license": "Apache-2.0, original per-codec terms and Intel vendor terms",
+      "evidence": "Exact PyPI wheel/native byte match; build-information API; original wheel/source notices and exact IPP2026.1.0 EULA/third-party-programs.txt",
+      "limits": "Build-info feature presence is evidence, not a fresh full OpenCV source rebuild."
+    },
+    {
+      "component": "OpenCV FFmpeg DLL",
+      "version": "wrapper2026.10.0 / FFmpeg9.0.2",
+      "license": "LGPL-2.1-or-later plus original wrapper/libvpx/AOM/OpenH264-header notices",
+      "evidence": "Prior exact DLL digest matched pinned recipe; complete version-specific sources/build scripts retained unchanged",
+      "source_obligation": "Co-distribute complete corresponding source and modifications/build information; separately loaded replaceable DLL. OpenH264 implementation DLL is not bundled."
+    },
+    {
+      "component": "OpenBLAS and static compiler runtimes",
+      "version": "0.3.34.237.2; GCC10.3.0 evidence",
+      "license": "Vendor BSD/LAPACK notices; GPL-3.0-or-later WITH GCC-exception-3.1 for declared static runtime",
+      "evidence": "openblas-vendor-provenance.json proves vendor/NumPy byte identity; original vendor LICENSE/METADATA/WHEEL/config header preserved",
+      "resolved": "Binary origin and full supplied vendor notices/exception text. A BSD patched-source reproduction gap alone is not a missing-source violation.",
+      "unresolved": "Eligible-compilation conditions and full exact static runtime notice coverage rely on the vendor declaration/build evidence; no independent vendor build attestation or exact patched-source reconstruction. Do not use historical GCC14.1 OCR sources as proof of GCC10.3 runtime correspondence.",
+      "release_assessment": "LC-03 conservative evidence/legal-review gate remains explicit; not a claim of demonstrated infringement."
+    },
+    {
+      "component": "Qt Base/SVG/ImageFormats/PySide/Shiboken native modules",
+      "version": "6.12.0",
+      "license": "LGPL-3.0-only selected and original third-party terms",
+      "evidence": "Exact verified vendor-wheel DLL bytes, official publisher-checksummed full sources, full original attribution/notice corpus, Qt runtime build/format APIs",
+      "obligation": "Complete corresponding sources/build information and actual library replacement/relinking mechanism; see SOURCES.md",
+      "limits": "Attribution superset is retained below but is not promoted to a complete independently proven compiled subset. Independent Qt/PySide source rebuild not claimed."
+    },
+    {
+      "component": "Qt translation catalogues",
+      "version": "6.12.0",
+      "license": "LGPL-3.0-only catalogue route per original licenseRule.json; separate original build/tool licenses",
+      "evidence": "qt-translations-provenance.json:99 actual vendor-matching QMs, source members/generated-English recipe, HU/EN byte-identical rebuild samples; all301 TS sources supplied",
+      "source_obligation": "Full QtTranslations source archive and all original notices co-distributed; no lrelease executable included"
+    },
+    {
+      "component": "Microsoft native prerequisites",
+      "scope": "No VC/UCRT DLL copies in application/helper/OCR. Existing host runtime is observed only.",
+      "license": "Separate official Microsoft prerequisite and Windows terms",
+      "limits": "Fresh clean Windows installation not verified; no general redistribution entitlement or resolution of every Microsoft component obligation is inferred."
+    }
+  ],
+  "qt_attribution_superset": [
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "cmake/3rdparty/extra-cmake-modules/qt_attribution.json",
+      "name": "extra-cmake-modules",
+      "version": "5.84.0",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright \u00c2\u00a9 2011-2018 The KDE community",
+      "license_files": "COPYING-CMAKE-SCRIPTS",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "cmake/3rdparty/kwin/qt_attribution.json",
+      "name": "KWin",
+      "version": "5.13.4",
+      "license": "BSD-3-Clause",
+      "copyright": [
+        "Copyright 2014 Alex Merry <alex.merry@kde.org>",
+        "Copyright 2014 Martin Gr\u0102\u00a4\u0102\u017alin <mgraesslin@kde.org>",
+        "Copyright (c) 2006,2007 Laurent Montel, <montel@kde.org>"
+      ],
+      "license_files": "COPYING-CMAKE-SCRIPTS",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/D3D12MemoryAllocator/qt_attribution.json",
+      "name": "D3D12 Memory Allocator",
+      "version": "v3.1.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2019-2026 Advanced Micro Devices, Inc. All rights reserved.",
+      "license_files": "LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/VulkanMemoryAllocator/qt_attribution.json",
+      "name": "Vulkan Memory Allocator",
+      "version": "3.3.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2017-2025 Advanced Micro Devices, Inc. All rights reserved.",
+      "license_files": "LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/android/qt_attribution.json",
+      "name": "Native Style for Android",
+      "version": null,
+      "license": "Apache-2.0",
+      "copyright": "Copyright (C) 2005 The Android Open Source Project",
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/blake2/qt_attribution.json",
+      "name": "BLAKE2 (reference implementation)",
+      "version": "ed1974ea83433eba7b2d95c5dcd9ac33cb847913",
+      "license": "CC0-1.0 OR Apache-2.0",
+      "copyright": "Copyright 2012, Samuel Neves <sneves@dei.uc.pt>",
+      "license_files": "COPYING",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/double-conversion/qt_attribution.json",
+      "name": "Efficient Binary-Decimal and Decimal-Binary Conversion Routines for IEEE Doubles",
+      "version": "3.4.0",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright 2006-2012, the V8 project authors",
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/easing/qt_attribution.json",
+      "name": "Easing Equations by Robert Penner",
+      "version": null,
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (c) 2001 Robert Penner",
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/emoji-segmenter/qt_attribution.json",
+      "name": "Emoji Segmenter",
+      "version": "0.4.0",
+      "license": "Apache-2.0",
+      "copyright": "Copyright 2019 Google LLC",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/forkfd/qt_attribution.json",
+      "name": "forkfd",
+      "version": null,
+      "license": "MIT",
+      "copyright": "Copyright (C) 2016 Intel Corporation\nCopyright (C) 2015 Klar\u0102\u00a4lvdalens Datakonsult AB, a KDAB Group company, info@kdab.com",
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/freetype/qt_attribution.json",
+      "name": "Freetype 2",
+      "version": "2.14.3",
+      "license": "FTL OR GPL-2.0-only",
+      "copyright": [
+        "Copyright (c) 2007-2014 Adobe Systems Incorporated",
+        "Copyright (c) 2004-2026 Albert Chin-A-Young",
+        "Copyright (c) 2018-2026 Armin Hasitzka, David Turner, Robert Wilhelm, and Werner Lemberg",
+        "Copyright (c) 2000 Computing Research Labs, New Mexico State University",
+        "Copyright (c) 1996-2026 David Turner, Robert Wilhelm, Dominik R\u0102\u00b6ttsches, and Werner Lemberg",
+        "Copyright (c) 2004-2026 David Turner, Robert Wilhelm, Werner Lemberg and George Williams",
+        "Copyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, and Moazin Khatti",
+        "Copyright (c) 2008-2026 David Turner, Robert Wilhelm, Werner Lemberg, and suzuki toshiya",
+        "Copyright (c) 2003-2026 David Turner, Robert Wilhelm, and Werner Lemberg",
+        "Copyright (c) 2005-2026 David Turner",
+        "Copyright (c) 2007-2026 Derek Clegg and Michael Toftdal",
+        "Copyright (c) 2007 Dmitry Timoshkov for Codeweavers",
+        "Copyright (c) 2001-2015 Francesco Zappa Nardelli",
+        "Copyright (c) 2005, 2007, 2008, 2013 George Williams",
+        "Copyright (c) 2013-2026 Google, Inc. Google Author(s) Behdad Esfahbod and Stuart Gill",
+        "Copyright (c) 2013-2022 Google, Inc.",
+        "Copyright (c) 2003 Huw D M Davies for Codeweavers",
+        "Copyright (c) 2010-2026 Joel Klinghed",
+        "Copyright (c) 1996-2026 Just van Rossum, David Turner, Robert Wilhelm, and Werner Lemberg",
+        "Copyright (c) 2003-2026 Masatake YAMATO and Redhat K.K.",
+        "Copyright (c) 2004-2026 Masatake YAMATO, Redhat K.K, David Turner, Robert Wilhelm, and Werner Lemberg",
+        "Copyright (c) 2019-2026 Nikhil Ramakrishnan, David Turner, Robert Wilhelm, and Werner Lemberg",
+        "Copyright (c) 2009-2026 Oran Agra and Mickey Gabel",
+        "Copyright (c) 2007-2026 Rahul Bhalerao <rahul.bhalerao@redhat.com>",
+        "Copyright (c) 2002-2026 Roberto Alameda",
+        "Copyright (c) 2015-2026 Werner Lemberg",
+        "Copyright (c) 2004-2026 suzuki toshiya, Masatake YAMATO, Red Hat K.K., David Turner, Robert Wilhelm, and Werner Lemberg",
+        "Copyright (c) 2019 nyorain",
+        "Copyright (c) 2022-2026 David Turner, Robert Wilhelm, Werner Lemberg, George Williams, and Dominik R\u0102\u00b6ttsches",
+        "Copyright (C) 2009, 2023  Red Hat, Inc."
+      ],
+      "license_files": "LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/freetype/qt_attribution.json",
+      "name": "Freetype 2 - zlib",
+      "version": null,
+      "license": "Zlib",
+      "copyright": "Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler",
+      "license_files": "ZLIB-LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/freetype/qt_attribution.json",
+      "name": "Freetype 2 - Bitmap Distribution Format (BDF) support",
+      "version": null,
+      "license": "MIT",
+      "copyright": [
+        "Copyright (c) 2000 Computing Research Labs, New Mexico State University",
+        "Copyright (c) 2001-2014 Francesco Zappa Nardelli"
+      ],
+      "license_files": "BDF-LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/freetype/qt_attribution.json",
+      "name": "Freetype 2 - Portable Compiled Format (PCF) support",
+      "version": null,
+      "license": "MIT AND MIT-open-group",
+      "copyright": [
+        "Copyright (c) 2001, 2012 David Turner, Robert Wilhelm, and Werner Lemberg",
+        "Copyright (c) 2000-2014 Francesco Zappa Nardelli",
+        "Copyright (c) 1990, 1994, 1998 The Open Group"
+      ],
+      "license_files": "PCF-LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/gradle/qt_attribution.json",
+      "name": "Gradle wrapper",
+      "version": "9.5.1",
+      "license": "Apache-2.0",
+      "copyright": "Copyright (C) 2025 Gradle Inc.",
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/harfbuzz-ng/qt_attribution.json",
+      "name": "HarfBuzz-NG",
+      "version": "14.5.0",
+      "license": "MIT",
+      "copyright": [
+        "Copyright \u00c2\u00a9 2010-2022  Google, Inc.",
+        "Copyright \u00c2\u00a9 2015-2020  Ebrahim Byagowi",
+        "Copyright \u00c2\u00a9 2019,2020  Facebook, Inc.",
+        "Copyright \u00c2\u00a9 2012,2015  Mozilla Foundation",
+        "Copyright \u00c2\u00a9 2011  Codethink Limited",
+        "Copyright \u00c2\u00a9 2008,2010  Nokia Corporation and/or its subsidiary(-ies)",
+        "Copyright \u00c2\u00a9 2009  Keith Stribley",
+        "Copyright \u00c2\u00a9 2011  Martin Hosken and SIL International",
+        "Copyright \u00c2\u00a9 2007  Chris Wilson",
+        "Copyright \u00c2\u00a9 2005,2006,2020,2021,2022,2023  Behdad Esfahbod",
+        "Copyright \u00c2\u00a9 2004,2007,2008,2009,2010,2013,2021,2022,2023  Red Hat, Inc.",
+        "Copyright \u00c2\u00a9 1998-2005  David Turner and Werner Lemberg",
+        "Copyright \u00c2\u00a9 2016  Igalia S.L.",
+        "Copyright \u00c2\u00a9 2022  Matthias Clasen",
+        "Copyright \u00c2\u00a9 2018,2021  Khaled Hosny",
+        "Copyright \u00c2\u00a9 2018,2019,2020  Adobe, Inc",
+        "Copyright \u00c2\u00a9 2013-2015  Alexei Podtelezhnikov"
+      ],
+      "license_files": "COPYING",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/icc/qt_attribution.json",
+      "name": "sRGB color profile icc file",
+      "version": null,
+      "license": "LicenseRef-ICC-License",
+      "copyright": "Copyright International Color Consortium, 2015",
+      "license_files": "LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/libjpeg/qt_attribution.json",
+      "name": "LibJPEG-turbo",
+      "version": "3.2.0",
+      "license": "IJG AND BSD-3-Clause",
+      "copyright": null,
+      "license_files": [
+        "LICENSE",
+        "ijg-license.txt"
+      ],
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/libpng/qt_attribution.json",
+      "name": "LibPNG",
+      "version": "1.6.58",
+      "license": "Libpng AND libpng-2.0",
+      "copyright": [
+        "Copyright (c) 1995-2026 The PNG Reference Library Authors",
+        "Copyright (c) 2000-2026 Cosmin Truta",
+        "Copyright (c) 1998-2018 Glenn Randers-Pehrson",
+        "Copyright (c) 1996-1997 Andreas Dilger",
+        "Copyright (c) 1995-1996 Guy Eric Schalnat, Group 42, Inc.",
+        "Copyright (c) 2000-2017 Simon-Pierre Cadieux",
+        "Copyright (c) 2000-2017 Eric S. Raymond",
+        "Copyright (c) 2000-2017 Mans Rullgard",
+        "Copyright (c) 2000-2017 Gilles Vollant",
+        "Copyright (c) 2000-2017 James Yu",
+        "Copyright (c) 2000-2017 Mandar Sahastrabuddhe",
+        "Copyright (c) 1998-2000 Tom Lane",
+        "Copyright (c) 1998-2000 Willem van Schaik",
+        "Copyright (c) 1996-1997 John Bowler",
+        "Copyright (c) 1996-1997 Kevin Bracey",
+        "Copyright (c) 1996-1997 Sam Bushell",
+        "Copyright (c) 1996-1997 Magnus Holmgren",
+        "Copyright (c) 1996-1997 Greg Roelofs",
+        "Copyright (c) 1996-1997 Tom Tanner",
+        "Copyright (c) 1995-1996 Dave Martindale",
+        "Copyright (c) 1995-1996 Paul Schmidt",
+        "Copyright (c) 1995-1996 Tim Wegner"
+      ],
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/libpsl/qt_attribution.json",
+      "name": "The Public Suffix List",
+      "version": "2026-05-14_08-35-31_UTC",
+      "license": "MPL-2.0",
+      "copyright": "The list was originally provided by Jo Hermans <jo.hermans@gmail.com>.\nIt is now maintained on github (https://github.com/publicsuffix/list).",
+      "license_files": "PSL-LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/libpsl/qt_attribution.json",
+      "name": "libpsl - C library to handle the Public Suffix List",
+      "version": "664f3dc85259ec65e30248a61fa1c45b7b0e4c3f",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright 2014-2016 The Chromium Authors. All rights reserved.",
+      "license_files": "src/LICENSE.chromium",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/md4/qt_attribution.json",
+      "name": "MD4",
+      "version": null,
+      "license": "CC0-1.0",
+      "copyright": "Written by Alexander Peslyak - better known as Solar Designer <solar@openwall.com> - in 2001, and placed in the public domain. There's absolutely no warranty.",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/md4c/qt_attribution.json",
+      "name": "MD4C",
+      "version": "0.5.3",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2016-2024 Martin Mit\u0102\u02c7\u0139\u02c7",
+      "license_files": "LICENSE.md",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/md5/qt_attribution.json",
+      "name": "MD5",
+      "version": null,
+      "license": "CC0-1.0",
+      "copyright": "Written by Colin Plumb in 1993, no copyright is claimed. Ian Jackson <ian@chiark.greenend.org.uk>.",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/pcre2/qt_attribution.json",
+      "name": "PCRE2",
+      "version": "10.48",
+      "license": "LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception",
+      "copyright": [
+        "Copyright (c) 1997-2007 University of Cambridge",
+        "Copyright (c) 2007-2024 Philip Hazel",
+        "Copyright (c) 2010-2024 Zoltan Herczeg"
+      ],
+      "license_files": "LICENCE.md",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/pcre2/qt_attribution.json",
+      "name": "PCRE2 - Stack-less Just-In-Time Compiler",
+      "version": "10.48",
+      "license": "BSD-2-Clause",
+      "copyright": "Copyright Zoltan Herczeg",
+      "license_files": "LICENSE-SLJIT",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/pixman/qt_attribution.json",
+      "name": "Pixman",
+      "version": "0.17.12",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2009 Nokia Corporation",
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/rfc6234/qt_attribution.json",
+      "name": "Secure Hash Algorithms SHA-384 and SHA-512",
+      "version": null,
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (c) 2011 IETF Trust and the persons identified as authors of the code.",
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/sha1/qt_attribution.json",
+      "name": "Secure Hash Algorithm SHA-1",
+      "version": null,
+      "license": "LicenseRef-SHA1-Public-Domain",
+      "copyright": [
+        "Copyright (C) Dominik Reichl <dominik.reichl@t-online.de>",
+        "Copyright (C) 2016 The Qt Company Ltd"
+      ],
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/sha3/qt_attribution.json",
+      "name": "Secure Hash Algorithm SHA-3 - brg_endian",
+      "version": "1.0.0",
+      "license": "BSD-2-Clause",
+      "copyright": "Copyright (c) 1998-2013, Brian Gladman, Worcester, UK. All rights reserved.",
+      "license_files": "BRG_ENDIAN_LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/sha3/qt_attribution.json",
+      "name": "Secure Hash Algorithm SHA-3 - Keccak",
+      "version": "3.2",
+      "license": "CC0-1.0",
+      "copyright": "Guido Bertoni, Joan Daemen, Micha\u0102\u00abl Peeters and Gilles Van Assche.\nTo the extent possible under law, the implementers have waived all copyright\nand related or neighboring rights to the source code in this file.",
+      "license_files": "CC0_LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/siphash/qt_attribution.json",
+      "name": "SipHash Algorithm",
+      "version": null,
+      "license": "CC0-1.0",
+      "copyright": [
+        "Copyright (C) 2012-2014 Jean-Philippe Aumasson",
+        "Copyright (C) 2012-2014 Daniel J. Bernstein <djb@cr.yp.to>",
+        "Copyright (C) 2016 Intel Corporation"
+      ],
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/sqlite/qt_attribution.json",
+      "name": "SQLite",
+      "version": "3.53.4",
+      "license": "blessing",
+      "copyright": "The authors disclaim copyright to the source code. However, a license can be obtained if needed.",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/tinycbor/qt_attribution.json",
+      "name": "TinyCBOR",
+      "version": "7.0",
+      "license": "MIT",
+      "copyright": "Copyright (C) 2015-2025 Intel Corporation",
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wasm/qt_attribution.json",
+      "name": "DejaVu Fonts",
+      "version": "2.37",
+      "license": "Bitstream-Vera",
+      "copyright": [
+        "Copyright (c) 2003 by Bitstream, Inc",
+        "Copyright (c) 2006 by Tavmjong Bah",
+        "(c) American Mathematical Society"
+      ],
+      "license_files": "DEJAVU-LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/appmenu/qt_attribution.json",
+      "name": "Wayland KDE DBus Menu Protocol",
+      "version": "1",
+      "license": "LGPL-2.1-or-later",
+      "copyright": "Copyright 2017 David Edmundson",
+      "license_files": "LGPL-2.1-or-later.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/color-management/qt_attribution.json",
+      "name": "Wayland Color Management Protocol",
+      "version": "1",
+      "license": "MIT",
+      "copyright": "Copyright 2019 Sebastian Wick\nCopyright 2019 Erwin Burema\nCopyright 2020 AMD\nCopyright 2020-2024 Collabora, Ltd.\nCopyright 2024 Xaver Hugl\nCopyright 2022-2025 Red Hat, Inc.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/fractional-scale/qt_attribution.json",
+      "name": "Wayland Fractional Scale Protocol",
+      "version": "1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2022 Kenny Levinsen",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/fullscreen-shell/qt_attribution.json",
+      "name": "Wayland Fullscreen Shell Protocol",
+      "version": "unstable v1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2016 Yong Bakos\nCopyright \u00c2\u00a9 2015 Jason Ekstrand\nCopyright \u00c2\u00a9 2015 Jonas \u0102\u2026dahl",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json",
+      "name": "Wayland Linux Dmabuf V1 Protocol",
+      "version": "v1, version 5",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2014, 2015 Collabora, Ltd.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/linux-dmabuf/qt_attribution.json",
+      "name": "Wayland Linux Dmabuf Unstable V1 Protocol",
+      "version": "unstable v1, version 3",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2014, 2015 Collabora, Ltd.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/pointer-gestures/qt_attribution.json",
+      "name": "Wayland Pointer Gestures Protocol",
+      "version": "unstable v1, version 2",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2015, 2016 Red Hat",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/pointer-warp/qt_attribution.json",
+      "name": "Wayland Pointer Warp Protocol",
+      "version": "version 1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2024 Neal Gompa\nCopyright \u00c2\u00a9 2024 Xaver Hugl\nCopyright \u00c2\u00a9 2024 Matthias Klumpp\nCopyright \u00c2\u00a9 2024 Vlad Zahorodnii",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/presentation-time/qt_attribution.json",
+      "name": "Presentation Time Protocol",
+      "version": "1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2013, 2014 Collabora, Ltd.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/scaler/qt_attribution.json",
+      "name": "Wayland Scaler Protocol",
+      "version": "2",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2013-2014 Collabora, Ltd.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/session-management/qt_attribution.json",
+      "name": "Wayland Session Management Protocol",
+      "version": "experimental V1",
+      "license": "MIT",
+      "copyright": "Copyright 2018 Mike Blumenkrantz\nCopyright 2018 Samsung Electronics Co., Ltd\nCopyright 2018 Red Hat Inc.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/tablet/qt_attribution.json",
+      "name": "Wayland Tablet Protocol",
+      "version": "unstable v2, version 1",
+      "license": "MIT",
+      "copyright": "Copyright 2014 \u00c2\u00a9 Stephen \"Lyude\" Chandler Paul\nCopyright 2015-2016 \u00c2\u00a9 Red Hat, Inc.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/text-input/v1/qt_attribution.json",
+      "name": "Wayland Text Input Protocol v1",
+      "version": "unstable v1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2012, 2013 Intel Corporation",
+      "license_files": "../../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/text-input/v2/qt_attribution.json",
+      "name": "Wayland Text Input Protocol v2",
+      "version": "unstable v2",
+      "license": "HPND",
+      "copyright": "Copyright \u00c2\u00a9 2012, 2013 Intel Corporation\nCopyright \u00c2\u00a9 2015, 2016 Jan Arne Petersen",
+      "license_files": "HPND_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/text-input/v3/qt_attribution.json",
+      "name": "Wayland Text Input Protocol",
+      "version": "unstable v3",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2012, 2013 Intel Corporation\nCopyright \u00c2\u00a9 2015, 2016 Jan Arne Petersen\nCopyright \u00c2\u00a9 2017, 2018 Red Hat, Inc.\nCopyright \u00c2\u00a9 2018       Purism SPC",
+      "license_files": "../../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/viewporter/qt_attribution.json",
+      "name": "Wayland Viewporter Protocol",
+      "version": "1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2013-2016 Collabora, Ltd.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/wayland/qt_attribution.json",
+      "name": "Wayland Protocol",
+      "version": "1.24.0",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2008-2011 Kristian H\u0102\u00b8gsberg\nCopyright \u00c2\u00a9 2010-2011 Intel Corporation\nCopyright \u00c2\u00a9 2012-2013 Collabora, Ltd.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/wl-eglstream/qt_attribution.json",
+      "name": "Wayland EGLStream Controller Protocol",
+      "version": "1.1.1",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2017, NVIDIA CORPORATION. All rights reserved.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/wlr-data-control/qt_attribution.json",
+      "name": "Wlr Data Control Unstable V1 Protocol",
+      "version": "2",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2018 Simon Ser\nCopyright \u00c2\u00a9 2019 Ivan Molodetskikht",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/wp-primary-selection/qt_attribution.json",
+      "name": "Wayland Primary Selection Protocol",
+      "version": "1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2015, 2016 Red Hat",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/xdg-activation/qt_attribution.json",
+      "name": "Wayland xdg-activation Protocol",
+      "version": "unstable v1, version 1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2020 Aleix Pol Gonzalez &lt;aleixpol@kde.org&gt;\nCopyright \u00c2\u00a9 2020 Carlos Garnacho &lt;carlosg@gnome.org&gt;",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/xdg-decoration/qt_attribution.json",
+      "name": "Wayland xdg-decoration Protocol",
+      "version": "unstable v1, version 1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2018 Simon Ser",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/xdg-dialog/qt_attribution.json",
+      "name": "Wayland Dialog Protocol",
+      "version": "1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2023 Carlos Garnacho",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/xdg-foreign/qt_attribution.json",
+      "name": "Wayland XDG Foreign Protocol",
+      "version": "1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2015-2016 Red Hat Inc.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/xdg-output/qt_attribution.json",
+      "name": "Wayland XDG Output Protocol",
+      "version": "unstable v1, version 3",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2017 Red Hat Inc.",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/xdg-shell/qt_attribution.json",
+      "name": "Wayland XDG Shell Protocol",
+      "version": "1.18",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2008-2013 Kristian H\u0102\u00b8gsberg\nCopyright \u00c2\u00a9 2013      Rafael Antognolli\nCopyright \u00c2\u00a9 2013      Jasper St. Pierre\nCopyright \u00c2\u00a9 2010-2013 Intel Corporation\nCopyright \u00c2\u00a9 2015-2017 Samsung Electronics Co., Ltd\nCopyright \u00c2\u00a9 2015-2017 Red Hat Inc.\n",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/xdg-system-bell/qt_attribution.json",
+      "name": "Wayland XDG System Bell Protocol",
+      "version": "1.18",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2016, 2023 Red Hat\n",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wayland/protocols/xdg-toplevel-icon/qt_attribution.json",
+      "name": "Wayland xdg-toplevel-icon Protocol",
+      "version": "version 1",
+      "license": "MIT",
+      "copyright": "Copyright \u00c2\u00a9 2024 Matthias Klumpp 2024 David Edmundson",
+      "license_files": "../MIT_LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/wintab/qt_attribution.json",
+      "name": "Wintab API",
+      "version": null,
+      "license": "LicenseRef-Lcs-Telegraphics",
+      "copyright": "Copyright 1991-1998 by LCS/Telegraphics.",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/xcb/qt_attribution.json",
+      "name": "XCB-XInput",
+      "version": null,
+      "license": "MIT",
+      "copyright": [
+        "Copyright (C) 2001-2006 Bart Massey, Jamey Sharp, and Josh Triplett.",
+        "Copyright (C) 2006 Peter Hutterer",
+        "Copyright (C) 2013 Daniel Martin"
+      ],
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/3rdparty/zlib/qt_attribution.json",
+      "name": "Data Compression Library (zlib)",
+      "version": "1.3.2",
+      "license": "Zlib",
+      "copyright": "(C) 1995-2026 Jean-loup Gailly and Mark Adler",
+      "license_files": "LICENSE",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/corelib/global/qt_attribution.json",
+      "name": "tl::expected",
+      "version": "41d3e1f48d682992a2230b2a715bca38b848b269",
+      "license": "CC0-1.0",
+      "copyright": "To the extent possible under law, Sy Brand has waived all copyright and related or neighboring rights to the expected library. This work is published from: United Kingdom.",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/corelib/kernel/qt_attribution.json",
+      "name": "QEventDispatcher on macOS",
+      "version": null,
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (c) 2007-2008, Apple, Inc.",
+      "license_files": "LICENSE.QEVENTDISPATCHER_CF.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/corelib/mimetypes/3rdparty/qt_attribution.json",
+      "name": "Apache Tika MimeType Definitions",
+      "version": "c29724782854bb5a319f4a1940d0828a58ace3f9",
+      "license": "Apache-2.0",
+      "copyright": "Copyright 2026 The Apache Software Foundation",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/corelib/text/qt_attribution.json",
+      "name": "Unicode Character Database (UCD)",
+      "version": "36",
+      "license": "Unicode-3.0",
+      "copyright": "Copyright (C) 1991-2025 Unicode, Inc.",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/corelib/text/qt_attribution.json",
+      "name": "Unicode Common Locale Data Repository (CLDR)",
+      "version": "v48.2",
+      "license": "Unicode-3.0",
+      "copyright": "Copyright (C) 2004-2025 Unicode, Inc.",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/dbus/qt_attribution.json",
+      "name": "libdbus-1 headers",
+      "version": "1.13.12",
+      "license": "AFL-2.1 OR GPL-2.0-or-later",
+      "copyright": [
+        "Copyright (C) 2002, 2003 CodeFactory AB",
+        "Copyright (C) 2004, 2005 Red Hat, Inc."
+      ],
+      "license_files": "LICENSE.LIBDBUS-1.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/gui/opengl/qt_attribution.json",
+      "name": "OpenGL Headers",
+      "version": "Revision 27684",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013-2014 The Khronos Group Inc.",
+      "license_files": "LICENSE.KHRONOS.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/gui/opengl/qt_attribution.json",
+      "name": "OpenGL ES 2 Headers",
+      "version": "Revision 27673",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2013-2014 The Khronos Group Inc.",
+      "license_files": "LICENSE.KHRONOS.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/gui/painting/qt_attribution.json",
+      "name": "Anti-aliasing rasterizer from FreeType 2",
+      "version": null,
+      "license": "FTL OR GPL-2.0-only",
+      "copyright": "Copyright 2000-2016 by David Turner, Robert Wilhelm, and Werner Lemberg.",
+      "license_files": "../../3rdparty/freetype/LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/gui/painting/qt_attribution.json",
+      "name": "Smooth Scaling Algorithm",
+      "version": null,
+      "license": "BSD-2-Clause AND Imlib2",
+      "copyright": [
+        "Copyright (C) 2004, 2005 Daniel M. Duley.",
+        "(C) Carsten Haitzler and various contributors.",
+        "(C) Willem Monsuwe <willem@stack.nl>"
+      ],
+      "license_files": "LICENSE.QIMAGETRANSFORM.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/gui/painting/qt_attribution.json",
+      "name": "X Server helper",
+      "version": null,
+      "license": "X11 AND HPND",
+      "copyright": [
+        "Copyright (c) 1987, 1988 X Consortium",
+        "Copyright 1987, 1988 by Digital Equipment Corporation, Maynard, Massachusetts."
+      ],
+      "license_files": "LICENSE.XCONSORTIUM.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/gui/rhi/qt_attribution.json",
+      "name": "Mipmap generator for D3D12",
+      "version": "0aa79bad78992da0b6a8279ddb9002c1753cb849",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2015 Microsoft",
+      "license_files": "LICENSE.MiniEngine.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/gui/text/qt_attribution.json",
+      "name": "Adobe Glyph List For New Fonts",
+      "version": "1.7",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright 2002, 2003, 2005, 2006, 2008, 2010, 2015 Adobe Systems",
+      "license_files": "LICENSE.AGLFN.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/gui/util/qt_attribution.json",
+      "name": "XSVG",
+      "version": null,
+      "license": "HPND-sell-variant",
+      "copyright": "Copyright 2002 USC/Information Sciences Institute",
+      "license_files": "LICENSE.XSVG.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/gui/vulkan/qt_attribution.json",
+      "name": "Vulkan API Registry",
+      "version": "1.4.308",
+      "license": "Apache-2.0 OR MIT",
+      "copyright": "Copyright (c) 2015-2025 The Khronos Group Inc.",
+      "license_files": "LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/plugins/platforms/cocoa/qt_attribution.json",
+      "name": "Cocoa Platform Plugin",
+      "version": null,
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (c) 2007-2008, Apple, Inc.",
+      "license_files": "LICENSE.COCOA.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/testinternal/3rdparty/cmake/qt_attribution.json",
+      "name": "cmake-runcmake-test-modules",
+      "version": "3.31.5",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright \u00c2\u00a9 2000-2024 Kitware, Inc. and Contributors",
+      "license_files": "Copyright.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/testlib/3rdparty/catch2/qt_attribution.json",
+      "name": "Catch2",
+      "version": "2.13.10",
+      "license": "BSL-1.0",
+      "copyright": "Copyright (c) 2022 Two Blue Cubes Ltd. All rights reserved.",
+      "license_files": "LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/testlib/3rdparty/cycle/qt_attribution.json",
+      "name": "Cycle",
+      "version": "3.3.11",
+      "license": "MIT",
+      "copyright": [
+        "Copyright (c) 2003, 2007-14 Matteo Frigo",
+        "Copyright (c) 2003, 2007-14 Massachusetts Institute of Technology"
+      ],
+      "license_files": "LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/testlib/3rdparty/linux/qt_attribution.json",
+      "name": "Linux Performance Events",
+      "version": "7.0",
+      "license": "GPL-2.0-only WITH Linux-syscall-note",
+      "copyright": [
+        "Copyright (C) 2008-2009, Linutronix GmbH, Thomas Gleixner <tglx@kernel.org>",
+        "Copyright (C) 2008-2011, Red Hat, Inc., Ingo Molnar",
+        "Copyright (C) 2008-2011, Red Hat, Inc., Peter Zijlstra"
+      ],
+      "license_files": "LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "src/testlib/3rdparty/valgrind/qt_attribution.json",
+      "name": "Valgrind",
+      "version": "3.25.1",
+      "license": "BSD-4-Clause",
+      "copyright": [
+        "Copyright (C) 2000-2017 Julian Seward",
+        "Copyright (C) 2003-2017 Josef Weidendorfer."
+      ],
+      "license_files": "LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "tests/auto/cmake/RunCMake/Sbom/attributions/multi_entry/qt_attribution.json",
+      "name": "Sbom Test Parent",
+      "version": "1.2.3",
+      "license": "MIT",
+      "copyright": [
+        "Copyright (C) 2026 Sbom Test Parent Authors",
+        "Copyright (C) 2026 Sbom Test Parent Contributors"
+      ],
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "tests/auto/cmake/RunCMake/Sbom/attributions/multi_entry/qt_attribution.json",
+      "name": "Sbom Test Child",
+      "version": "9.9.9",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (C) 2026 Sbom Test Child Authors",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtbase-6.12.0",
+      "source_path": "util/gradientgen/qt_attribution.json",
+      "name": "WebGradients",
+      "version": null,
+      "license": "MIT",
+      "copyright": "Copyright (c) 2017 itmeo",
+      "license_files": "LICENSE.WEBGRADIENTS.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtimageformats-6.12.0",
+      "source_path": "src/3rdparty/libtiff/qt_attribution.json",
+      "name": "TIFF Software Distribution (libtiff)",
+      "version": "4.7.2",
+      "license": "libtiff",
+      "copyright": "Copyright (c) 1988-1997 Sam Leffler\nCopyright (c) 1991-1997 Silicon Graphics, Inc.",
+      "license_files": "COPYRIGHT",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "qtimageformats-6.12.0",
+      "source_path": "src/3rdparty/libwebp/qt_attribution.json",
+      "name": "WebP (libwebp)",
+      "version": "1.6.0",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright (c) 2010, Google Inc. All rights reserved.",
+      "license_files": "COPYING",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "pyside-shiboken-6.12.0",
+      "source_path": "examples/demos/colorpaletteclient/icons/qt_attribution.json",
+      "name": "Selected Material Icons",
+      "version": null,
+      "license": "Apache-2.0",
+      "copyright": "Copyright 2018 Google, Inc. All Rights Reserved.",
+      "license_files": null,
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "pyside-shiboken-6.12.0",
+      "source_path": "examples/webenginewidgets/markdowneditor/resources/3rdparty/qt_attribution.json",
+      "name": "Marked (WebEngine Markdown Editor example)",
+      "version": "0.4.0",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2011-2018, Christopher Jeffrey",
+      "license_files": "MARKED-LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "pyside-shiboken-6.12.0",
+      "source_path": "examples/webenginewidgets/markdowneditor/resources/3rdparty/qt_attribution.json",
+      "name": "Markdown.css (WebEngine Markdown Editor example)",
+      "version": "188530e4b5d020d7e237fc6b26be13ebf4a8def3",
+      "license": "Apache-2.0",
+      "copyright": "Copyright 2011 Kevin Burke\n    Copyright Twitter Inc.",
+      "license_files": "MARKDOWN-LICENSE.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "pyside-shiboken-6.12.0",
+      "source_path": "examples/webenginewidgets/simplebrowser/data/3rdparty/qt_attribution.json",
+      "name": "Tango Icon Library",
+      "version": "0.8.90",
+      "license": "urn:dje:license:public-domain",
+      "copyright": "Ulisse Perusin <uli.peru@gmail.com>\nSteven Garrity <sgarrity@silverorange.com>\nLapo Calamandrei <calamandrei@gmail.com>\nRyan Collier <rcollier@novell.com>\nRodney Dawes <dobey@novell.com>\nAndreas Nilsson <nisses.mail@home.se>\nTuomas Kuosmanen <tigert@tigert.com>\nGarrett LeSage <garrett@novell.com>\nJakub Steiner <jimmac@novell.com>",
+      "license_files": "COPYING",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "pyside-shiboken-6.12.0",
+      "source_path": "sources/shiboken6/libshiboken/qt_attribution.json",
+      "name": "Python",
+      "version": "3.7.0",
+      "license": "PSF LICENSE AGREEMENT FOR PYTHON 3.7.0",
+      "copyright": "\u00c2\u00a9 Copyright 2001-2018, Python Software Foundation.",
+      "license_files": "bufferprocs_py37.h",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    },
+    {
+      "source_component": "pyside-shiboken-6.12.0",
+      "source_path": "sources/shiboken6/shibokenmodule/files.dir/shibokensupport/signature/qt_attribution.json",
+      "name": "Python",
+      "version": "3.7.0",
+      "license": "Python-2.0",
+      "copyright": "\u00c2\u00a9 Copyright 2001-2018, Python Software Foundation.",
+      "license_files": "PSF-3.7.0.txt",
+      "scope": "Official source attribution superset, includes unused tests/examples and optional modules; exact linked subset reconciliation pending LC-03"
+    }
+  ],
+  "actual_frozen_python_roots": [
+    "PIL",
+    "PySide6",
+    "__future__",
+    "_aix_support",
+    "_colorize",
+    "_compat_pickle",
+    "_compression",
+    "_distutils_hack",
+    "_opcode_metadata",
+    "_osx_support",
+    "_py_abc",
+    "_pydatetime",
+    "_pydecimal",
+    "_pyi_rth_utils",
+    "_pyrepl",
+    "_sitebuiltins",
+    "_strptime",
+    "_threading_local",
+    "argparse",
+    "ast",
+    "asyncio",
+    "base64",
+    "bdb",
+    "bisect",
+    "brotli",
+    "bz2",
+    "calendar",
+    "certifi",
+    "charset_normalizer",
+    "cmd",
+    "code",
+    "codeop",
+    "colorsys",
+    "comtypes",
+    "concurrent",
+    "configparser",
+    "contextlib",
+    "contextvars",
+    "copy",
+    "csv",
+    "ctypes",
+    "curses",
+    "dataclasses",
+    "datetime",
+    "decimal",
+    "difflib",
+    "dis",
+    "doctest",
+    "dragonlens",
+    "dxcam",
+    "email",
+    "fileinput",
+    "fnmatch",
+    "fractions",
+    "ftplib",
+    "getopt",
+    "getpass",
+    "gettext",
+    "glob",
+    "gzip",
+    "hashlib",
+    "hmac",
+    "html",
+    "http",
+    "idna",
+    "importlib",
+    "inspect",
+    "ipaddress",
+    "json",
+    "logging",
+    "lzma",
+    "mimetypes",
+    "multiprocessing",
+    "netrc",
+    "nturl2path",
+    "numbers",
+    "numpy",
+    "opcode",
+    "packaging",
+    "pathlib",
+    "pdb",
+    "pickle",
+    "pkgutil",
+    "platform",
+    "pprint",
+    "psutil",
+    "py_compile",
+    "pydoc",
+    "pydoc_data",
+    "pytesseract",
+    "queue",
+    "quopri",
+    "random",
+    "requests",
+    "rlcompleter",
+    "runpy",
+    "secrets",
+    "selectors",
+    "setuptools",
+    "shiboken6",
+    "shlex",
+    "shutil",
+    "signal",
+    "site",
+    "smtplib",
+    "socket",
+    "socketserver",
+    "sqlite3",
+    "ssl",
+    "statistics",
+    "string",
+    "stringprep",
+    "subprocess",
+    "sysconfig",
+    "tarfile",
+    "tempfile",
+    "textwrap",
+    "threading",
+    "token",
+    "tokenize",
+    "tomllib",
+    "tracemalloc",
+    "tty",
+    "typing",
+    "typing_extensions",
+    "unittest",
+    "urllib",
+    "urllib3",
+    "uuid",
+    "webbrowser",
+    "websocket",
+    "windows_capture",
+    "winrt",
+    "xml",
+    "xmlrpc",
+    "yaml",
+    "zipfile",
+    "zipimport"
+  ],
+  "actual_frozen_vendored_modules": [
+    "setuptools._vendor.backports",
+    "setuptools._vendor.backports.tarfile",
+    "setuptools._vendor.backports.tarfile.compat",
+    "setuptools._vendor.backports.tarfile.compat.py38",
+    "setuptools._vendor.jaraco",
+    "setuptools._vendor.jaraco.context",
+    "setuptools._vendor.jaraco.functools",
+    "setuptools._vendor.jaraco.text",
+    "setuptools._vendor.more_itertools",
+    "setuptools._vendor.more_itertools.more",
+    "setuptools._vendor.more_itertools.recipes",
+    "setuptools._vendor.packaging",
+    "setuptools._vendor.packaging._elffile",
+    "setuptools._vendor.packaging._manylinux",
+    "setuptools._vendor.packaging._musllinux",
+    "setuptools._vendor.packaging._parser",
+    "setuptools._vendor.packaging._ranges",
+    "setuptools._vendor.packaging._tokenizer",
+    "setuptools._vendor.packaging.markers",
+    "setuptools._vendor.packaging.ranges",
+    "setuptools._vendor.packaging.requirements",
+    "setuptools._vendor.packaging.specifiers",
+    "setuptools._vendor.packaging.tags",
+    "setuptools._vendor.packaging.utils",
+    "setuptools._vendor.packaging.version",
+    "setuptools._vendor.tomli",
+    "setuptools._vendor.tomli._parser",
+    "setuptools._vendor.tomli._re",
+    "setuptools._vendor.tomli._types",
+    "setuptools._vendor.wheel",
+    "setuptools._vendor.wheel.macosx_libfile",
+    "setuptools._vendor.wheel.wheelfile"
+  ],
+  "independent_full_native_rebuild_claimed": false,
+  "lc03_followup": {
+    "target_matrix": "lc03-qt-targets.json",
+    "component_matrix": "lc03-qt-component-licenses.json",
+    "openblas_matrix": "lc03-openblas-obligations.json",
+    "exact_vendor_qt_static_graph": "unknown: matching wheel has no shipped SPDX/SBOM; do not borrow unrelated Qt SDK SBOM",
+    "coverage_decision": "Conservative original notice/source coverage can satisfy applicable duties without exact static membership; no independent Qt/renderer rebuild claimed",
+    "remaining_gate": "OB10 notice inclusion RESOLVED; exact support version remains unidentified, not an added notice-license condition"
+  }
+}

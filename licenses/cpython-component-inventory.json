@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "scope": "Official CPython environment components; superset until actual frozen native membership is checked. No automatic claim that pip, Tcl/Tk or every PSF SBOM package is shipped.",
+  "official_windows_sbom": "https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe.spdx.json",
+  "build_file_evidence": [
+    {
+      "archive": "Python-3.13.17.tar.xz",
+      "path": "PCbuild/get_externals.bat",
+      "sha256": "4b32c5a58daac7323abf1576459b8d9a1d12cf784f775796cc8f14951344483c",
+      "relevant_pins": [
+        "if NOT \"%IncludeLibffiSrc%\"==\"false\" set libraries=%libraries%  libffi-3.4.4",
+        "if NOT \"%IncludeSSLSrc%\"==\"false\" set libraries=%libraries%     openssl-3.5.9",
+        "set libraries=%libraries%                                       mpdecimal-4.0.0",
+        "set libraries=%libraries%                                       xz-5.2.5",
+        "if NOT \"%IncludeLibffi%\"==\"false\"  set binaries=%binaries% libffi-3.4.4"
+      ]
+    },
+    {
+      "archive": "Python-3.13.17.tar.xz",
+      "path": "PCbuild/python.props",
+      "sha256": "9fd0d0d7869c1096a6b1a95a3173f478c1e74235d383d79c45191fe8d286ff1a",
+      "relevant_pins": [
+        "<lzmaDir Condition=\"$(lzmaDir) == ''\">$(ExternalsDir)xz-5.2.5\\</lzmaDir>",
+        "<libffiDir Condition=\"$(libffiDir) == ''\">$(ExternalsDir)libffi-3.4.4\\</libffiDir>",
+        "<mpdecimalDir Condition=\"$(mpdecimalDir) == ''\">$(ExternalsDir)\\mpdecimal-4.0.0\\</mpdecimalDir>",
+        "<opensslDir Condition=\"$(opensslDir) == ''\">$(ExternalsDir)openssl-3.5.9\\</opensslDir>"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "component": "CPython",
+      "version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific licenses",
+      "scope": "Exact official PSF NuGet native bytes; actual frozen membership in native-inventory.json"
+    },
+    {
+      "component": "libffi",
+      "version": "3.4.4",
+      "license": "MIT",
+      "scope": "libffi-8.dll and _ctypes.pyd, including nested updater if present",
+      "evidence": "Official version-specific build pins and PSF package byte correspondence; source-deps archive and original license retained"
+    },
+    {
+      "component": "OpenSSL",
+      "version": "3.5.9",
+      "license": "Apache-2.0",
+      "scope": "libcrypto/libssl and SSL bindings",
+      "evidence": "Runtime API + official build pins + PSF package bytes + source-deps archive"
+    },
+    {
+      "component": "SQLite",
+      "version": "3.50.4",
+      "license": "Public domain",
+      "scope": "sqlite3.dll / _sqlite3.pyd",
+      "evidence": "Runtime sqlite_version and official PSF package/source-deps archive"
+    },
+    {
+      "component": "Expat",
+      "version": "2.8.5",
+      "license": "MIT",
+      "scope": "pyexpat.pyd",
+      "evidence": "Runtime expat_2.8.5; original COPYING in official CPython source"
+    },
+    {
+      "component": "zlib",
+      "version": "1.3.1",
+      "license": "Zlib",
+      "scope": "CPython zlib module",
+      "evidence": "Runtime ZLIB_RUNTIME_VERSION; official CPython license/source"
+    },
+    {
+      "component": "bzip2",
+      "version": "1.0.8",
+      "license": "bzip2-1.0.6",
+      "scope": "_bz2.pyd",
+      "evidence": "PSF Windows SBOM; full original notice in PSF package LICENSE.txt"
+    },
+    {
+      "component": "mpdecimal",
+      "version": "4.0.0",
+      "license": "BSD-2-Clause",
+      "scope": "_decimal.pyd",
+      "evidence": "Runtime __libmpdec_version__, official build pins/SBOM",
+      "notice_status": "Exact PSF source-deps4.0.0 archive SHA256 matches official WindowsSBOM; original COPYRIGHT.txt retained",
+      "notice": "licenses/upstream/cpython-deps-mpdecimal-4.0.0/COPYRIGHT.txt"
+    },
+    {
+      "component": "XZ liblzma",
+      "version": "5.2.5",
+      "license": "Public domain for liblzma; other archive tools/build scripts have separate retained terms",
+      "scope": "_lzma.pyd",
+      "evidence": "Official build pins/SBOM and PSF package bytes",
+      "notice_status": "Exact PSF source-deps5.2.5 archive SHA256 matches official WindowsSBOM; original COPYING explicitly identifies liblzma public-domain scope",
+      "notice": "licenses/upstream/cpython-deps-xz-5.2.5/COPYING"
+    },
+    {
+      "component": "HACL*",
+      "version": "Official CPython3.13.17 vendored files; PSF SBOM commit bb3d0dc8d9d15a5cd51094d5b69e70aa09005ff0",
+      "license": "MIT and file-specific notices",
+      "scope": "Compiled hash modules as applicable",
+      "evidence": "Full original CPython source + 59 source-file hashes and four original header notice blocks; no independent rebuild claimed"
+    }
+  ]
+}

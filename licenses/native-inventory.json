@@ -1,0 +1,4138 @@
+{
+  "schema": 2,
+  "scope": "Every native executable/library in the final portable tree, nested OCR ZIP and updater CArchive; static components separately inventoried",
+  "binaries": [
+    {
+      "binary": "_internal/_asyncio.pyd",
+      "sha256": "0e53f227048492830bf0328bbc3bebc336268821c88c1da1ba1711855b51cd01",
+      "bytes": 72928,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_brotli.cp313-win_amd64.pyd",
+      "sha256": "497fd40c5b45aaa596f39a2144e7ad02410e376f9477afe07b6f6c775945a96c",
+      "bytes": 872960,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "brotli",
+      "observed_version": "1.2.1",
+      "license": "MIT",
+      "origin": [
+        "https://files.pythonhosted.org/packages/96/c2/0c7abb25013043d4bcf7dd768d343bf7dee6ce99ac8c172f7ee4aef1c772/brotli-1.2.1-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "brotli",
+          "version": "1.2.1",
+          "member": "_brotli.cp313-win_amd64.pyd",
+          "wheel": "brotli-1.2.1-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/96/c2/0c7abb25013043d4bcf7dd768d343bf7dee6ce99ac8c172f7ee4aef1c772/brotli-1.2.1-cp313-cp313-win_amd64.whl",
+          "sha256": "e6c4fa55eab6b5684b33239597876a18a35ce1280b63ab960164032afbb8783f"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/_bz2.pyd",
+      "sha256": "0adf0680f54eec173401230df0aa561aa188c7f4d40e5f2ba790d333c6057d8d",
+      "bytes": 86752,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_ctypes.pyd",
+      "sha256": "487d9041455132d74ed26c0eae514675c31010a926db0cd6c6f391fcccc66c42",
+      "bytes": 134368,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "OLEAUT32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libffi-8.dll",
+        "ole32.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_decimal.pyd",
+      "sha256": "7e8e5d026e22be2669b2ac6175fece6b7fbe2faf1e456fa4785130832d244955",
+      "bytes": 286432,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_elementtree.pyd",
+      "sha256": "5436c3d722e4b7709d20cb9bbb8385253337651417cc6a5d447f7b9e8a9da7a9",
+      "bytes": 136416,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_hashlib.pyd",
+      "sha256": "fc9075f3a836fdcbb826b541f4d1e9382d84c73f830f5f51f8ca3b9ccb9d42cb",
+      "bytes": 69344,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libcrypto-3.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_lzma.pyd",
+      "sha256": "09596ee41dadfabe006429f1cbb7505a3006daa80206ae2dd2d0d8d5936b6229",
+      "bytes": 159456,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_multiprocessing.pyd",
+      "sha256": "56bc0f253e74f965d5565377e40737093ee084a8ca4b4347f2f6bb9c15661c6d",
+      "bytes": 38112,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_overlapped.pyd",
+      "sha256": "b2dcaefadf6194783f24184fd074b83983091d46c6b50e88dc8a652a8569d614",
+      "bytes": 57568,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_queue.pyd",
+      "sha256": "aa1bc394ac6ed619b2525e631665431e9fbd798cd7d8374755efed9c3d325539",
+      "bytes": 35552,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_socket.pyd",
+      "sha256": "03ac131ec3fa4c550d36fa7c5cad3601cbe6c8f18e1a65b9bd8a65ce1131f9e1",
+      "bytes": 86752,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "IPHLPAPI.DLL",
+        "KERNEL32.dll",
+        "RPCRT4.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_sqlite3.pyd",
+      "sha256": "721707b1a66b51e2c1a3be964f4d5d0c6eb89dc6671b8ea121a10d46f5041338",
+      "bytes": 131296,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll",
+        "sqlite3.dll"
+      ],
+      "component": "SQLite (PSF CPython)",
+      "observed_version": "3.50.4",
+      "license": "Public domain",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_ssl.pyd",
+      "sha256": "74bfe7a396737cf5910cf4a789d9cf4263ba6ba93c994ce8d5e2f61fa972097d",
+      "bytes": 190688,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "CRYPT32.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libcrypto-3.dll",
+        "libssl-3.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_uuid.pyd",
+      "sha256": "0d7589ac0965d1ad7b19bcdfddc726eefa5896aafa6702d68dc9ca6cd58820dc",
+      "bytes": 27872,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "RPCRT4.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/_wmi.pyd",
+      "sha256": "927aab8eef564d2dee1bbcf8e11f488789f664eafb4a0d2aacd99e224be2f10a",
+      "bytes": 39648,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "OLEAUT32.dll",
+        "PROPSYS.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "ole32.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/charset_normalizer/cd.cp313-win_amd64.pyd",
+      "sha256": "045ae2cee2aae7b46fc54e4a182d1a2631424309cf83e47cec52e0b5fef05526",
+      "bytes": 119296,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "charset-normalizer",
+      "observed_version": "3.5.3",
+      "license": "MIT",
+      "origin": [
+        "https://files.pythonhosted.org/packages/6c/53/c56cbbee8fc51fef0a8e775488c4ef5205047a190ad850c43ad4b2ae7b35/charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "charset-normalizer",
+          "version": "3.5.3",
+          "member": "charset_normalizer/cd.cp313-win_amd64.pyd",
+          "wheel": "charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/6c/53/c56cbbee8fc51fef0a8e775488c4ef5205047a190ad850c43ad4b2ae7b35/charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl",
+          "sha256": "cb18428af7399e0a6f7e3b45f110d57a1a47cf07fd4b3ce50e2366d99a38959a"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/charset_normalizer/md.cp313-win_amd64.pyd",
+      "sha256": "80039f296755d3d44880200862d60ddd3a6de19085493a4f479831bda0d7d270",
+      "bytes": 211456,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "charset-normalizer",
+      "observed_version": "3.5.3",
+      "license": "MIT",
+      "origin": [
+        "https://files.pythonhosted.org/packages/6c/53/c56cbbee8fc51fef0a8e775488c4ef5205047a190ad850c43ad4b2ae7b35/charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "charset-normalizer",
+          "version": "3.5.3",
+          "member": "charset_normalizer/md.cp313-win_amd64.pyd",
+          "wheel": "charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/6c/53/c56cbbee8fc51fef0a8e775488c4ef5205047a190ad850c43ad4b2ae7b35/charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl",
+          "sha256": "cb18428af7399e0a6f7e3b45f110d57a1a47cf07fd4b3ce50e2366d99a38959a"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/cv2/cv2.pyd",
+      "sha256": "42a68e5dc8779ebc7413f5b7c13d5d5e7cd908ba91e151984fa20ec76ef97e82",
+      "bytes": 90479616,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "ADVAPI32.dll",
+        "COMDLG32.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "MF.dll",
+        "MFPlat.DLL",
+        "MFReadWrite.dll",
+        "OLEAUT32.dll",
+        "SHLWAPI.dll",
+        "USER32.dll",
+        "d3d11.dll",
+        "dxgi.dll",
+        "ole32.dll",
+        "python3.dll"
+      ],
+      "component": "opencv-python",
+      "observed_version": "5.1.0.95",
+      "license": "Apache 2.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/b2/40/e8c3938d34f22e629a7c599482360b1cadebc22b3c5b25bbbdccded52624/opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "opencv-python",
+          "version": "5.1.0.95",
+          "member": "cv2/cv2.pyd",
+          "wheel": "opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/b2/40/e8c3938d34f22e629a7c599482360b1cadebc22b3c5b25bbbdccded52624/opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+          "sha256": "ab505983b1c1e21e89b5c43bf59cccc805b8aa7981f4385a17812efa63ceccb9"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/cv2/opencv_videoio_ffmpeg510_64.dll",
+      "sha256": "939bb62c07dd6884fef14d31bd423aee1be8f6a08cac599593b73540b8e3c326",
+      "bytes": 41171968,
+      "machine": "0x8664",
+      "version_resource": {
+        "FileVersion": "2026.10.0",
+        "ProductName": "OpenCV FFmpeg wrapper",
+        "ProductVersion": "2026.10.0"
+      },
+      "imports": [
+        "AVICAP32.dll",
+        "CRYPT32.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "OLEAUT32.dll",
+        "SHLWAPI.dll",
+        "Secur32.dll",
+        "USER32.dll",
+        "WS2_32.dll",
+        "bcrypt.dll",
+        "msvcrt.dll",
+        "ncrypt.dll",
+        "ole32.dll"
+      ],
+      "component": "OpenCV FFmpeg wrapper",
+      "observed_version": "FFmpeg 9.0.2 / wrapper 2026.10.0",
+      "license": "LGPL-2.1-or-later plus OpenCV wrapper and libvpx/AOM/OpenH264 notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/b2/40/e8c3938d34f22e629a7c599482360b1cadebc22b3c5b25bbbdccded52624/opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "opencv-python",
+          "version": "5.1.0.95",
+          "member": "cv2/opencv_videoio_ffmpeg510_64.dll",
+          "wheel": "opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/b2/40/e8c3938d34f22e629a7c599482360b1cadebc22b3c5b25bbbdccded52624/opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl",
+          "sha256": "ab505983b1c1e21e89b5c43bf59cccc805b8aa7981f4385a17812efa63ceccb9"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/DragonLensUpdater.exe",
+      "sha256": "e84d2ca0c8142bdab2c562c7ed6482890f51f586307d45a64691cdf45f441a1d",
+      "bytes": 7632321,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "ADVAPI32.dll",
+        "COMCTL32.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "USER32.dll"
+      ],
+      "component": "DragonLens executable / PyInstaller bootloader",
+      "observed_version": "2.5.0-beta / PyInstaller 6.22.3",
+      "license": "MIT original application; GPL-2.0-or-later WITH PyInstaller bootloader exception",
+      "origin": [
+        "https://github.com/RomanBalazs/dragon_lens",
+        "https://pypi.org/project/pyinstaller/6.22.3/"
+      ],
+      "distribution_status": "LOCAL_OFFICIAL_ENVIRONMENT_BUILD",
+      "evidence": [
+        "Current verified PSF build; verification-summary.json; bounded journal retry source and offline/frozen proofs"
+      ]
+    },
+    {
+      "binary": "_internal/dxcam/processor/_numpy_kernels.cp313-win_amd64.pyd",
+      "sha256": "218ddb4cac0f07b7b3a8f2b38f6864891827b5bd0409802b762be11e60ac4bb1",
+      "bytes": 201728,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCOMP140.DLL",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "dxcam",
+      "observed_version": "0.3.0",
+      "license": "MIT",
+      "origin": [
+        "https://files.pythonhosted.org/packages/32/a0/f4c321b068cc1eb20aa56cd531c5cb449370d77b115075d9828853da8a05/dxcam-0.3.0-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "dxcam",
+          "version": "0.3.0",
+          "member": "dxcam/processor/_numpy_kernels.cp313-win_amd64.pyd",
+          "wheel": "dxcam-0.3.0-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/32/a0/f4c321b068cc1eb20aa56cd531c5cb449370d77b115075d9828853da8a05/dxcam-0.3.0-cp313-cp313-win_amd64.whl",
+          "sha256": "d3de4d64e6d85a4c3c5b869dd35eba82d4784e5b6c4b1703e0cb09da14be9575"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/libcrypto-3.dll",
+      "sha256": "75495fe0e079ab00d49be740d3c710a0b94e3f74f9648cb7cc9f768fc7f52319",
+      "bytes": 6021880,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The OpenSSL Project, https://www.openssl.org/",
+        "FileVersion": "3.5.9",
+        "ProductName": "The OpenSSL Toolkit",
+        "ProductVersion": "3.5.9",
+        "LegalCopyright": "Copyright 1998-2026 The OpenSSL Authors. All rights reserved."
+      },
+      "imports": [
+        "ADVAPI32.dll",
+        "CRYPT32.dll",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "component": "OpenSSL (PSF CPython)",
+      "observed_version": "3.5.9",
+      "license": "Apache-2.0",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/libffi-8.dll",
+      "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+      "bytes": 39696,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ],
+      "component": "libffi (PSF CPython)",
+      "observed_version": "3.4.4",
+      "license": "MIT",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/libssl-3.dll",
+      "sha256": "8957182a9c385bfd9f3f790921de2ddc614cf91f99edbed4e9e5446a46504e32",
+      "bytes": 1308920,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The OpenSSL Project, https://www.openssl.org/",
+        "FileVersion": "3.5.9",
+        "ProductName": "The OpenSSL Toolkit",
+        "ProductVersion": "3.5.9",
+        "LegalCopyright": "Copyright 1998-2026 The OpenSSL Authors. All rights reserved."
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libcrypto-3.dll"
+      ],
+      "component": "OpenSSL (PSF CPython)",
+      "observed_version": "3.5.9",
+      "license": "Apache-2.0",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/numpy/_core/_multiarray_tests.cp313-win_amd64.pyd",
+      "sha256": "3909b6a13ef3721f3f21c905ae64d00ee0a6da683d2e25ed21d4bc09976416cd",
+      "bytes": 66048,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/_core/_multiarray_tests.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/_core/_multiarray_umath.cp313-win_amd64.pyd",
+      "sha256": "df630f519098fed8dfdf9d32526cbb70c28660276464beef19e1f135a81aa39f",
+      "bytes": 3854336,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "VERIFIED_VENDOR_WHEEL_WITH_RECORDED_MSVCP_IMPORT_NORMALIZATION",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/_core/_multiarray_umath.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ],
+      "binary_modification": {
+        "file": "_internal/numpy/_core/_multiarray_umath.cp313-win_amd64.pyd",
+        "original_sha256": "805826b69bb6ed2cf56487c71da572e79767eec7ea97703bc2f00e376bfdd532",
+        "sha256": "df630f519098fed8dfdf9d32526cbb70c28660276464beef19e1f135a81aa39f",
+        "imports": [
+          {
+            "before": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+            "after": "MSVCP140.dll",
+            "offset": 3844612,
+            "original_bytes": 46
+          }
+        ],
+        "checksum_offset": 376
+      },
+      "evidence": [
+        "native-import-remediation.json",
+        "scripts/build_policy.py"
+      ]
+    },
+    {
+      "binary": "_internal/numpy/fft/_pocketfft_umath.cp313-win_amd64.pyd",
+      "sha256": "4378290c49acd56f0f38da9aceacb54a706243fac956c95f967f8548cb76bab5",
+      "bytes": 276480,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "VERIFIED_VENDOR_WHEEL_WITH_RECORDED_MSVCP_IMPORT_NORMALIZATION",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/fft/_pocketfft_umath.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ],
+      "binary_modification": {
+        "file": "_internal/numpy/fft/_pocketfft_umath.cp313-win_amd64.pyd",
+        "original_sha256": "eb8401b7f314533b756c2603f6aad74e7378e4fcfa5c63b44e9b0b57687e4c61",
+        "sha256": "4378290c49acd56f0f38da9aceacb54a706243fac956c95f967f8548cb76bab5",
+        "imports": [
+          {
+            "before": "msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll",
+            "after": "MSVCP140.dll",
+            "offset": 270596,
+            "original_bytes": 46
+          }
+        ],
+        "checksum_offset": 336
+      },
+      "evidence": [
+        "native-import-remediation.json",
+        "scripts/build_policy.py"
+      ]
+    },
+    {
+      "binary": "_internal/numpy/linalg/_umath_linalg.cp313-win_amd64.pyd",
+      "sha256": "d7075f42ac0317373e27593b8b7163101564da56d5633de1cc12923e80df6774",
+      "bytes": 112640,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/linalg/_umath_linalg.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/random/_bounded_integers.cp313-win_amd64.pyd",
+      "sha256": "3f86cc0108765d149ac0573a9878d02a01087a8606ccb691fcab6e8586799ca8",
+      "bytes": 208896,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/random/_bounded_integers.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/random/_common.cp313-win_amd64.pyd",
+      "sha256": "2547eee38c6aeac51af316d7f930dc69b955be085d3172db3255d114ae20d782",
+      "bytes": 176640,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/random/_common.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/random/_generator.cp313-win_amd64.pyd",
+      "sha256": "d66e79086c64c5200fa6c1d2f9340f5126646c43f87289dbe7582c0a78544dc4",
+      "bytes": 623104,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/random/_generator.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/random/_mt19937.cp313-win_amd64.pyd",
+      "sha256": "ad58618a0b6d8ef560ee54137604967ff64ad2cace488741b075e363071e5e65",
+      "bytes": 92672,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/random/_mt19937.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/random/_pcg64.cp313-win_amd64.pyd",
+      "sha256": "144158bc41e6d3af6020d1cc9e70ac0b3978cb908b5db94842fbe18a845e4db6",
+      "bytes": 103936,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/random/_pcg64.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/random/_philox.cp313-win_amd64.pyd",
+      "sha256": "dd84df245f905683b544fc2d0fbafc3e5558f7427c59b00ad6686d927934cbca",
+      "bytes": 92672,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/random/_philox.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/random/_sfc64.cp313-win_amd64.pyd",
+      "sha256": "163efaa3161963a460ffe88395cf581992d2969845f4137218b53f35433c3c3e",
+      "bytes": 62976,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/random/_sfc64.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/random/bit_generator.cp313-win_amd64.pyd",
+      "sha256": "3532a0673205fababc63191249a0c923e71b5b7bd424e152b9f7f0fc827d5c28",
+      "bytes": 172544,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/random/bit_generator.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy/random/mtrand.cp313-win_amd64.pyd",
+      "sha256": "6fcd34b7298927669114eac2d1954c421c02ae3e40ab6336c468b7bb697d18eb",
+      "bytes": 521216,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "numpy",
+      "observed_version": "2.5.5",
+      "license": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy/random/mtrand.cp313-win_amd64.pyd",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+      "sha256": "4e39871015dc1470c682dc512497ee22cc0dd189fc35aac1d6767605843f2a7a",
+      "bytes": 20589568,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "api-ms-win-crt-conio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "component": "OpenBLAS with compiler runtimes",
+      "observed_version": "0.3.34.237.2",
+      "license": "Vendor BSD/LAPACK and GPL-3.0 WITH GCC-exception-3.1 notices; see static inventory",
+      "origin": [
+        "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "numpy",
+          "version": "2.5.5",
+          "member": "numpy.libs/libscipy_openblas64_-4e39871015dc1470c682dc512497ee22.dll",
+          "wheel": "numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/45/74/bb9161943fb65caf24e4bb04c788f5c7815e6cb78ac595e7f46781033c82/numpy-2.5.5-cp313-cp313-win_amd64.whl",
+          "sha256": "e0608d1585557b68dcb6a70a41654f7536567960afad79d91752d2863b242b68"
+        }
+      ],
+      "evidence": [
+        "openblas-vendor-provenance.json"
+      ]
+    },
+    {
+      "binary": "_internal/PIL/_avif.cp313-win_amd64.pyd",
+      "sha256": "6c6e5d33db5ecd8a28252103c97ac7867d376371875b6baa609947d8e778022a",
+      "bytes": 7890944,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "pillow",
+      "observed_version": "13.0.0",
+      "license": "MIT-CMU",
+      "origin": [
+        "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "pillow",
+          "version": "13.0.0",
+          "member": "PIL/_avif.cp313-win_amd64.pyd",
+          "wheel": "pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PIL/_imaging.cp313-win_amd64.pyd",
+      "sha256": "832167d2ecd950dc2382a9866e346d5886262bc8790bbf24613f56ad19d52f82",
+      "bytes": 2662400,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "pillow",
+      "observed_version": "13.0.0",
+      "license": "MIT-CMU",
+      "origin": [
+        "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "pillow",
+          "version": "13.0.0",
+          "member": "PIL/_imaging.cp313-win_amd64.pyd",
+          "wheel": "pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PIL/_imagingcms.cp313-win_amd64.pyd",
+      "sha256": "4ab7b14029ea0a6bdb7f94b069ad3399d53fd192aaeed7460fbabba61d065b76",
+      "bytes": 275456,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "pillow",
+      "observed_version": "13.0.0",
+      "license": "MIT-CMU",
+      "origin": [
+        "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "pillow",
+          "version": "13.0.0",
+          "member": "PIL/_imagingcms.cp313-win_amd64.pyd",
+          "wheel": "pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PIL/_imagingtk.cp313-win_amd64.pyd",
+      "sha256": "a7af2e099caae412470919646d5d1cf36566fbed697c4cd44e926029dd2c4ccf",
+      "bytes": 14336,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "PSAPI.DLL",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "pillow",
+      "observed_version": "13.0.0",
+      "license": "MIT-CMU",
+      "origin": [
+        "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "pillow",
+          "version": "13.0.0",
+          "member": "PIL/_imagingtk.cp313-win_amd64.pyd",
+          "wheel": "pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PIL/_webp.cp313-win_amd64.pyd",
+      "sha256": "77ec2f34c0a33151c7b020dfc987163678e1e3428508117ca8cbc68dfb2af2b1",
+      "bytes": 415744,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "pillow",
+      "observed_version": "13.0.0",
+      "license": "MIT-CMU",
+      "origin": [
+        "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "pillow",
+          "version": "13.0.0",
+          "member": "PIL/_webp.cp313-win_amd64.pyd",
+          "wheel": "pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/d7/ed/1b16fb66a37e1b9e41370b93b2c614c7da761a5b2a41dc333f7af4639962/pillow-13.0.0-cp313-cp313-win_amd64.whl",
+          "sha256": "9dda0788a9932776a75d8bcc020076edc308ce2508b51f6739a45e3158b3fc42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/psutil/_psutil_windows.pyd",
+      "sha256": "0035450801bd7d938e9e146c5ec28e619cb5a5f4a18cdc53ac7e9734c7f94f78",
+      "bytes": 70656,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "ADVAPI32.dll",
+        "IPHLPAPI.DLL",
+        "KERNEL32.dll",
+        "POWRPROF.dll",
+        "PSAPI.DLL",
+        "SHELL32.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "pdh.dll",
+        "python3.dll"
+      ],
+      "component": "psutil",
+      "observed_version": "7.2.2",
+      "license": "BSD-3-Clause",
+      "origin": [
+        "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "psutil",
+          "version": "7.2.2",
+          "member": "psutil/_psutil_windows.pyd",
+          "wheel": "psutil-7.2.2-cp37-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl",
+          "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/pyexpat.pyd",
+      "sha256": "4095f444c5d0fe9d24c1a46a8630459f8488c5392dc82be9af67f4045ea9c368",
+      "bytes": 200416,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/opengl32sw.dll",
+      "sha256": "18aedc7a4b610f53bcc7b7a5c5ed9293c7e86f030e3273ad54ed3bb1ebd36702",
+      "bytes": 20639544,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "ADVAPI32.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "SHELL32.dll",
+        "USER32.dll",
+        "imagehlp.dll"
+      ],
+      "component": "Mesa llvmpipe / LLVM",
+      "observed_version": "Mesa 11.2.2 / LLVM 3.6.2",
+      "license": "MIT and LLVM/NCSA/file-specific permissive notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/opengl32sw.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/generic/qtuiotouchplugin.dll",
+      "sha256": "8565656807db29cfb6170e6803181f24e0bed3aa1b14684d29694e375cc5ee96",
+      "bytes": 102712,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "Qt6Network.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/generic/qtuiotouchplugin.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/iconengines/qsvgicon.dll",
+      "sha256": "f9e21af351bd5d5629bc00e8e3796b552eca92d1a9645438c865b9c53af1714f",
+      "bytes": 72504,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "Qt6Svg.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt SVG",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/iconengines/qsvgicon.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/imageformats/qgif.dll",
+      "sha256": "77782de4aa4f7b75a7cc4d3f24aee49da935c312ea13d25f4cda3a98d180145c",
+      "bytes": 48440,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/imageformats/qgif.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/imageformats/qicns.dll",
+      "sha256": "93e2e588cd1036af3c6300b539d648b3825625788e59a3f0f1863d9901c9759f",
+      "bytes": 56632,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt ImageFormats",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/imageformats/qicns.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/imageformats/qico.dll",
+      "sha256": "a0e4d0d0319e075f6cc5f774084bf390f7af83600f38685c6bc9c407681cc22c",
+      "bytes": 47416,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/imageformats/qico.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/imageformats/qjpeg.dll",
+      "sha256": "dd42bdcd229744a9515db82ba9a802c74b6589cc508c3e85fb30f06ba24b9da6",
+      "bytes": 592696,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/imageformats/qjpeg.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/imageformats/qsvg.dll",
+      "sha256": "b63f97ed0ae60aa5bc332c37e429c1f31154e1eee358352b2c49598c5269843b",
+      "bytes": 40248,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "Qt6Svg.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt SVG",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/imageformats/qsvg.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/imageformats/qtga.dll",
+      "sha256": "ce95aa019d940533341b4f08a10ddd3b0393162678c47904251da77aeadfd34e",
+      "bytes": 39224,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/imageformats/qtga.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/imageformats/qtiff.dll",
+      "sha256": "ce696a2dd2e57b8852f7d01834725f54a4d0be66c3d2c491df60fd907fece907",
+      "bytes": 991032,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "component": "Qt ImageFormats",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/imageformats/qtiff.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/imageformats/qwbmp.dll",
+      "sha256": "e118243bd3528aa5fe6378a8839abe0efc200e891af06ee369b97b2ff239b89c",
+      "bytes": 36664,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt ImageFormats",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/imageformats/qwbmp.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/imageformats/qwebp.dll",
+      "sha256": "02ae5555b688f78aade5cedcd66c646b73d519460c008c23e75ad408bd152668",
+      "bytes": 566072,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "component": "Qt ImageFormats",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/imageformats/qwebp.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/platforms/qdirect2d.dll",
+      "sha256": "18213464be5a5a1d39af6a2c876ce21a6bb6a634c814651d09f0ef7e4719edc2",
+      "bytes": 1082168,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "ADVAPI32.dll",
+        "COMDLG32.dll",
+        "DWrite.dll",
+        "GDI32.dll",
+        "IMM32.dll",
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "OLEAUT32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "SETUPAPI.dll",
+        "SHELL32.dll",
+        "SHLWAPI.dll",
+        "UIAutomationCore.DLL",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "VERSION.dll",
+        "WINMM.dll",
+        "WTSAPI32.dll",
+        "api-ms-win-core-winrt-error-l1-1-1.dll",
+        "api-ms-win-core-winrt-l1-1-0.dll",
+        "api-ms-win-core-winrt-string-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-shcore-scaling-l1-1-1.dll",
+        "d2d1.dll",
+        "d3d11.dll",
+        "d3d9.dll",
+        "dwmapi.dll",
+        "mscms.dll",
+        "ole32.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/platforms/qdirect2d.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/platforms/qminimal.dll",
+      "sha256": "c9025bc5f4653c5aadac87f06ab391763e82adf792f6759c6027a78a5efcaf5c",
+      "bytes": 62264,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/platforms/qminimal.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/platforms/qoffscreen.dll",
+      "sha256": "d24ef380ab0882d39f21539dcf57ab4213875a6fc658a53012f2d2fd275c6f69",
+      "bytes": 111928,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/platforms/qoffscreen.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/platforms/qwindows.dll",
+      "sha256": "ddd5cf6a96f058cfafcbc901ddeb5df010d755f0716beacfb557f8b27b733afe",
+      "bytes": 1001784,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "ADVAPI32.dll",
+        "COMDLG32.dll",
+        "GDI32.dll",
+        "IMM32.dll",
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "OLEAUT32.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "SETUPAPI.dll",
+        "SHELL32.dll",
+        "SHLWAPI.dll",
+        "UIAutomationCore.DLL",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "WINMM.dll",
+        "WTSAPI32.dll",
+        "api-ms-win-core-winrt-error-l1-1-1.dll",
+        "api-ms-win-core-winrt-l1-1-0.dll",
+        "api-ms-win-core-winrt-string-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-shcore-scaling-l1-1-1.dll",
+        "d3d9.dll",
+        "dwmapi.dll",
+        "mscms.dll",
+        "ole32.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/platforms/qwindows.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/plugins/styles/qmodernwindowsstyle.dll",
+      "sha256": "74d4c47b56a942afb3723bb105900501bb8f91a46a8b592fa722cc4fdb2ce9bf",
+      "bytes": 241464,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "Qt6Widgets.dll",
+        "USER32.dll",
+        "UxTheme.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "dwmapi.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/plugins/styles/qmodernwindowsstyle.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/pyside6.abi3.dll",
+      "sha256": "d5b87ccb0a7c305854bd120242b0a75002d0b50a35532d0f6171e4ed0f3cc82a",
+      "bytes": 262968,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "Qt6Core.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python3.dll",
+        "shiboken6.abi3.dll"
+      ],
+      "component": "PySide6 Essentials",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected); upstream also offers GPL/commercial alternatives",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/pyside6.abi3.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/Qt6Core.dll",
+      "sha256": "f57ed38afd95d0306cca9d88d997f639f70c7628a4f1f064eae291d579487121",
+      "bytes": 10472760,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "ADVAPI32.dll",
+        "AUTHZ.dll",
+        "KERNEL32.dll",
+        "MPR.dll",
+        "MSVCP140.dll",
+        "MSVCP140_1.dll",
+        "NETAPI32.dll",
+        "OLEAUT32.dll",
+        "SHELL32.dll",
+        "USER32.dll",
+        "USERENV.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "VERSION.dll",
+        "WINMM.dll",
+        "WS2_32.dll",
+        "api-ms-win-core-synch-l1-2-0.dll",
+        "api-ms-win-core-winrt-error-l1-1-1.dll",
+        "api-ms-win-core-winrt-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "icuuc.dll",
+        "ntdll.dll",
+        "ole32.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/Qt6Core.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/Qt6Gui.dll",
+      "sha256": "abd20026e190e8cc69667d1bea042db05cd353cc05e7da74b063c20b7da3f6cd",
+      "bytes": 9683256,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "DWrite.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "MSVCP140_1.dll",
+        "MSVCP140_2.dll",
+        "Qt6Core.dll",
+        "SHELL32.dll",
+        "USER32.dll",
+        "UxTheme.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "d3d11.dll",
+        "d3d12.dll",
+        "dxgi.dll",
+        "ole32.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/Qt6Gui.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/Qt6Network.dll",
+      "sha256": "1c7c393b264ae78f4dee211656377a086c4be714bf768d3135f94f11c1d0be61",
+      "bytes": 1780536,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "ADVAPI32.dll",
+        "DNSAPI.dll",
+        "IPHLPAPI.DLL",
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "MSVCP140_1.dll",
+        "Qt6Core.dll",
+        "Secur32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "WINHTTP.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/Qt6Network.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/Qt6Svg.dll",
+      "sha256": "8f1de5b28aab1eedb415c751c81f9cfaa2804242868c0ceea5f3fdb4b2babca4",
+      "bytes": 608056,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "Qt SVG",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/Qt6Svg.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/Qt6Widgets.dll",
+      "sha256": "2f62cbe2869fff4e20df7369c2786e1ec7ec290d5a63d1371b7f70cf06909c3f",
+      "bytes": 6520120,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Qt Company Ltd.",
+        "FileVersion": "6.12.0.0",
+        "LegalCopyright": "Copyright (C) The Qt Company Ltd. and other contributors.",
+        "ProductName": "Qt6",
+        "ProductVersion": "6.12.0.0"
+      },
+      "imports": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "MSVCP140_1.dll",
+        "Qt6Core.dll",
+        "Qt6Gui.dll",
+        "USER32.dll",
+        "UxTheme.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "dwmapi.dll"
+      ],
+      "component": "Qt Base",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected) AND applicable Qt third-party notices",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/Qt6Widgets.dll",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/QtCore.pyd",
+      "sha256": "6486f6f0a2fec42fc8c652c0b76bb3ad0d44eaccad9c72e577116a075681eebb",
+      "bytes": 3521336,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "Qt6Core.dll",
+        "pyside6.abi3.dll",
+        "python3.dll",
+        "shiboken6.abi3.dll"
+      ],
+      "component": "PySide6 Essentials",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected); upstream also offers GPL/commercial alternatives",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/QtCore.pyd",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/QtGui.pyd",
+      "sha256": "9ac544d1bcf8a26c408c63090d05506f8382d5378ee3a204e29a3ac5449c5b2b",
+      "bytes": 3936056,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "Qt6Gui.dll",
+        "pyside6.abi3.dll",
+        "python3.dll",
+        "shiboken6.abi3.dll"
+      ],
+      "component": "PySide6 Essentials",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected); upstream also offers GPL/commercial alternatives",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/QtGui.pyd",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/PySide6/QtWidgets.pyd",
+      "sha256": "a8e323e56a93c1a8a70981c36a409c0a2546e7a08da5be8ca4e03dfd27febc2a",
+      "bytes": 4911416,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "Qt6Widgets.dll",
+        "pyside6.abi3.dll"
+      ],
+      "component": "PySide6 Essentials",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected); upstream also offers GPL/commercial alternatives",
+      "origin": [
+        "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PySide6_Essentials",
+          "version": "6.12.0",
+          "member": "PySide6/QtWidgets.pyd",
+          "wheel": "pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/03/61/9a7e32a37b224f68506785bfb0f288d516098ec71681782d72b695a6c95d/pyside6_essentials-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "c9a95102aa23c1f86516a30d5a9be37552d324eee7e567eb7508973f1218cb42"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/python3.dll",
+      "sha256": "a45d898ba8b796f1883fc2fcd55e4736163dfb7cea825d52e3477f1957dfb45a",
+      "bytes": 72416,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/python313.dll",
+      "sha256": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb",
+      "bytes": 6142688,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "ADVAPI32.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VERSION.dll",
+        "WS2_32.dll",
+        "api-ms-win-core-path-l1-1-0.dll",
+        "api-ms-win-crt-conio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-process-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "bcrypt.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/select.pyd",
+      "sha256": "f2b8f6008d9e8697700b73fd645a76d83e096e8214a6e31e644de32f56122f6a",
+      "bytes": 32992,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/shiboken6/Shiboken.pyd",
+      "sha256": "8ccf415b2cefb5b6462504581ab1993fb41afe04e415931d8a72049f1c79b267",
+      "bytes": 33080,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python3.dll",
+        "shiboken6.abi3.dll"
+      ],
+      "component": "Shiboken6",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected); upstream also offers GPL/commercial alternatives",
+      "origin": [
+        "https://files.pythonhosted.org/packages/2a/b6/bee97e7a2edeab72aafabb46ee5adc939790a638d107860b4cad7a20e407/shiboken6-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "shiboken6",
+          "version": "6.12.0",
+          "member": "shiboken6/Shiboken.pyd",
+          "wheel": "shiboken6-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/2a/b6/bee97e7a2edeab72aafabb46ee5adc939790a638d107860b4cad7a20e407/shiboken6-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "a1906cb8116869178c64b6bab52623bbc8b4ceed7b30bfc3c9aa0f6e67f6438e"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/shiboken6/shiboken6.abi3.dll",
+      "sha256": "07c318c02be5a3a9f1475f5a2d0cd438f4d4ea3288c28e2e10bc5ebbbec8de86",
+      "bytes": 399672,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python3.dll"
+      ],
+      "component": "Shiboken6",
+      "observed_version": "6.12.0",
+      "license": "LGPL-3.0-only (selected); upstream also offers GPL/commercial alternatives",
+      "origin": [
+        "https://files.pythonhosted.org/packages/2a/b6/bee97e7a2edeab72aafabb46ee5adc939790a638d107860b4cad7a20e407/shiboken6-6.12.0-cp310-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "shiboken6",
+          "version": "6.12.0",
+          "member": "shiboken6/shiboken6.abi3.dll",
+          "wheel": "shiboken6-6.12.0-cp310-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/2a/b6/bee97e7a2edeab72aafabb46ee5adc939790a638d107860b4cad7a20e407/shiboken6-6.12.0-cp310-abi3-win_amd64.whl",
+          "sha256": "a1906cb8116869178c64b6bab52623bbc8b4ceed7b30bfc3c9aa0f6e67f6438e"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/sqlite3.dll",
+      "sha256": "9044e1dea980cd0514dc2e266e039320e35b00c6326fd2c2d14c6b3301c8518d",
+      "bytes": 1584864,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "SQLite3",
+        "FileVersion": "3.50.4.0",
+        "LegalCopyright": "Unspecified",
+        "ProductName": "SQLite3",
+        "ProductVersion": "3.50.4.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "component": "SQLite (PSF CPython)",
+      "observed_version": "3.50.4",
+      "license": "Public domain",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/unicodedata.pyd",
+      "sha256": "541f46cf1ab49239b008a563eee6762086c7288f64631cb5cf59451cf22fc70c",
+      "bytes": 712416,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "_internal/windows_capture/windows_capture.pyd",
+      "sha256": "9464e5a6a05e980418eeab6b3a774441b4c737ba6bd596ff0d1eead3e48bf7aa",
+      "bytes": 534016,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-core-synch-l1-2-0.dll",
+        "api-ms-win-core-winrt-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "bcryptprimitives.dll",
+        "combase.dll",
+        "coremessaging.dll",
+        "d3d11.dll",
+        "dwmapi.dll",
+        "kernel32.dll",
+        "ntdll.dll",
+        "ole32.dll",
+        "oleaut32.dll",
+        "python3.dll",
+        "user32.dll"
+      ],
+      "component": "windows-capture",
+      "observed_version": "2.0.1",
+      "license": "MIT",
+      "origin": [
+        "https://files.pythonhosted.org/packages/6c/02/cdb3c75e60863e94fbd53c2b3607e61af5d464a4f9301e45897fcb08dbfa/windows_capture-2.0.1-cp39-abi3-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "windows-capture",
+          "version": "2.0.1",
+          "member": "windows_capture/windows_capture.pyd",
+          "wheel": "windows_capture-2.0.1-cp39-abi3-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/6c/02/cdb3c75e60863e94fbd53c2b3607e61af5d464a4f9301e45897fcb08dbfa/windows_capture-2.0.1-cp39-abi3-win_amd64.whl",
+          "sha256": "209c2318e2168802b9afd1005e99499639e8835e71a1e188a3ddc77c7ccc3f04"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/winrt/_winrt.cp313-win_amd64.pyd",
+      "sha256": "68083f27e4181f9e83c2d4c351de16e5c7cdf14065e0113d7cad8d9a100874e6",
+      "bytes": 564224,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "OLEAUT32.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-core-com-l1-1-0.dll",
+        "api-ms-win-core-errorhandling-l1-1-0.dll",
+        "api-ms-win-core-fibers-l1-1-0.dll",
+        "api-ms-win-core-file-l1-1-0.dll",
+        "api-ms-win-core-handle-l1-1-0.dll",
+        "api-ms-win-core-heap-l1-1-0.dll",
+        "api-ms-win-core-interlocked-l1-1-0.dll",
+        "api-ms-win-core-libraryloader-l1-2-0.dll",
+        "api-ms-win-core-localization-l1-2-0.dll",
+        "api-ms-win-core-memory-l1-1-0.dll",
+        "api-ms-win-core-string-l1-1-0.dll",
+        "api-ms-win-core-synch-l1-1-0.dll",
+        "api-ms-win-core-timezone-l1-1-0.dll",
+        "api-ms-win-core-winrt-error-l1-1-1.dll",
+        "api-ms-win-core-winrt-l1-1-0.dll",
+        "api-ms-win-core-winrt-robuffer-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "winrt-runtime",
+      "observed_version": "4.2.1",
+      "license": "MIT",
+      "origin": [
+        "https://files.pythonhosted.org/packages/07/ee/3ad1571223a5c8c8f96e6fcbdecb5afbd4eb92e28825129571b30651029c/winrt_runtime-4.2.1-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "winrt-runtime",
+          "version": "4.2.1",
+          "member": "winrt/_winrt.cp313-win_amd64.pyd",
+          "wheel": "winrt_runtime-4.2.1-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/07/ee/3ad1571223a5c8c8f96e6fcbdecb5afbd4eb92e28825129571b30651029c/winrt_runtime-4.2.1-cp313-cp313-win_amd64.whl",
+          "sha256": "63c1105fd84c96e5db9757364333645d4f5cfe56907d40538a1bb3b19394c32c"
+        }
+      ]
+    },
+    {
+      "binary": "_internal/yaml/_yaml.cp313-win_amd64.pyd",
+      "sha256": "8b387cdcd88719896c4a5957bd51807f30418ddf645bc9ea8ef3a098fc9c0e71",
+      "bytes": 252416,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "PyYAML",
+      "observed_version": "6.0.4",
+      "license": "MIT",
+      "origin": [
+        "https://files.pythonhosted.org/packages/bd/09/e785d2a9d64de2449cc3aecaa03f1c34670d7a688dc00da7246a858b7e8f/pyyaml-6.0.4-cp313-cp313-win_amd64.whl"
+      ],
+      "distribution_status": "EXACT_PYPI_SHA256_VERIFIED_WHEEL_BYTES_MATCH",
+      "verified_wheel_artifacts": [
+        {
+          "package": "PyYAML",
+          "version": "6.0.4",
+          "member": "yaml/_yaml.cp313-win_amd64.pyd",
+          "wheel": "pyyaml-6.0.4-cp313-cp313-win_amd64.whl",
+          "url": "https://files.pythonhosted.org/packages/bd/09/e785d2a9d64de2449cc3aecaa03f1c34670d7a688dc00da7246a858b7e8f/pyyaml-6.0.4-cp313-cp313-win_amd64.whl",
+          "sha256": "0a3a351f04dc124f9357512bdb80ac37cd1750cf1371da33e7cbb96d80ac865f"
+        }
+      ]
+    },
+    {
+      "binary": "DragonLens.exe",
+      "sha256": "4d0767b3cbc40ac5c43df1fbc449624baa77878befbabc59e6c1896612b754a1",
+      "bytes": 8145618,
+      "machine": "0x8664",
+      "version_resource": {
+        "FileVersion": "2.5.0.0",
+        "ProductVersion": "2.5.0-beta",
+        "ProductName": "DragonLens",
+        "CompanyName": "Dragon989 Labs"
+      },
+      "imports": [
+        "ADVAPI32.dll",
+        "COMCTL32.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "USER32.dll"
+      ],
+      "component": "DragonLens executable / PyInstaller bootloader",
+      "observed_version": "2.5.0-beta / PyInstaller 6.22.3",
+      "license": "MIT original application; GPL-2.0-or-later WITH PyInstaller bootloader exception",
+      "origin": [
+        "https://github.com/RomanBalazs/dragon_lens",
+        "https://pypi.org/project/pyinstaller/6.22.3/"
+      ],
+      "distribution_status": "LOCAL_OFFICIAL_ENVIRONMENT_BUILD",
+      "evidence": [
+        "Current verified PSF build; verification-summary.json; bounded journal retry source and offline/frozen proofs"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/tesseract.exe",
+      "sha256": "51856908bb16167e0e41def6358fb0144a819d77f29abf49f38db7b8d8bfb72b",
+      "bytes": 48128,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "archive.dll",
+        "leptonica-1.84.1.dll",
+        "tesseract54.dll"
+      ],
+      "component": "Tesseract (UB source tag)",
+      "observed_version": "5.4.0 source tag 5.4.0.20240606",
+      "license": "Apache-2.0 original engine; linked OCR combination GPLv3",
+      "origin": [
+        "https://codeload.github.com/UB-Mannheim/tesseract/tar.gz/refs/tags/v5.4.0.20240606"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/archive.dll",
+      "sha256": "e8bb7d00160a0eef188ad641bbe87dc93694afc469e4ee580d29adce3dbfbd52",
+      "bytes": 718848,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "b2.dll",
+        "bcrypt.dll",
+        "bz2.dll",
+        "libexpat.dll",
+        "liblzma.dll",
+        "lz4.dll",
+        "zlib1.dll",
+        "zstd.dll"
+      ],
+      "component": "libarchive",
+      "observed_version": "3.7.4",
+      "license": "BSD-2-Clause and file-specific permissive terms",
+      "origin": [
+        "https://codeload.github.com/libarchive/libarchive/tar.gz/refs/tags/v3.7.4"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/b2.dll",
+      "sha256": "737ec01453922e5005c46815f9ff49ba1eec273a52fe9bc918618c0336008584",
+      "bytes": 37376,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ],
+      "component": "libb2",
+      "observed_version": "0.98.1",
+      "license": "CC0-1.0 and file-specific notices",
+      "origin": [
+        "https://github.com/BLAKE2/libb2/releases/download/v0.98.1/libb2-0.98.1.tar.gz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/bz2.dll",
+      "sha256": "55501dae737d50217d5628a76bf95d19cd84f46f895d1242987d27d87b1485ec",
+      "bytes": 76800,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "bzip2 library",
+      "observed_version": "1.0.8",
+      "license": "bzip2-1.0.6",
+      "origin": [
+        "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/deflate.dll",
+      "sha256": "7c93c0517d760a9c3c2286dfcba0243631ccd8c61ca3d16af8197e800b3183bf",
+      "bytes": 179712,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll"
+      ],
+      "component": "libdeflate",
+      "observed_version": "1.20",
+      "license": "MIT",
+      "origin": [
+        "https://codeload.github.com/ebiggers/libdeflate/tar.gz/refs/tags/v1.20"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/gif.dll",
+      "sha256": "33c8247fdafc109d206e6a370472ba8c48b3b9067cc2b171d70e85522e94a253",
+      "bytes": 36864,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "giflib",
+      "observed_version": "5.2.2",
+      "license": "MIT and ISC for original OpenBSD reallocarray file",
+      "origin": [
+        "Extracted unchanged from mingw-w64-giflib-5.2.2-1.src.tar.zst; see outer archive manifest"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/jbig.dll",
+      "sha256": "9e7466555660f594473ba069c2ed267be4f85fc9ae7bda5f074f2dd2c4017376",
+      "bytes": 58880,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ],
+      "component": "JBIG-KIT",
+      "observed_version": "2.1",
+      "license": "GPL-2.0-or-later; GPLv3-compatible route selected for combined OCR",
+      "origin": [
+        "https://www.cl.cam.ac.uk/~mgk25/jbigkit/download/jbigkit-2.1.tar.gz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/jpeg62.dll",
+      "sha256": "c3c4b62cb5a19b2ca146d3e0a1387e6dccba3bcfffb66809c24aec9420e8fb4b",
+      "bytes": 531456,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The libjpeg-turbo Project",
+        "FileVersion": "62,4,0,0",
+        "ProductVersion": "3.0.3",
+        "ProductName": "libjpeg-turbo",
+        "LegalCopyright": "Copyright \u00a9 1991-2024 The libjpeg-turbo Project and many others"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "libjpeg-turbo",
+      "observed_version": "3.0.3",
+      "license": "BSD-3-Clause AND IJG AND Zlib",
+      "origin": [
+        "https://codeload.github.com/libjpeg-turbo/libjpeg-turbo/tar.gz/refs/tags/3.0.3"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/leptonica-1.84.1.dll",
+      "sha256": "023f131afc2999be7e0941be7b593ef4c974937dc2509cbc3808026fe64244ae",
+      "bytes": 3066368,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "gif.dll",
+        "jpeg62.dll",
+        "libpng16.dll",
+        "libwebp.dll",
+        "libwebpmux.dll",
+        "openjp2.dll",
+        "tiff.dll",
+        "zlib1.dll"
+      ],
+      "component": "Leptonica",
+      "observed_version": "1.84.1",
+      "license": "BSD-2-Clause",
+      "origin": [
+        "https://codeload.github.com/DanBloomberg/leptonica/tar.gz/refs/tags/1.84.1"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/Lerc.dll",
+      "sha256": "5d06ab0845af4a7cfe68d60f52a33f87ed84afa1af1179587e0c115723f9fbcf",
+      "bytes": 550400,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ],
+      "component": "LERC",
+      "observed_version": "4.0.0",
+      "license": "Apache-2.0",
+      "origin": [
+        "https://codeload.github.com/Esri/lerc/tar.gz/refs/tags/v4.0.0"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/libexpat.dll",
+      "sha256": "ffac915bd587ba88b8a8db0b770e51da981d4554235d4586695902ea6e55e487",
+      "bytes": 158208,
+      "machine": "0x8664",
+      "version_resource": {
+        "FileVersion": "2.6.2.0",
+        "ProductVersion": "2.6.2.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "component": "Expat (OCR archive metadata)",
+      "observed_version": "2.6.2",
+      "license": "MIT",
+      "origin": [
+        "https://github.com/libexpat/libexpat/tree/R_2_6_2"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/liblzma.dll",
+      "sha256": "4d13fb165b3b6937cf4c8892b9c0b546a0a871e2c84159c851fed351d0b863a9",
+      "bytes": 187392,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The Tukaani Project <https://tukaani.org/>",
+        "FileVersion": "5.6.2",
+        "ProductName": "XZ Utils <https://tukaani.org/xz/>",
+        "ProductVersion": "5.6.2"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "XZ liblzma",
+      "observed_version": "5.6.2",
+      "license": "0BSD / public domain / original file-specific library terms",
+      "origin": [
+        "https://github.com/tukaani-project/xz/releases/download/v5.6.2/xz-5.6.2.tar.xz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/libpng16.dll",
+      "sha256": "1b288f3d38db4472fa3715e0d2afd517b27d45a16f9d4458e7f248ca1b9ddf5c",
+      "bytes": 209408,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "zlib1.dll"
+      ],
+      "component": "libpng + APNG",
+      "observed_version": "1.6.43 + pinned Mozilla APNG patch",
+      "license": "libpng-2.0 and original historical notices",
+      "origin": [
+        "https://downloads.sourceforge.net/sourceforge/libpng/libpng-1.6.43.tar.xz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/libsharpyuv.dll",
+      "sha256": "9130eba5baae8ed5a2ff846df1b909ec2eb6be64bfe98496158f18cbbd244b70",
+      "bytes": 25088,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ],
+      "component": "libwebp / SharpYUV",
+      "observed_version": "1.4.0",
+      "license": "BSD-3-Clause and original notices",
+      "origin": [
+        "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.4.0.tar.gz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/libwebp.dll",
+      "sha256": "b99c84563fedd760b20c988d5dcc2c856872a40b98a9a1355f640017b0025a23",
+      "bytes": 373248,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "libsharpyuv.dll"
+      ],
+      "component": "libwebp / SharpYUV",
+      "observed_version": "1.4.0",
+      "license": "BSD-3-Clause and original notices",
+      "origin": [
+        "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.4.0.tar.gz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/libwebpmux.dll",
+      "sha256": "43cf06708ca5bd6ad103017285369dc2f527305ba19defabf30b484d92aff93b",
+      "bytes": 41472,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "libwebp.dll"
+      ],
+      "component": "libwebp / SharpYUV",
+      "observed_version": "1.4.0",
+      "license": "BSD-3-Clause and original notices",
+      "origin": [
+        "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.4.0.tar.gz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/lz4.dll",
+      "sha256": "98516aa94b4d4bdda974ba6c6a3d200cd2a60e8e1d82d20bc3e153d8e5aeea67",
+      "bytes": 119808,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ],
+      "component": "LZ4 library",
+      "observed_version": "1.9.4",
+      "license": "BSD-2-Clause",
+      "origin": [
+        "https://codeload.github.com/lz4/lz4/tar.gz/refs/tags/v1.9.4"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/openjp2.dll",
+      "sha256": "5d5a2375b28251d87e3a8e41845b3f08c207e8fdc9582718563f5cdadb546236",
+      "bytes": 356864,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "OpenJPEG",
+      "observed_version": "2.5.2",
+      "license": "BSD-2-Clause",
+      "origin": [
+        "https://codeload.github.com/uclouvain/openjpeg/tar.gz/refs/tags/v2.5.2"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/tesseract54.dll",
+      "sha256": "61da297d18ed173ff923dd60e7d3a7d9c4fb5f4ce734ebbde9ced1f3b2a06a5e",
+      "bytes": 2744320,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "MSVCP140.dll",
+        "VCRUNTIME140.dll",
+        "VCRUNTIME140_1.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "archive.dll",
+        "leptonica-1.84.1.dll"
+      ],
+      "component": "Tesseract (UB source tag)",
+      "observed_version": "5.4.0 source tag 5.4.0.20240606",
+      "license": "Apache-2.0 original engine; linked OCR combination GPLv3",
+      "origin": [
+        "https://codeload.github.com/UB-Mannheim/tesseract/tar.gz/refs/tags/v5.4.0.20240606"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/tiff.dll",
+      "sha256": "0436ded3f270b439cefa8563240021dccdbcd9c2fa83d4f3b68b9368ab95f9b8",
+      "bytes": 493568,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "libtiff project",
+        "FileVersion": "4.6.0",
+        "LegalCopyright": "See LICENCE.md",
+        "ProductName": "LibTIFF",
+        "ProductVersion": "4.6.0"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "Lerc.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "deflate.dll",
+        "jbig.dll",
+        "jpeg62.dll",
+        "liblzma.dll",
+        "libwebp.dll",
+        "zlib1.dll",
+        "zstd.dll"
+      ],
+      "component": "libtiff",
+      "observed_version": "4.6.0",
+      "license": "libtiff permissive terms; linked JBIG combination subject to GPLv3",
+      "origin": [
+        "https://download.osgeo.org/libtiff/tiff-4.6.0.tar.gz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/zlib1.dll",
+      "sha256": "d84db740255917c76bb432e948c5b6086dbb71b29125adebf6d7eae856908c90",
+      "bytes": 84480,
+      "machine": "0x8664",
+      "version_resource": {
+        "FileVersion": "1.3.1",
+        "LegalCopyright": "(C) 1995-2022 Jean-loup Gailly & Mark Adler",
+        "ProductName": "zlib",
+        "ProductVersion": "1.3.1"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll"
+      ],
+      "component": "zlib",
+      "observed_version": "1.3.1",
+      "license": "Zlib",
+      "origin": [
+        "https://zlib.net/fossils/zlib-1.3.1.tar.gz"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "ocr-runtime.zip!/zstd.dll",
+      "sha256": "04151ec4a2dc0d8e80fb3de735520d05ba5e848025fc87376dc8f30508693b9d",
+      "bytes": 632320,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Meta Platforms, Inc.",
+        "FileVersion": "1.5.6",
+        "LegalCopyright": "Copyright (c) Meta Platforms, Inc. and affiliates.",
+        "ProductName": "Zstandard",
+        "ProductVersion": "1.5.6"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "component": "Zstandard",
+      "observed_version": "1.5.6",
+      "license": "BSD-3-Clause selected (upstream GPL alternative retained)",
+      "origin": [
+        "https://codeload.github.com/facebook/zstd/tar.gz/refs/tags/v1.5.6"
+      ],
+      "distribution_status": "PINNED_SOURCE_BUILT_AND_NATIVE_FORMAT_TESTED",
+      "evidence": [
+        "ocr-source-build-manifest.json",
+        "ocr-source-inputs.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/_bz2.pyd",
+      "sha256": "0adf0680f54eec173401230df0aa561aa188c7f4d40e5f2ba790d333c6057d8d",
+      "bytes": 86752,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/_ctypes.pyd",
+      "sha256": "487d9041455132d74ed26c0eae514675c31010a926db0cd6c6f391fcccc66c42",
+      "bytes": 134368,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "OLEAUT32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libffi-8.dll",
+        "ole32.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/_decimal.pyd",
+      "sha256": "7e8e5d026e22be2669b2ac6175fece6b7fbe2faf1e456fa4785130832d244955",
+      "bytes": 286432,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/_hashlib.pyd",
+      "sha256": "fc9075f3a836fdcbb826b541f4d1e9382d84c73f830f5f51f8ca3b9ccb9d42cb",
+      "bytes": 69344,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "libcrypto-3.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/_lzma.pyd",
+      "sha256": "09596ee41dadfabe006429f1cbb7505a3006daa80206ae2dd2d0d8d5936b6229",
+      "bytes": 159456,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/_socket.pyd",
+      "sha256": "03ac131ec3fa4c550d36fa7c5cad3601cbe6c8f18e1a65b9bd8a65ce1131f9e1",
+      "bytes": 86752,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "IPHLPAPI.DLL",
+        "KERNEL32.dll",
+        "RPCRT4.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/libcrypto-3.dll",
+      "sha256": "75495fe0e079ab00d49be740d3c710a0b94e3f74f9648cb7cc9f768fc7f52319",
+      "bytes": 6021880,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "The OpenSSL Project, https://www.openssl.org/",
+        "FileVersion": "3.5.9",
+        "ProductName": "The OpenSSL Toolkit",
+        "ProductVersion": "3.5.9",
+        "LegalCopyright": "Copyright 1998-2026 The OpenSSL Authors. All rights reserved."
+      },
+      "imports": [
+        "ADVAPI32.dll",
+        "CRYPT32.dll",
+        "KERNEL32.dll",
+        "USER32.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll"
+      ],
+      "component": "OpenSSL (PSF CPython)",
+      "observed_version": "3.5.9",
+      "license": "Apache-2.0",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/libffi-8.dll",
+      "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+      "bytes": 39696,
+      "machine": "0x8664",
+      "version_resource": {},
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll"
+      ],
+      "component": "libffi (PSF CPython)",
+      "observed_version": "3.4.4",
+      "license": "MIT",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/python313.dll",
+      "sha256": "26026530507a7389e7892ce130e7c1753b32a2df03ec3721d45ad8c1705d40eb",
+      "bytes": 6142688,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "ADVAPI32.dll",
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "VERSION.dll",
+        "WS2_32.dll",
+        "api-ms-win-core-path-l1-1-0.dll",
+        "api-ms-win-crt-conio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-process-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "bcrypt.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/select.pyd",
+      "sha256": "f2b8f6008d9e8697700b73fd645a76d83e096e8214a6e31e644de32f56122f6a",
+      "bytes": 32992,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "WS2_32.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    },
+    {
+      "binary": "DragonLensUpdater.exe!/unicodedata.pyd",
+      "sha256": "541f46cf1ab49239b008a563eee6762086c7288f64631cb5cf59451cf22fc70c",
+      "bytes": 712416,
+      "machine": "0x8664",
+      "version_resource": {
+        "CompanyName": "Python Software Foundation",
+        "FileVersion": "3.13.17",
+        "LegalCopyright": "Copyright \u00a9 2001-2024 Python Software Foundation. Copyright \u00a9 2000 BeOpen.com. Copyright \u00a9 1995-2001 CNRI. Copyright \u00a9 1991-1995 SMC.",
+        "ProductName": "Python",
+        "ProductVersion": "3.13.17"
+      },
+      "imports": [
+        "KERNEL32.dll",
+        "VCRUNTIME140.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "python313.dll"
+      ],
+      "component": "CPython",
+      "observed_version": "3.13.17",
+      "license": "PSF-2.0 and historical/file-specific notices",
+      "origin": [
+        "https://api.nuget.org/v3-flatcontainer/python/3.13.17/python.3.13.17.nupkg"
+      ],
+      "distribution_status": "EXACT_OFFICIAL_PSF_PACKAGE_BYTES_MATCH",
+      "evidence": [
+        "python-runtime-provenance.json",
+        "cpython-component-inventory.json"
+      ]
+    }
+  ]
+}

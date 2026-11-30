@@ -1,0 +1,35 @@
+name: Manual USER build (interactive runner review required)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  user-build:
+    # Full WGC/Windows OCR tests require a reviewed interactive Windows runner.
+    # Do not expose this self-hosted job to untrusted pull_request code.
+    runs-on: [self-hosted, Windows, X64, dragonlens-interactive]
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - shell: pwsh
+        run: |
+          $env:DRAGONLENS_ROOT = (Get-Location).Path
+          . ./scripts/f_env.ps1
+          # Preprovision the reviewed official PSF environment and source-built
+          # OCR bundle according to BUILDING.md. Never substitute an action or
+          # agent interpreter, or download the historical opaque OCR runtime.
+          if (-not $env:DRAGONLENS_PYTHON -or -not (Test-Path -LiteralPath $env:DRAGONLENS_PYTHON)) {
+            throw 'Set DRAGONLENS_PYTHON to the reviewed offline build venv interpreter'
+          }
+          $env:DRAGONLENS_DEV = '0'
+          & $env:DRAGONLENS_PYTHON scripts/build.py
+          exit $LASTEXITCODE
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: owner-review-user-candidate
+          path: |
+            release/DragonLens-*-Windows-x64.zip
+            release/SHA256SUMS.txt
+          if-no-files-found: error
+          retention-days: 7
