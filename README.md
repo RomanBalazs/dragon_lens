@@ -7,6 +7,12 @@ Windows x64 | v2.5.0-beta | Open Source | MIT
 
 DragonLens is a real-time subtitle translation application for gamers, streamers and content creators. It recognizes and translates on-screen subtitles without modifying game files.
 
+## 🎬 Video Showcase
+
+Watch DragonLens in action! (Hungarian language)
+
+[![DragonLens - Video Showcase](https://img.youtube.com/vi/CwWpMg_CcmQ/maxresdefault.jpg)](https://youtu.be/CwWpMg_CcmQ)
+
 ## Key Features
 
 - **Real-Time Translation** — Automatic subtitle recognition and translation.
