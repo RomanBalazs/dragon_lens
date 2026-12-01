@@ -6,6 +6,12 @@ Windows x64 | v2.5.0-beta | Nyílt forráskód | MIT
 
 A DragonLens egy valós idejű feliratfordító alkalmazás játékosok, streamerek és tartalomgyártók számára. Felismeri és lefordítja a képernyőn megjelenő feliratokat a játékfájlok módosítása nélkül.
 
+## 🎬 Videóbemutató
+
+Nézd meg a DragonLens működését játék közben!
+
+[![DragonLens - Videóbemutató](https://img.youtube.com/vi/CwWpMg_CcmQ/maxresdefault.jpg)](https://youtu.be/CwWpMg_CcmQ)
+
 ## Főbb funkciók
 
 - **Valós idejű fordítás** — Automatikus feliratfelismerés és fordítás.
